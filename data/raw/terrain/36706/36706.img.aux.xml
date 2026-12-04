@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>Layer_1</Description>
+    <Metadata>
+      <MDI key="LAYER_TYPE">athematic</MDI>
+      <MDI key="STATISTICS_MINIMUM">6.3797569274902</MDI>
+      <MDI key="STATISTICS_MAXIMUM">442.82360839844</MDI>
+      <MDI key="STATISTICS_MEAN">78.88994878773</MDI>
+      <MDI key="STATISTICS_STDDEV">52.794668044223</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">100</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

@@ -6,6 +6,12 @@ docs/~$*
 # Large source archive is reproducible/downloadable from the provider
 data/raw/AL_D010_43_20261109.zip
 
+# NGII 1:5,000 topographic-map source archives and expanded GIS data are large.
+data/raw/ngii_topographic_map_v2_5000/
+data/processed/cheongju/topographic_map_v2_5000/tiles/
+data/processed/cheongju/topographic_map_v2_5000/virtual_layers/
+data/processed/cheongju/topographic_map_v2_5000/cheongju_only/layers/
+
 # Keep the portable bundle and its metadata; the expanded components exceed
 # GitHub's per-file limit and can be recreated from the bundle.
 data/processed/cheongju/*

@@ -40,3 +40,23 @@ QGIS에서 `data/processed/cheongju/GIS건물통합정보_청주시_20261109.shp
 - 라이선스: 공공데이터포털의 NGII DEM 항목은 무료·이용허락 제한 없음으로 안내. 앱 재배포/가공 조건과 출처표시는 원 제공 조건을 다시 확인할 것.
 
 이 파일은 90m 간격의 청주 주변 표본이다. 건물 차폐나 세부 지형을 판정할 해상도로 간주하지 않는다. 다음 확인 사항은 도엽의 실제 행정구역 커버리지와 표고 수직 기준, 공식 제공 페이지의 출처표시 및 가공·캐시 조건이다.
+
+## 청주시 수치지형도 Ver.2.0
+
+- 원천: 국토지리정보원 국토정보플랫폼 `수치지도 Ver.2.0`
+- 파일 형식/축척: SHP, 1:5,000
+- 자료연도: 2025
+- 받은 자료: 197개 도엽 ZIP 및 짝 XML 메타데이터
+- 좌표계 메타데이터: XML에는 `GRS80`으로 기재. 정확한 좌표계는 각 SHP의 `.prj`를 기준으로 확인
+- 원본 ZIP/XML: `data/raw/ngii_topographic_map_v2_5000/`
+- 압축 해제 자료 및 사용법: [`data/processed/cheongju/topographic_map_v2_5000/README.md`](processed/cheongju/topographic_map_v2_5000/README.md)
+- QGIS용 가상 통합 레이어: `data/processed/cheongju/topographic_map_v2_5000/virtual_layers/`
+- 청주시 행정경계로 자른 사용본: `data/processed/cheongju/topographic_map_v2_5000/cheongju_only/`
+- 레이어 색인: `data/processed/cheongju/topographic_map_v2_5000/layers.csv`; 도엽 색인: `map_sheets.csv`
+- 재생성 스크립트: `scripts/prepare_ngii_topographic_data.py`, `scripts/clip_ngii_topographic_to_cheongju.py`
+
+도엽 경계는 청주시 경계와 달라 원본 SHP와 VRT에는 가장자리의 인접 지역도 포함될 수 있다. `cheongju_only/`에는 도엽의 NGII 행정경계 레이어에서 복원한 청주시 경계로 모든 피처를 자른 사용본을 별도로 만들었다. 원본 도엽은 변경하지 않았다.
+
+청주시 경계로 자른 건물 레이어(`N3A_B0010000.shp`)에는 378,599개 피처가 있다. 일부 원본 DBF 속성 문자열은 EUC-KR로 해독되지 않아 가공본에서 대체 문자로 바꿨으며, 원본 ZIP은 그대로 보존했다.
+
+수치지형도에는 건물·도로·하천·등고선 등 다양한 지형지물이 들어 있다. 다만 2D 지도 자료이므로 건물의 신뢰 가능한 3D 높이를 자동으로 보완하지 않는다. 국토지리정보원 자료는 공공저작물 출처표시 조건으로 안내되며, 재배포 시 개별 자료 조건과 출처를 함께 확인한다.
