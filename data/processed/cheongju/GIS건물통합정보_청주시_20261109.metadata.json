@@ -1,0 +1,15 @@
+{
+  "dataset": "VWorld GIS건물통합정보 SHP",
+  "source_file": "AL_D010_43_20261109.zip",
+  "source_date": "2026-11-09",
+  "source_update_date": "2026-11-11",
+  "downloaded_date": "2026-12-04",
+  "source_region": "충청북도",
+  "filter_field": "A23 (원천시도시군구코드)",
+  "filter_value": "43110",
+  "filter_validation": "A23=43110 yielded 229,804 records; 229,796 have 법정동명 containing 청주시 and 8 have blank A4 법정동명. Their A3 법정동코드 values are within the Cheongju code range.",
+  "feature_count": 229804,
+  "quality_notes": "A16 height is present as numeric data on 229,780 records: 142,823 values are zero, 3 are negative, and 7 exceed 300 m. Validate units, sentinel values, and outliers before using for occlusion.",
+  "license": "CC BY (출처표시)",
+  "crs_note": "Source CRS files copied unchanged; VWorld metadata lists GRS80 / EPSG:5186 for this dataset version."
+}

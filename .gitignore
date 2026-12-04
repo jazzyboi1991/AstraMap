@@ -1,0 +1,13 @@
+# Local OS/editor state
+.DS_Store
+.superpowers/
+docs/~$*
+
+# Large source archive is reproducible/downloadable from the provider
+data/raw/AL_D010_43_20261109.zip
+
+# Keep the portable bundle and its metadata; the expanded components exceed
+# GitHub's per-file limit and can be recreated from the bundle.
+data/processed/cheongju/*
+!data/processed/cheongju/GIS건물통합정보_청주시_20261109.zip
+!data/processed/cheongju/GIS건물통합정보_청주시_20261109.metadata.json
