@@ -1,0 +1,322 @@
+hip,iau_name,iau_bayer,simbad_id,lookup_status,wikidata_item,wikidata_korean_label,component_status
+13847,Acamar,θ1 Eri,* tet01 Eri,unique_bayer_label,https://www.wikidata.org/entity/Q10382038,아카마,not_verified
+7588,Achernar,α Eri,* alf Eri,unique_bayer_label,https://www.wikidata.org/entity/Q12183,아케르나르,not_verified
+3821,Achird,η Cas,* eta Cas,unique_bayer_label,https://www.wikidata.org/entity/Q13605,아키르드,not_verified
+78820,Acrab,β1 Sco,* bet01 Sco,unique_bayer_label,https://www.wikidata.org/entity/Q66477350,아크라브,not_verified
+60718,Acrux,α Cru,* alf Cru,no_korean_label,,,not_verified
+44066,Acubens,α Cnc,* alf Cnc,unique_bayer_label,https://www.wikidata.org/entity/Q13768,아쿠벤스,not_verified
+50335,Adhafera,ζ Leo,* zet Leo,unique_bayer_label,https://www.wikidata.org/entity/Q14207,아드하페라,not_verified
+33579,Adhara,ε CMa,* eps CMa,unique_bayer_label,https://www.wikidata.org/entity/Q13414,아다라,not_verified
+6411,Adhil,ξ And,* ksi And,unique_bayer_label,https://www.wikidata.org/entity/Q356632,안드로메다자리 크시,not_verified
+20889,Ain,ε Tau,* eps Tau,unique_bayer_label,https://www.wikidata.org/entity/Q405857,아인,not_verified
+92761,Ainalrami,ν1 Sgr,* nu01 Sgr,no_wikidata_item,,,not_verified
+94481,Aladfar,η Lyr,* eta Lyr,no_korean_label,,,not_verified
+94141,Albaldah,π Sgr,* pi Sgr,no_wikidata_item,,,not_verified
+102618,Albali,ε Aqr,* eps Aqr,unique_bayer_label,https://www.wikidata.org/entity/Q1501569,알발리,not_verified
+95947,Albireo,β Cyg,* bet Cyg,no_wikidata_item,,,not_verified
+59199,Alchiba,α Crv,* alf Crv,unique_bayer_label,https://www.wikidata.org/entity/Q15702,까마귀자리 알파,not_verified
+65477,Alcor,80 UMa,,no_bayer_id,,,not_verified
+17702,Alcyone,η Tau,* eta Tau,unique_bayer_label,https://www.wikidata.org/entity/Q13425,알키오네,not_verified
+21421,Aldebaran,α Tau,* alf Tau,unique_bayer_label,https://www.wikidata.org/entity/Q12170,알데바란,not_verified
+105199,Alderamin,α Cep,* alf Cep,unique_bayer_label,https://www.wikidata.org/entity/Q13259,알데라민,not_verified
+108085,Aldhanab,γ Gru,* gam Gru,no_korean_label,,,not_verified
+83895,Aldhibah,ζ Dra,* zet Dra,no_korean_label,,,not_verified
+101421,Aldulfin,ε Del,* eps Del,no_korean_label,,,not_verified
+106032,Alfirk,β Cep,* bet Cep,ambiguous_wikidata_item,,,not_verified
+100064,Algedi,α2 Cap,* alf02 Cap,no_korean_label,,,not_verified
+1067,Algenib,γ Peg,* gam Peg,no_korean_label,,,not_verified
+50583,Algieba,γ1 Leo,* gam01 Leo,no_korean_label,,,not_verified
+14576,Algol,β Per,* bet Per,unique_bayer_label,https://www.wikidata.org/entity/Q13080,알골,not_verified
+60965,Algorab,δ Crv,* del Crv,unique_bayer_label,https://www.wikidata.org/entity/Q15698,알고라브,not_verified
+31681,Alhena,γ Gem,* gam Gem,unique_bayer_label,https://www.wikidata.org/entity/Q14238,알레나,not_verified
+62956,Alioth,ε UMa,* eps UMa,unique_bayer_label,https://www.wikidata.org/entity/Q13091,알리오스,not_verified
+102488,Aljanah,ε Cyg,* eps Cyg,unique_bayer_label,https://www.wikidata.org/entity/Q13328,기에나흐,not_verified
+67301,Alkaid,η UMa,* eta UMa,unique_bayer_label,https://www.wikidata.org/entity/Q13093,알카이드,not_verified
+75411,Alkalurops,μ Boo,* mu Boo,no_wikidata_item,,,not_verified
+44471,Alkaphrah,κ UMa,* kap UMa,no_korean_label,,,not_verified
+115623,Alkarab,υ Peg,* ups Peg,no_korean_label,,,not_verified
+53740,Alkes,α Crt,* alf Crt,no_korean_label,,,not_verified
+23416,Almaaz,ε Aur,* eps Aur,unique_bayer_label,https://www.wikidata.org/entity/Q13222,알마즈,not_verified
+9640,Almach,γ And,* gam And,no_wikidata_item,,,not_verified
+109268,Alnair,α Gru,* alf Gru,unique_bayer_label,https://www.wikidata.org/entity/Q854042,두루미자리 알파,not_verified
+88635,Alnasl,γ2 Sgr,* gam02 Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q10288214,알나슬,not_verified
+26311,Alnilam,ε Ori,* eps Ori,ambiguous_wikidata_item,,,not_verified
+26727,Alnitak,ζ Ori,* zet Ori,unique_bayer_label,https://www.wikidata.org/entity/Q13076,알니타크,not_verified
+80112,Alniyat,σ Sco,* sig Sco,no_korean_label,,,not_verified
+46390,Alphard,α Hya,* alf Hya,unique_bayer_label,https://www.wikidata.org/entity/Q13577,알파드,not_verified
+76267,Alphecca,α CrB,* alf CrB,unique_bayer_label,https://www.wikidata.org/entity/Q14046,알페카,not_verified
+677,Alpheratz,α And,* alf And,unique_bayer_label,https://www.wikidata.org/entity/Q13039,알페라츠,not_verified
+7097,Alpherg,η Psc,* eta Psc,no_korean_label,,,not_verified
+83608,Alrakis,μ Dra,* mu Dra,no_wikidata_item,,,not_verified
+9487,Alrescha,α Psc,* alf Psc,no_korean_label,,,not_verified
+86782,Alruba,,,no_bayer_id,,,not_verified
+96100,Alsafi,σ Dra,* sig Dra,unique_bayer_label,https://www.wikidata.org/entity/Q311489,알사피,not_verified
+41075,Alsciaukat,31 Lyn,,no_bayer_id,,,not_verified
+42913,Alsephina,δ Vel,* del Vel,no_wikidata_item,,,not_verified
+98036,Alshain,β Aql,* bet Aql,no_korean_label,,,not_verified
+100310,Alshat,ν Cap,* nu Cap,no_wikidata_item,,,not_verified
+97649,Altair,α Aql,* alf Aql,unique_bayer_label,https://www.wikidata.org/entity/Q12975,알타이르,not_verified
+94376,Altais,δ Dra,* del Dra,no_korean_label,,,not_verified
+46750,Alterf,λ Leo,* lam Leo,no_korean_label,,,not_verified
+35904,Aludra,η CMa,* eta CMa,unique_bayer_label,https://www.wikidata.org/entity/Q13416,알루드라,not_verified
+55203,Alula Australis,ξ UMa,* ksi UMa,unique_bayer_label,https://www.wikidata.org/entity/Q66531057,큰곰자리 크시,not_verified
+55219,Alula Borealis,ν UMa,* nu UMa,no_wikidata_item,,,not_verified
+92946,Alya,θ1 Ser,* tet01 Ser,no_korean_label,,,not_verified
+32362,Alzirr,ξ Gem,* ksi Gem,no_korean_label,,,not_verified
+110003,Ancha,θ Aqr,* tet Aqr,unique_bayer_label,https://www.wikidata.org/entity/Q337846,물병자리 세타,not_verified
+13288,Angetenar,τ2 Eri,* tau02 Eri,no_korean_label,,,not_verified
+2081,Ankaa,α Phe,* alf Phe,unique_bayer_label,https://www.wikidata.org/entity/Q14251,안카,not_verified
+95771,Anser,α Vul,* alf Vul,unique_bayer_label,https://www.wikidata.org/entity/Q138916,여우자리 알파,not_verified
+80763,Antares,α Sco,* alf Sco,unique_bayer_label,https://www.wikidata.org/entity/Q12166,안타레스,not_verified
+69673,Arcturus,α Boo,* alf Boo,unique_bayer_label,https://www.wikidata.org/entity/Q12985,아크투루스,not_verified
+95294,Arkab Posterior,β2 Sgr,* bet02 Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q671815,아르카브 포스테리오르,not_verified
+95241,Arkab Prior,β1 Sgr,* bet01 Sgr,no_korean_label,,,not_verified
+25985,Arneb,α Lep,* alf Lep,unique_bayer_label,https://www.wikidata.org/entity/Q693059,아르네브,not_verified
+93506,Ascella,ζ Sgr,* zet Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q14037,아셀라,not_verified
+42911,Asellus Australis,δ Cnc,* del Cnc,unique_bayer_label,https://www.wikidata.org/entity/Q15706,게자리 델타,not_verified
+42806,Asellus Borealis,γ Cnc,* gam Cnc,unique_bayer_label,https://www.wikidata.org/entity/Q15707,게자리 감마,not_verified
+43109,Ashlesha,ε Hya,* eps Hya,no_korean_label,,,not_verified
+45556,Aspidiske,ι Car,* iot Car,unique_bayer_label,https://www.wikidata.org/entity/Q14247,아스피디스케,not_verified
+17579,Asterope,21 Tau,,no_bayer_id,,,not_verified
+80331,Athebyne,η Dra,* eta Dra,no_korean_label,,,not_verified
+17448,Atik,ο Per,* omi Per,no_korean_label,,,not_verified
+17847,Atlas,27 Tau,,no_bayer_id,,,not_verified
+82273,Atria,α TrA,* alf TrA,unique_bayer_label,https://www.wikidata.org/entity/Q14242,아트리아,not_verified
+41037,Avior,ε Car,* eps Car,unique_bayer_label,https://www.wikidata.org/entity/Q14256,아비오르,not_verified
+107136,Azelfafage,π1 Cyg,* pi01 Cyg,no_wikidata_item,,,not_verified
+13701,Azha,η Eri,* eta Eri,no_korean_label,,,not_verified
+38170,Azmidi,ξ Pup,* ksi Pup,unique_bayer_label,https://www.wikidata.org/entity/Q1077129,고물자리 크시,not_verified
+87937,Barnard's Star,V2500 Oph,,no_bayer_id,,,not_verified
+8645,Baten Kaitos,ζ Cet,* zet Cet,unique_bayer_label,https://www.wikidata.org/entity/Q810765,바텐 카이토스,not_verified
+20535,Beemim,υ3 Eri,* ups03 Eri,no_wikidata_item,,,not_verified
+19587,Beid,ο1 Eri,* omi01 Eri,no_korean_label,,,not_verified
+25336,Bellatrix,γ Ori,* gam Ori,unique_bayer_label,https://www.wikidata.org/entity/Q13066,벨라트릭스,not_verified
+27989,Betelgeuse,α Ori,* alf Ori,unique_bayer_label,https://www.wikidata.org/entity/Q12124,베텔게우스,not_verified
+13209,Bharani,41 Ari,,no_bayer_id,,,not_verified
+109427,Biham,θ Peg,* tet Peg,no_korean_label,,,not_verified
+14838,Botein,δ Ari,* del Ari,unique_bayer_label,https://www.wikidata.org/entity/Q894687,양자리 델타,not_verified
+73714,Brachium,σ Lib,* sig Lib,no_korean_label,,,not_verified
+106786,Bunda,ξ Aqr,* ksi Aqr,no_korean_label,,,not_verified
+30438,Canopus,α Car,* alf Car,unique_bayer_label,https://www.wikidata.org/entity/Q12189,카노푸스,not_verified
+24608,Capella,α Aur,* alf Aur,unique_bayer_label,https://www.wikidata.org/entity/Q12970,카펠라,not_verified
+746,Caph,β Cas,* bet Cas,unique_bayer_label,https://www.wikidata.org/entity/Q13594,카시오페이아자리 베타,not_verified
+36850,Castor,α Gem,* alf Gem,unique_bayer_label,https://www.wikidata.org/entity/Q13029,카스토르,not_verified
+4422,Castula,υ2 Cas,* ups02 Cas,no_korean_label,,,not_verified
+86742,Cebalrai,β Oph,* bet Oph,no_korean_label,,,not_verified
+17489,Celaeno,16 Tau,,no_bayer_id,,,not_verified
+20894,Chamukuy,θ2 Tau,* tet02 Tau,no_korean_label,,,not_verified
+61317,Chara,β CVn,* bet CVn,unique_bayer_label,https://www.wikidata.org/entity/Q44409,카라,not_verified
+54879,Chertan,θ Leo,* tet Leo,no_korean_label,,,not_verified
+63125,Cor Caroli,α2 CVn,* alf02 CVn,no_korean_label,,,not_verified
+80463,Cujam,ω Her,* ome Her,no_korean_label,,,not_verified
+23875,Cursa,β Eri,* bet Eri,no_korean_label,,,not_verified
+100345,Dabih,β1 Cap,* bet01 Cap,ambiguous_wikidata_item,,,not_verified
+14879,Dalim,α For,* alf For,unique_bayer_label,https://www.wikidata.org/entity/Q15704,화로자리 알파,not_verified
+102098,Deneb,α Cyg,* alf Cyg,unique_bayer_label,https://www.wikidata.org/entity/Q12179,데네브,not_verified
+107556,Deneb Algedi,δ Cap,* del Cap,unique_bayer_label,https://www.wikidata.org/entity/Q1054991,염소자리 델타,not_verified
+57632,Denebola,β Leo,* bet Leo,unique_bayer_label,https://www.wikidata.org/entity/Q13015,데네볼라,not_verified
+64241,Diadem,α Com,* alf Com,no_korean_label,,,not_verified
+3419,Diphda,β Cet,* bet Cet,unique_bayer_label,https://www.wikidata.org/entity/Q13170,데네브 카이토스,not_verified
+78401,Dschubba,δ Sco,* del Sco,unique_bayer_label,https://www.wikidata.org/entity/Q14248,드슈바,not_verified
+54061,Dubhe,α UMa,* alf UMa,unique_bayer_label,https://www.wikidata.org/entity/Q13084,두베,not_verified
+86614,Dziban,ψ1 Dra,* psi01 Dra,no_korean_label,,,not_verified
+75458,Edasich,ι Dra,* iot Dra,unique_bayer_label,https://www.wikidata.org/entity/Q611329,용자리 이오타,not_verified
+17499,Electra,17 Tau,,no_bayer_id,,,not_verified
+70755,Elgafar,ϕ Vir,* phi Vir,no_korean_label,,,not_verified
+29034,Elkurud,θ Col,* tet Col,no_korean_label,,,not_verified
+25428,Elnath,β Tau,* bet Tau,unique_bayer_label,https://www.wikidata.org/entity/Q13508,엘 나스,not_verified
+87833,Eltanin,γ Dra,* gam Dra,unique_bayer_label,https://www.wikidata.org/entity/Q14246,엘타닌,not_verified
+107315,Enif,ε Peg,* eps Peg,unique_bayer_label,https://www.wikidata.org/entity/Q14255,에니프,not_verified
+116727,Errai,γ Cep,* gam Cep,unique_bayer_label,https://www.wikidata.org/entity/Q13265,세페우스자리 감마,not_verified
+78265,Fang,π Sco,* pi Sco,no_wikidata_item,,,not_verified
+97165,Fawaris,δ Cyg,* del Cyg,no_korean_label,,,not_verified
+48615,Felis,,,no_bayer_id,,,not_verified
+113368,Fomalhaut,α PsA,* alf PsA,no_korean_label,,,not_verified
+2920,Fulu,ζ Cas,* zet Cas,no_korean_label,,,not_verified
+113889,Fumalsamakah,β Psc,* bet Psc,no_korean_label,,,not_verified
+30122,Furud,ζ CMa,* zet CMa,no_korean_label,,,not_verified
+87261,Fuyue,G Sco,,no_bayer_id,,,not_verified
+61084,Gacrux,γ Cru,* gam Cru,unique_bayer_label,https://www.wikidata.org/entity/Q14233,가크룩스,not_verified
+56211,Giausar,λ Dra,* lam Dra,no_korean_label,,,not_verified
+59803,Gienah,γ Crv,* gam Crv,unique_bayer_label,https://www.wikidata.org/entity/Q15694,까마귀자리 감마,not_verified
+60260,Ginan,ε Cru,* eps Cru,unique_bayer_label,https://www.wikidata.org/entity/Q1347720,기난,not_verified
+36188,Gomeisa,β CMi,* bet CMi,unique_bayer_label,https://www.wikidata.org/entity/Q13420,고메이사,not_verified
+87585,Grumium,ξ Dra,* ksi Dra,no_korean_label,,,not_verified
+77450,Gudja,κ Ser,* kap Ser,unique_bayer_label,https://www.wikidata.org/entity/Q3303840,뱀자리 카파,not_verified
+84405,Guniibuu,36 Oph,,no_bayer_id,,,not_verified
+68702,Hadar,β Cen,* bet Cen,no_korean_label,,,not_verified
+23767,Haedus,η Aur,* eta Aur,unique_bayer_label,https://www.wikidata.org/entity/Q13232,마차부자리 에타,not_verified
+9884,Hamal,α Ari,* alf Ari,unique_bayer_label,https://www.wikidata.org/entity/Q13213,하말,not_verified
+23015,Hassaleh,ι Aur,* iot Aur,unique_bayer_label,https://www.wikidata.org/entity/Q13225,마차부자리 이오타,not_verified
+26241,Hatysa,ι Ori,* iot Ori,unique_bayer_label,https://www.wikidata.org/entity/Q14029,하트샤,not_verified
+66249,Heze,ζ Vir,* zet Vir,unique_bayer_label,https://www.wikidata.org/entity/Q14199,헤제,not_verified
+112029,Homam,ζ Peg,* zet Peg,no_wikidata_item,,,not_verified
+78104,Iklil,ρ Sco,* rho Sco,no_korean_label,,,not_verified
+59747,Imai,δ Cru,* del Cru,unique_bayer_label,https://www.wikidata.org/entity/Q333243,이마이,not_verified
+72105,Izar,ε Boo,* eps Boo,unique_bayer_label,https://www.wikidata.org/entity/Q13255,목동자리 엡실론,not_verified
+79374,Jabbah,ν Sco,* nu Sco,no_wikidata_item,,,not_verified
+37265,Jishui,ο Gem,* omi Gem,no_korean_label,,,not_verified
+12706,Kaffaljidhma,γ Cet,* gam Cet,no_korean_label,,,not_verified
+69427,Kang,κ Vir,* kap Vir,no_korean_label,,,not_verified
+90185,Kaus Australis,ε Sgr,* eps Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q14034,카우스 오스트랄리스,not_verified
+90496,Kaus Borealis,λ Sgr,* lam Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q14040,카우스 보레알리스,not_verified
+89931,Kaus Media,δ Sgr,* del Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q14038,카우스 메디아,not_verified
+19849,Keid,ο2 Eri,* omi02 Eri,unique_bayer_label,https://www.wikidata.org/entity/Q1052822,케이드,not_verified
+69974,Khambalia,λ Vir,* lam Vir,no_korean_label,,,not_verified
+104987,Kitalpha,α Equ,* alf Equ,no_korean_label,,,not_verified
+72607,Kochab,β UMi,* bet UMi,unique_bayer_label,https://www.wikidata.org/entity/Q14059,코카브,not_verified
+80816,Kornephoros,β Her,* bet Her,unique_bayer_label,https://www.wikidata.org/entity/Q13337,허큘리스자리 베타,not_verified
+61359,Kraz,β Crv,* bet Crv,unique_bayer_label,https://www.wikidata.org/entity/Q15697,까마귀자리 베타,not_verified
+108917,Kurhah,ξ Cep,* ksi Cep,no_korean_label,,,not_verified
+82396,Larawag,ε Sco,* eps Sco,unique_bayer_label,https://www.wikidata.org/entity/Q14249,전갈자리 엡실론,not_verified
+62223,La Superba,Y CVn,,no_bayer_id,,,not_verified
+85696,Lesath,υ Sco,* ups Sco,no_korean_label,,,not_verified
+13061,Lilii Borea,39 Ari,,no_bayer_id,,,not_verified
+85693,Maasym,λ Her,* lam Her,no_korean_label,,,not_verified
+28380,Mahasim,θ Aur,* tet Aur,unique_bayer_label,https://www.wikidata.org/entity/Q13227,마하심,not_verified
+17573,Maia,20 Tau,,no_bayer_id,,,not_verified
+80883,Marfik,λ Oph,* lam Oph,ambiguous_wikidata_item,,,not_verified
+113963,Markab,α Peg,* alf Peg,unique_bayer_label,https://www.wikidata.org/entity/Q14262,페가수스자리 알파,not_verified
+45941,Markeb,κ Vel,* kap Vel,unique_bayer_label,https://www.wikidata.org/entity/Q14259,돛자리 카파,not_verified
+79043,Marsic,κ Her,* kap Her,no_korean_label,,,not_verified
+112158,Matar,η Peg,* eta Peg,no_korean_label,,,not_verified
+32246,Mebsuta,ε Gem,* eps Gem,unique_bayer_label,https://www.wikidata.org/entity/Q1416569,쌍둥이자리 엡실론,not_verified
+59774,Megrez,δ UMa,* del UMa,unique_bayer_label,https://www.wikidata.org/entity/Q850779,메그레즈,not_verified
+26207,Meissa,λ Ori,* lam Ori,unique_bayer_label,https://www.wikidata.org/entity/Q14219,메이사,not_verified
+34088,Mekbuda,ζ Gem,* zet Gem,unique_bayer_label,https://www.wikidata.org/entity/Q502119,메크부다,not_verified
+42556,Meleph,ε Cnc,* eps Cnc,no_korean_label,,,not_verified
+28360,Menkalinan,β Aur,* bet Aur,unique_bayer_label,https://www.wikidata.org/entity/Q13219,멘칼리난,not_verified
+14135,Menkar,α Cet,* alf Cet,unique_bayer_label,https://www.wikidata.org/entity/Q13173,멘카르,not_verified
+68933,Menkent,θ Cen,* tet Cen,unique_bayer_label,https://www.wikidata.org/entity/Q14225,멘켄트,not_verified
+18614,Menkib,ξ Per,* ksi Per,unique_bayer_label,https://www.wikidata.org/entity/Q1194275,멘키브,not_verified
+53910,Merak,β UMa,* bet UMa,unique_bayer_label,https://www.wikidata.org/entity/Q13096,메라크,not_verified
+72487,Merga,38 Boo,,no_bayer_id,,,not_verified
+94114,Meridiana,α CrA,* alf CrA,no_korean_label,,,not_verified
+17608,Merope,23 Tau,,no_bayer_id,,,not_verified
+45238,Miaplacidus,β Car,* bet Car,unique_bayer_label,https://www.wikidata.org/entity/Q13174,용골자리 베타,not_verified
+62434,Mimosa,β Cru,* bet Cru,unique_bayer_label,https://www.wikidata.org/entity/Q13105,남십자자리 베타,not_verified
+42402,Minchir,σ Hya,* sig Hya,no_korean_label,,,not_verified
+63090,Minelauva,δ Vir,* del Vir,no_korean_label,,,not_verified
+25930,Mintaka,δ Ori,* del Ori,unique_bayer_label,https://www.wikidata.org/entity/Q680341,민타카,not_verified
+10826,Mira,ο Cet,* omi Cet,ambiguous_wikidata_item,,,not_verified
+5447,Mirach,β And,* bet And,unique_bayer_label,https://www.wikidata.org/entity/Q13043,미라크,not_verified
+13268,Miram,η Per,* eta Per,no_korean_label,,,not_verified
+15863,Mirfak,α Per,* alf Per,unique_bayer_label,https://www.wikidata.org/entity/Q13790,미르파크,not_verified
+30324,Mirzam,β CMa,* bet CMa,unique_bayer_label,https://www.wikidata.org/entity/Q13415,무르짐,not_verified
+14668,Misam,κ Per,* kap Per,no_korean_label,,,not_verified
+65378,Mizar,ζ UMa,* zet UMa,unique_bayer_label,https://www.wikidata.org/entity/Q66477109,미자르,not_verified
+8796,Mothallah,α Tri,* alf Tri,no_korean_label,,,not_verified
+34045,Muliphein,γ CMa,* gam CMa,no_korean_label,,,not_verified
+67927,Muphrid,η Boo,* eta Boo,unique_bayer_label,https://www.wikidata.org/entity/Q14020,목동자리 에타,not_verified
+41704,Muscida,ο UMa,* omi UMa,no_korean_label,,,not_verified
+39429,Naos,ζ Pup,* zet Pup,unique_bayer_label,https://www.wikidata.org/entity/Q13200,나오스,not_verified
+44946,Nahn,ξ Cnc,* ksi Cnc,no_korean_label,,,not_verified
+106985,Nashira,γ Cap,* gam Cap,no_korean_label,,,not_verified
+73555,Nekkar,β Boo,* bet Boo,no_korean_label,,,not_verified
+7607,Nembus,51 And,,no_bayer_id,,,not_verified
+25606,Nihal,β Lep,* bet Lep,no_korean_label,,,not_verified
+92855,Nunki,σ Sgr,* sig Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q14036,눈키,not_verified
+75695,Nusakan,β CrB,* bet CrB,no_korean_label,,,not_verified
+93747,Okab,ζ Aql,* zet Aql,no_korean_label,,,not_verified
+81266,Paikauhale,τ Sco,* tau Sco,no_korean_label,,,not_verified
+100751,Peacock,α Pav,* alf Pav,unique_bayer_label,https://www.wikidata.org/entity/Q14240,피콕,not_verified
+26634,Phact,α Col,* alf Col,unique_bayer_label,https://www.wikidata.org/entity/Q15709,비둘기자리 알파,not_verified
+58001,Phecda,γ UMa,* gam UMa,unique_bayer_label,https://www.wikidata.org/entity/Q13099,페크다,not_verified
+75097,Pherkad,γ UMi,* gam UMi,unique_bayer_label,https://www.wikidata.org/entity/Q14061,페르카드,not_verified
+40881,Piautos,λ Cnc,* lam Cnc,no_korean_label,,,not_verified
+82545,Pipirima,μ2 Sco,* mu02 Sco,no_wikidata_item,,,not_verified
+17851,Pleione,28 Tau,,no_bayer_id,,,not_verified
+11767,Polaris,α UMi,* alf UMi,unique_bayer_label,https://www.wikidata.org/entity/Q12980,폴라리스,not_verified
+104382,Polaris Australis,σ Oct,* sig Oct,unique_bayer_label,https://www.wikidata.org/entity/Q584553,팔분의자리 시그마,not_verified
+89341,Polis,μ Sgr,* mu Sgr,no_wikidata_item,,,not_verified
+37826,Pollux,β Gem,* bet Gem,unique_bayer_label,https://www.wikidata.org/entity/Q13028,폴룩스,not_verified
+61941,Porrima,γ Vir,* gam Vir,unique_bayer_label,https://www.wikidata.org/entity/Q66477101,포리마,not_verified
+53229,Praecipua,46 LMi,,no_bayer_id,,,not_verified
+20205,Prima Hyadum,γ Tau,* gam Tau,no_korean_label,,,not_verified
+37279,Procyon,α CMi,* alf CMi,unique_bayer_label,https://www.wikidata.org/entity/Q13034,프로키온,not_verified
+29655,Propus,η Gem,* eta Gem,no_korean_label,,,not_verified
+70890,Proxima Centauri,α Cen,* alf Cen,ambiguous_iau_designation,,,not_verified
+17378,Rana,δ Eri,* del Eri,unique_bayer_label,https://www.wikidata.org/entity/Q1146399,에리다누스자리 델타,not_verified
+48455,Rasalas,μ Leo,* mu Leo,no_wikidata_item,,,not_verified
+84345,Rasalgethi,α1 Her,* alf01 Her,no_wikidata_item,,,not_verified
+86032,Rasalhague,α Oph,* alf Oph,unique_bayer_label,https://www.wikidata.org/entity/Q13504,라스 알하게,not_verified
+85670,Rastaban,β Dra,* bet Dra,no_korean_label,,,not_verified
+49669,Regulus,α Leo,* alf Leo,unique_bayer_label,https://www.wikidata.org/entity/Q13013,레굴루스,not_verified
+5737,Revati,ζ Psc,* zet Psc,no_korean_label,,,not_verified
+24436,Rigel,β Ori,* bet Ori,unique_bayer_label,https://www.wikidata.org/entity/Q12126,리겔,not_verified
+71683,Rigil Kentaurus,α Cen,* alf Cen,ambiguous_iau_designation,,,not_verified
+101769,Rotanev,β Del,* bet Del,no_korean_label,,,not_verified
+6686,Ruchbah,δ Cas,* del Cas,no_korean_label,,,not_verified
+95347,Rukbat,α Sgr,* alf Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q911232,루크바트,not_verified
+84012,Sabik,η Oph,* eta Oph,unique_bayer_label,https://www.wikidata.org/entity/Q670536,사빅,not_verified
+23453,Saclateni,ζ Aur,* zet Aur,unique_bayer_label,https://www.wikidata.org/entity/Q793510,마차부자리 제타,not_verified
+110395,Sadachbia,γ Aqr,* gam Aqr,unique_bayer_label,https://www.wikidata.org/entity/Q1146408,물병자리 감마,not_verified
+112748,Sadalbari,μ Peg,* mu Peg,no_wikidata_item,,,not_verified
+109074,Sadalmelik,α Aqr,* alf Aqr,unique_bayer_label,https://www.wikidata.org/entity/Q13246,사달멜리크,not_verified
+106278,Sadalsuud,β Aqr,* bet Aqr,unique_bayer_label,https://www.wikidata.org/entity/Q13243,사달수드,not_verified
+100453,Sadr,γ Cyg,* gam Cyg,unique_bayer_label,https://www.wikidata.org/entity/Q13327,사드르,not_verified
+27366,Saiph,κ Ori,* kap Ori,unique_bayer_label,https://www.wikidata.org/entity/Q14028,오리온자리 카파,not_verified
+115250,Salm,τ Peg,* tau Peg,no_korean_label,,,not_verified
+86228,Sargas,θ Sco,* tet Sco,no_korean_label,,,not_verified
+84379,Sarin,δ Her,* del Her,no_korean_label,,,not_verified
+21594,Sceptrum,53 Eri,,no_bayer_id,,,not_verified
+113881,Scheat,β Peg,* bet Peg,unique_bayer_label,https://www.wikidata.org/entity/Q14258,페가수스자리 베타,not_verified
+3179,Schedar,α Cas,* alf Cas,unique_bayer_label,https://www.wikidata.org/entity/Q13108,쉐다르,not_verified
+20455,Secunda Hyadum,δ1 Tau,* del01 Tau,no_wikidata_item,,,not_verified
+8886,Segin,ε Cas,* eps Cas,unique_bayer_label,https://www.wikidata.org/entity/Q13602,세긴,not_verified
+71075,Seginus,γ Boo,* gam Boo,unique_bayer_label,https://www.wikidata.org/entity/Q14022,목동자리 감마,not_verified
+96757,Sham,α Sge,* alf Sge,unique_bayer_label,https://www.wikidata.org/entity/Q379214,화살자리 알파,not_verified
+85927,Shaula,λ Sco,* lam Sco,unique_bayer_label,https://www.wikidata.org/entity/Q13023,전갈자리 람다,not_verified
+92420,Sheliak,β Lyr,* bet Lyr,unique_bayer_label,https://www.wikidata.org/entity/Q13352,거문고자리 베타,not_verified
+8903,Sheratan,β Ari,* bet Ari,unique_bayer_label,https://www.wikidata.org/entity/Q13215,양자리 베타,not_verified
+32349,Sirius,α CMa,* alf CMa,no_korean_label,,,not_verified
+111710,Situla,κ Aqr,* kap Aqr,no_korean_label,,,not_verified
+113136,Skat,δ Aqr,* del Aqr,unique_bayer_label,https://www.wikidata.org/entity/Q13250,물병자리 델타,not_verified
+65474,Spica,α Vir,* alf Vir,unique_bayer_label,https://www.wikidata.org/entity/Q13008,스피카,not_verified
+101958,Sualocin,α Del,* alf Del,no_korean_label,,,not_verified
+47508,Subra,ο Leo,* omi Leo,no_korean_label,,,not_verified
+44816,Suhail,λ Vel,* lam Vel,unique_bayer_label,https://www.wikidata.org/entity/Q14245,돛자리 람다,not_verified
+93194,Sulafat,γ Lyr,* gam Lyr,no_korean_label,,,not_verified
+69701,Syrma,ι Vir,* iot Vir,no_korean_label,,,not_verified
+22449,Tabit,π3 Ori,* pi03 Ori,no_wikidata_item,,,not_verified
+57399,Taiyangshou,χ UMa,* khi UMa,no_wikidata_item,,,not_verified
+63076,Taiyi,8 Dra,,no_bayer_id,,,not_verified
+44127,Talitha,ι UMa,* iot UMa,unique_bayer_label,https://www.wikidata.org/entity/Q1501930,큰곰자리 이오타,not_verified
+50801,Tania Australis,μ UMa,* mu UMa,no_wikidata_item,,,not_verified
+50372,Tania Borealis,λ UMa,* lam UMa,no_korean_label,,,not_verified
+97278,Tarazed,γ Aql,* gam Aql,unique_bayer_label,https://www.wikidata.org/entity/Q13206,독수리자리 감마,not_verified
+40526,Tarf,β Cnc,* bet Cnc,unique_bayer_label,https://www.wikidata.org/entity/Q13766,게자리 베타,not_verified
+17531,Taygeta,19 Tau,,no_bayer_id,,,not_verified
+40167,Tegmine,ζ Cnc,* zet Cnc,no_korean_label,,,not_verified
+30343,Tejat,μ Gem,* mu Gem,no_wikidata_item,,,not_verified
+98066,Terebellum,ω Sgr,* ome Sgr,unique_bayer_label,https://www.wikidata.org/entity/Q1720188,테레벨룸,not_verified
+21393,Theemin,υ2 Eri,* ups02 Eri,no_korean_label,,,not_verified
+68756,Thuban,α Dra,* alf Dra,unique_bayer_label,https://www.wikidata.org/entity/Q15714,투반,not_verified
+112122,Tiaki,β Gru,* bet Gru,unique_bayer_label,https://www.wikidata.org/entity/Q14244,두루미자리 베타,not_verified
+26451,Tianguan,ζ Tau,* zet Tau,unique_bayer_label,https://www.wikidata.org/entity/Q196848,황소자리 제타,not_verified
+62423,Tianyi,7 Dra,,no_bayer_id,,,not_verified
+71681,Toliman,α Cen,* alf Cen,ambiguous_iau_designation,,,not_verified
+8198,Torcular,ο Psc,* omi Psc,no_korean_label,,,not_verified
+39757,Tureis,ρ Pup,* rho Pup,no_korean_label,,,not_verified
+47431,Ukdah,ι Hya,* iot Hya,no_korean_label,,,not_verified
+77070,Unukalhai,α Ser,* alf Ser,unique_bayer_label,https://www.wikidata.org/entity/Q1333626,뱀자리 알파,not_verified
+91262,Vega,α Lyr,* alf Lyr,unique_bayer_label,https://www.wikidata.org/entity/Q3427,베가,not_verified
+63608,Vindemiatrix,ε Vir,* eps Vir,unique_bayer_label,https://www.wikidata.org/entity/Q14198,처녀자리 엡실론,not_verified
+35550,Wasat,δ Gem,* del Gem,no_korean_label,,,not_verified
+27628,Wazn,β Col,* bet Col,no_korean_label,,,not_verified
+34444,Wezen,δ CMa,* del CMa,unique_bayer_label,https://www.wikidata.org/entity/Q13411,웨젠,not_verified
+5348,Wurren,ζ Phe,* zet Phe,no_korean_label,,,not_verified
+82514,Xamidimura,μ1 Sco,* mu01 Sco,no_wikidata_item,,,not_verified
+69732,Xuange,λ Boo,* lam Boo,no_korean_label,,,not_verified
+79882,Yed Posterior,ε Oph,* eps Oph,no_korean_label,,,not_verified
+79593,Yed Prior,δ Oph,* del Oph,no_korean_label,,,not_verified
+85822,Yildun,δ UMi,* del UMi,unique_bayer_label,https://www.wikidata.org/entity/Q14066,작은곰자리 델타,not_verified
+60129,Zaniah,η Vir,* eta Vir,no_korean_label,,,not_verified
+18543,Zaurak,γ Eri,* gam Eri,no_korean_label,,,not_verified
+57757,Zavijava,β Vir,* bet Vir,unique_bayer_label,https://www.wikidata.org/entity/Q14201,자비야바,not_verified
+48356,Zhang,υ1 Hya,* ups01 Hya,no_korean_label,,,not_verified
+15197,Zibal,ζ Eri,* zet Eri,no_korean_label,,,not_verified
+54872,Zosma,δ Leo,* del Leo,unique_bayer_label,https://www.wikidata.org/entity/Q14204,조스마,not_verified
+72622,Zubenelgenubi,α2 Lib,* alf02 Lib,no_korean_label,,,not_verified
+76333,Zubenelhakrabi,γ Lib,* gam Lib,no_korean_label,,,not_verified
+74785,Zubeneschamali,β Lib,* bet Lib,unique_bayer_label,https://www.wikidata.org/entity/Q13053,주벤에샤마리,not_verified

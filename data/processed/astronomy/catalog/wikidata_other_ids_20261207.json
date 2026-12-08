@@ -1,0 +1,207 @@
+{
+  "ids": [
+    "* 36 Oph",
+    "HR 4846",
+    "HR 6618",
+    "HR 3923",
+    "* 39 Ari",
+    "* 51 And",
+    "* 31 Lyn",
+    "* 41 Ari",
+    "HR 6630",
+    "* 46 LMi",
+    "* 53 Eri",
+    "* 8 Dra",
+    "* 7 Dra",
+    "GJ 699",
+    "* 38 Boo",
+    "* 21 Tau",
+    "* 27 Tau",
+    "* 16 Tau",
+    "* 17 Tau",
+    "* 19 Tau",
+    "* 20 Tau",
+    "* 23 Tau",
+    "* 80 UMa",
+    "* 28 Tau"
+  ],
+  "rows": [
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q13427"
+      },
+      "ko": {
+        "xml:lang": "ko",
+        "type": "literal",
+        "value": "아틀라스"
+      },
+      "sid": {
+        "type": "literal",
+        "value": "* 27 Tau"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q13429"
+      },
+      "ko": {
+        "xml:lang": "ko",
+        "type": "literal",
+        "value": "엘렉트라"
+      },
+      "sid": {
+        "type": "literal",
+        "value": "* 17 Tau"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q13436"
+      },
+      "ko": {
+        "xml:lang": "ko",
+        "type": "literal",
+        "value": "메로페"
+      },
+      "sid": {
+        "type": "literal",
+        "value": "* 23 Tau"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q13440"
+      },
+      "ko": {
+        "xml:lang": "ko",
+        "type": "literal",
+        "value": "플레이오네"
+      },
+      "sid": {
+        "type": "literal",
+        "value": "* 28 Tau"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q13445"
+      },
+      "ko": {
+        "xml:lang": "ko",
+        "type": "literal",
+        "value": "켈라에노"
+      },
+      "sid": {
+        "type": "literal",
+        "value": "* 16 Tau"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1327863"
+      },
+      "ko": {
+        "xml:lang": "ko",
+        "type": "literal",
+        "value": "뱀주인자리 36"
+      },
+      "sid": {
+        "type": "literal",
+        "value": "* 36 Oph"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q13434"
+      },
+      "ko": {
+        "xml:lang": "ko",
+        "type": "literal",
+        "value": "마이아"
+      },
+      "sid": {
+        "type": "literal",
+        "value": "* 20 Tau"
+      }
+    },
+    {
+      "sid": {
+        "type": "literal",
+        "value": "* 46 LMi"
+      },
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q235926"
+      }
+    },
+    {
+      "sid": {
+        "type": "literal",
+        "value": "* 41 Ari"
+      },
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q854835"
+      }
+    },
+    {
+      "sid": {
+        "type": "literal",
+        "value": "* 31 Lyn"
+      },
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1842355"
+      }
+    },
+    {
+      "sid": {
+        "type": "literal",
+        "value": "* 39 Ari"
+      },
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2718994"
+      }
+    },
+    {
+      "sid": {
+        "type": "literal",
+        "value": "* 8 Dra"
+      },
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q48733639"
+      }
+    },
+    {
+      "sid": {
+        "type": "literal",
+        "value": "* 7 Dra"
+      },
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q48733945"
+      }
+    },
+    {
+      "sid": {
+        "type": "literal",
+        "value": "* 21 Tau"
+      },
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q60525024"
+      }
+    }
+  ],
+  "source": "https://query.wikidata.org/sparql",
+  "date": "2026-12-07"
+}

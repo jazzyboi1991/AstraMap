@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-07",
+  "description_policy": "아래 설명은 출처를 참고해 작성한 한국어 요약이며, 관측 가능 여부는 위치·시각·날씨를 반영해 별도로 계산한다.",
+  "stars": [
+    {
+      "id": "iau:Sirius",
+      "description_ko": "시리우스는 큰개자리에서 볼 수 있는 밝은 항성계입니다. 밤하늘에서 지구에 보이는 별 가운데 가장 밝게 보이며, 주성 시리우스 A와 어두운 백색왜성 동반성 시리우스 B가 있습니다.",
+      "source_urls": ["https://science.nasa.gov/skywatching/faq/", "https://science.nasa.gov/the-science-behind-project-hail-mary/"],
+      "component_note": "설명은 항성계에 관한 것이며 Hipparcos 항목이 특정 구성원만 측정했다는 뜻은 아니다."
+    },
+    {
+      "id": "iau:Betelgeuse",
+      "description_ko": "베텔게우스는 오리온자리의 어깨 부근에서 붉게 보이는 적색 초거성입니다. 밝기가 변하는 변광성이기도 합니다.",
+      "source_urls": ["https://science.nasa.gov/solar-system/skywatching/night-sky-network/betelgeuse-and-the-crab-nebula/"],
+      "component_note": "항성 자체의 설명이며 관측 위치와 시각에 따른 밝기는 별도 계산해야 한다."
+    },
+    {
+      "id": "iau:Vega",
+      "description_ko": "베가는 거문고자리에서 가장 밝게 보이는 별이며 여름철 대삼각형을 이루는 별 중 하나입니다.",
+      "source_urls": ["https://science.nasa.gov/solar-system/skywatching/night-sky-network/summer-triangle-corner-vega/"],
+      "component_note": "관측 가능성은 위치, 시각과 하늘 상태에 따라 달라진다."
+    }
+  ],
+  "constellations": [
+    {
+      "id": "constellation:Ori",
+      "description_ko": "오리온자리는 베텔게우스와 리겔을 포함하는 별자리입니다. 세 별이 나란히 보이는 오리온의 허리띠는 위치를 찾는 데 도움이 됩니다.",
+      "source_urls": ["https://science.nasa.gov/universe/stories/quick-reads/discovering-the-universe-through-the-constellation-orion/", "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"]
+    },
+    {
+      "id": "constellation:Lyr",
+      "description_ko": "거문고자리는 베가를 포함하는 별자리입니다. 베가는 데네브·알타이르와 함께 여름철 대삼각형의 한 꼭짓점을 이룹니다.",
+      "source_urls": ["https://science.nasa.gov/solar-system/skywatching/night-sky-network/summer-triangle-corner-vega/"]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+hip,iau_name,korean_candidate,iau_designation,wikidata_item,wikidata_simbad_id,wikidata_korean_label,designation_check,bayer_id_check,label_check
+13847,Acamar,아카마르,* tet Eri,https://www.wikidata.org/entity/Q10382038,* tet01 Eri,아카마,unverified,match,different
+7588,Achernar,아케르나르,HR 472,https://www.wikidata.org/entity/Q12183,* alf Eri,아케르나르,unverified,match,exact
+3821,Achird,아키르드,HR 219,https://www.wikidata.org/entity/Q13605,* eta Cas,아키르드,unverified,match,exact
+78820,Acrab,아크라브,* bet Sco,https://www.wikidata.org/entity/Q66477350,* bet01 Sco,아크라브,unverified,match,exact
+60718,Acrux,아크룩스,* alf Cru,https://www.wikidata.org/entity/Q66476660,* alf01 Cru,아크룩스,unverified,not_exact_or_unavailable,exact
+20889,Ain,아인,HR 1409,https://www.wikidata.org/entity/Q405857,* eps Tau,아인,unverified,match,exact
+94481,Aladfar,알아드파르,HR 7298,https://www.wikidata.org/entity/Q1570903,* eta Lyr,,unverified,match,missing
+94141,Albaldah,알발다흐,HR 7264,https://www.wikidata.org/entity/Q14044,* pi. Sgr,알발다,unverified,not_exact_or_unavailable,different
+59199,Alchiba,알키바,HR 4623,https://www.wikidata.org/entity/Q15702,* alf Crv,까마귀자리 알파,unverified,match,different
+65477,Alcor,알코르,HR 5062,https://www.wikidata.org/entity/Q13088,* g UMa,알코르,unverified,not_exact_or_unavailable,exact
+17702,Alcyone,알키오네,HR 1165,https://www.wikidata.org/entity/Q13425,* eta Tau,알키오네,unverified,match,exact
+62956,Alioth,알리오스,HR 4905,https://www.wikidata.org/entity/Q13091,* eps UMa,알리오스,unverified,match,exact
+67301,Alkaid,알카이드,HR 5191,https://www.wikidata.org/entity/Q13093,* eta UMa,알카이드,unverified,match,exact
+109268,Alnair,알나이르,HR 8425,https://www.wikidata.org/entity/Q854042,* alf Gru,두루미자리 알파,unverified,match,different
+26311,Alnilam,알닐람,HR 1903,https://www.wikidata.org/entity/Q13070,* eps Ori,알닐람,unverified,match,exact
+26727,Alnitak,알니탁,* zet Ori,https://www.wikidata.org/entity/Q13076,* zet Ori,알니타크,exact,match,different
+46390,Alphard,알파르드,HR 3748,https://www.wikidata.org/entity/Q13577,* alf Hya,알파드,unverified,match,different
+76267,Alphecca,알페카,HR 5793,https://www.wikidata.org/entity/Q14046,* alf CrB,알페카,unverified,match,exact
+97649,Altair,알타이르,HR 7557,https://www.wikidata.org/entity/Q12975,* alf Aql,알타이르,unverified,match,exact
+80763,Antares,안타레스,HR 6134,https://www.wikidata.org/entity/Q12166,* alf Sco,안타레스,unverified,match,exact
+69673,Arcturus,아크투루스,HR 5340,https://www.wikidata.org/entity/Q12985,* alf Boo,아크투루스,unverified,match,exact
+17847,Atlas,아틀라스,HR 1178,https://www.wikidata.org/entity/Q13427,* 27 Tau,아틀라스,unverified,not_exact_or_unavailable,exact
+41037,Avior,아비오르,HR 3307,https://www.wikidata.org/entity/Q14256,* eps Car,아비오르,unverified,match,exact
+87937,Barnard's Star,바너드 별,GJ 699,https://www.wikidata.org/entity/Q14268,NAME Barnard's star,바너드별,unverified,not_exact_or_unavailable,different
+25336,Bellatrix,벨라트릭스,HR 1790,https://www.wikidata.org/entity/Q13066,* gam Ori,벨라트릭스,unverified,match,exact
+27989,Betelgeuse,베텔게우스,HR 2061,https://www.wikidata.org/entity/Q12124,* alf Ori,베텔게우스,unverified,match,exact
+13209,Bharani,바라니,HR 838,https://www.wikidata.org/entity/Q854835,* 41 Ari,,unverified,not_exact_or_unavailable,missing
+30438,Canopus,카노푸스,HR 2326,https://www.wikidata.org/entity/Q12189,* alf Car,카노푸스,unverified,match,exact
+24608,Capella,카펠라,HR 1708,https://www.wikidata.org/entity/Q12970,* alf Aur,카펠라,unverified,match,exact
+36850,Castor,카스토르,HR 2891,https://www.wikidata.org/entity/Q13029,* alf Gem,카스토르,unverified,match,exact
+17489,Celaeno,켈라에노,HR 1140,https://www.wikidata.org/entity/Q13445,* 16 Tau,켈라에노,unverified,not_exact_or_unavailable,exact
+23875,Cursa,쿠르사,HR 1666,https://www.wikidata.org/entity/Q13350,* bet Eri,,unverified,match,missing
+102098,Deneb,데네브,HR 7924,https://www.wikidata.org/entity/Q12179,* alf Cyg,데네브,unverified,match,exact
+57632,Denebola,데네볼라,HR 4534,https://www.wikidata.org/entity/Q13015,* bet Leo,데네볼라,unverified,match,exact
+54061,Dubhe,두베,HR 4301,https://www.wikidata.org/entity/Q13084,* alf UMa,두베,unverified,match,exact
+17499,Electra,엘렉트라,HR 1142,https://www.wikidata.org/entity/Q13429,* 17 Tau,엘렉트라,unverified,not_exact_or_unavailable,exact
+61084,Gacrux,가크룩스,HR 4763,https://www.wikidata.org/entity/Q14233,* gam Cru,가크룩스,unverified,match,exact
+62223,La Superba,라 수페르바,HR 4846,https://www.wikidata.org/entity/Q785840,V* Y CVn,라 수페르바,unverified,not_exact_or_unavailable,exact
+17573,Maia,마이아,HR 1149,https://www.wikidata.org/entity/Q13434,* 20 Tau,마이아,unverified,not_exact_or_unavailable,exact
+59774,Megrez,메그레즈,HR 4660,https://www.wikidata.org/entity/Q850779,* del UMa,메그레즈,unverified,match,exact
+26207,Meissa,메이사,HR 1879,https://www.wikidata.org/entity/Q14219,* lam Ori,메이사,unverified,match,exact
+68933,Menkent,멘켄트,HR 5288,https://www.wikidata.org/entity/Q14225,* tet Cen,멘켄트,unverified,match,exact
+53910,Merak,메라크,HR 4295,https://www.wikidata.org/entity/Q13096,* bet UMa,메라크,unverified,match,exact
+17608,Merope,메로페,HR 1156,https://www.wikidata.org/entity/Q13436,* 23 Tau,메로페,unverified,not_exact_or_unavailable,exact
+62434,Mimosa,미모사,HR 4853,https://www.wikidata.org/entity/Q13105,* bet Cru,남십자자리 베타,unverified,match,different
+25930,Mintaka,민타카,HR 1852,https://www.wikidata.org/entity/Q680341,* del Ori,민타카,unverified,match,exact
+100751,Peacock,피콕,HR 7790,https://www.wikidata.org/entity/Q14240,* alf Pav,피콕,unverified,match,exact
+58001,Phecda,페크다,HR 4554,https://www.wikidata.org/entity/Q13099,* gam UMa,페크다,unverified,match,exact
+75097,Pherkad,페르카드,HR 5735,https://www.wikidata.org/entity/Q14061,* gam UMi,페르카드,unverified,match,exact
+17851,Pleione,플레이오네,HR 1180,https://www.wikidata.org/entity/Q13440,* 28 Tau,플레이오네,unverified,not_exact_or_unavailable,exact
+11767,Polaris,폴라리스,HR 424,https://www.wikidata.org/entity/Q12980,* alf UMi,폴라리스,unverified,match,exact
+37279,Procyon,프로키온,HR 2943,https://www.wikidata.org/entity/Q13034,* alf CMi,프로키온,unverified,match,exact
+70890,Proxima Centauri,프록시마 센타우리,GJ 551,https://www.wikidata.org/entity/Q14266,NAME Proxima Centauri,센타우루스자리 프록시마,unverified,not_exact_or_unavailable,different
+24436,Rigel,리겔,HR 1713,https://www.wikidata.org/entity/Q12126,* bet Ori,리겔,unverified,match,exact
+101769,Rotanev,로타네브,HR 7882,https://www.wikidata.org/entity/Q13522,* bet Del,,unverified,match,missing
+27366,Saiph,사이프,HR 2004,https://www.wikidata.org/entity/Q14028,* kap Ori,오리온자리 카파,unverified,match,different
+65474,Spica,스피카,HR 5056,https://www.wikidata.org/entity/Q13008,* alf Vir,스피카,unverified,match,exact
+101958,Sualocin,수알로킨,HR 7906,https://www.wikidata.org/entity/Q13527,* alf Del,,unverified,match,missing
+17531,Taygeta,타이게타,HR 1145,https://www.wikidata.org/entity/Q13439,* q Tau,타이게타,unverified,not_exact_or_unavailable,exact
+40167,Tegmine,테그미네,HR 3208,https://www.wikidata.org/entity/Q15708,* zet Cnc,,unverified,match,missing
+68756,Thuban,투반,HR 5291,https://www.wikidata.org/entity/Q15714,* alf Dra,투반,unverified,match,exact
+91262,Vega,베가,HR 7001,https://www.wikidata.org/entity/Q3427,* alf Lyr,베가,unverified,match,exact
+63608,Vindemiatrix,빈데미아트릭스,HR 4932,https://www.wikidata.org/entity/Q14198,* eps Vir,처녀자리 엡실론,unverified,match,different
+44066,Acubens,아쿠벤스,HR 3572,,,,no_result,no_result,missing
+50335,Adhafera,아다페라,HR 4031,,,,no_result,no_result,missing
+33579,Adhara,아다라,HR 2618,,,,no_result,no_result,missing
+6411,Adhil,아드힐,HR 390,,,,no_result,no_result,missing
+92761,Ainalrami,아이날라미,HR 7116,,,,no_result,no_result,missing
+102618,Albali,알발리,HR 7950,,,,no_result,no_result,missing
+95947,Albireo,알비레오,HR 7417,,,,no_result,no_result,missing
+21421,Aldebaran,알데바란,HR 1457,,,,no_result,no_result,missing
+105199,Alderamin,알데라민,HR 8162,,,,no_result,no_result,missing
+108085,Aldhanab,알다나브,HR 8353,,,,no_result,no_result,missing
+83895,Aldhibah,알디바흐,HR 6396,,,,no_result,no_result,missing
+101421,Aldulfin,알둘핀,HR 7852,,,,no_result,no_result,missing
+106032,Alfirk,알피르크,HR 8238,,,,no_result,no_result,missing
+100064,Algedi,알게디,HR 7754,,,,no_result,no_result,missing
+1067,Algenib,알게니브,HR 39,,,,no_result,no_result,missing
+50583,Algieba,알기에바,* gam Leo,,,,no_result,no_result,missing
+14576,Algol,알골,HR 936,,,,no_result,no_result,missing
+60965,Algorab,알고라브,HR 4757,,,,no_result,no_result,missing
+31681,Alhena,알헤나,HR 2421,,,,no_result,no_result,missing
+102488,Aljanah,알자나흐,HR 7949,,,,no_result,no_result,missing
+75411,Alkalurops,알칼루롭스,HR 5733,,,,no_result,no_result,missing
+44471,Alkaphrah,알카프라흐,HR 3594,,,,no_result,no_result,missing
+115623,Alkarab,알카라브,HR 8905,,,,no_result,no_result,missing
+53740,Alkes,알케스,HR 4287,,,,no_result,no_result,missing
+23416,Almaaz,알마즈,HR 1605,,,,no_result,no_result,missing
+9640,Almach,알마크,HR 603,,,,no_result,no_result,missing
+88635,Alnasl,알나슬,HR 6746,,,,no_result,no_result,missing
+80112,Alniyat,알니얏,HR 6084,,,,no_result,no_result,missing
+677,Alpheratz,알페라츠,HR 15,,,,no_result,no_result,missing
+7097,Alpherg,알페르그,HR 437,,,,no_result,no_result,missing
+83608,Alrakis,알라키스,* mu. Dra,,,,no_result,no_result,missing
+9487,Alrescha,알레샤,* alf Psc,,,,no_result,no_result,missing
+86782,Alruba,알루바,HR 6618,,,,no_result,no_result,missing
+96100,Alsafi,알사피,HR 7462,,,,no_result,no_result,missing
+41075,Alsciaukat,알샤우캇,HR 3275,,,,no_result,no_result,missing
+42913,Alsephina,알세피나,HR 3485,,,,no_result,no_result,missing
+98036,Alshain,알샤인,HR 7602,,,,no_result,no_result,missing
+100310,Alshat,알샷,HR 7773,,,,no_result,no_result,missing
+94376,Altais,알타이스,HR 7310,,,,no_result,no_result,missing
+46750,Alterf,알테르프,HR 3773,,,,no_result,no_result,missing
+35904,Aludra,알우드라,HR 2827,,,,no_result,no_result,missing
+55203,Alula Australis,알울라 오스트랄리스,* ksi UMa,,,,no_result,no_result,missing
+55219,Alula Borealis,알울라 보레알리스,HR 4377,,,,no_result,no_result,missing
+92946,Alya,알야,* tet Ser,,,,no_result,no_result,missing
+32362,Alzirr,알지르,HR 2484,,,,no_result,no_result,missing
+110003,Ancha,안카,HR 8499,,,,no_result,no_result,missing
+13288,Angetenar,안게테나르,HR 850,,,,no_result,no_result,missing
+2081,Ankaa,안카,HR 99,,,,no_result,no_result,missing
+95771,Anser,안세르,HR 7405,,,,no_result,no_result,missing
+95294,Arkab Posterior,아르카브 포스테리오르,HR 7343,,,,no_result,no_result,missing
+95241,Arkab Prior,아르카브 프리오르,HR 7337,,,,no_result,no_result,missing
+25985,Arneb,아르네브,HR 1865,,,,no_result,no_result,missing
+93506,Ascella,아셀라,HR 7194,,,,no_result,no_result,missing
+42911,Asellus Australis,아셀루스 오스트랄리스,HR 3461,,,,no_result,no_result,missing
+42806,Asellus Borealis,아셀루스 보레알리스,HR 3449,,,,no_result,no_result,missing
+43109,Ashlesha,아슐레샤,HR 3482,,,,no_result,no_result,missing
+45556,Aspidiske,아스피디스케,HR 3699,,,,no_result,no_result,missing
+17579,Asterope,아스테로페,HR 1151,,,,no_result,no_result,missing
+80331,Athebyne,아테바인,HR 6132,,,,no_result,no_result,missing
+17448,Atik,아틱,HR 1131,,,,no_result,no_result,missing
+82273,Atria,아트리아,HR 6217,,,,no_result,no_result,missing
+107136,Azelfafage,아젤파파게,HR 8301,,,,no_result,no_result,missing
+13701,Azha,아즈하,HR 874,,,,no_result,no_result,missing
+38170,Azmidi,아즈미디,HR 3045,,,,no_result,no_result,missing
+8645,Baten Kaitos,바텐 카이토스,HR 539,,,,no_result,no_result,missing
+20535,Beemim,베밈,HR 1393,,,,no_result,no_result,missing
+19587,Beid,베이드,HR 1298,,,,no_result,no_result,missing
+109427,Biham,비함,HR 8450,,,,no_result,no_result,missing
+14838,Botein,보테인,HR 951,,,,no_result,no_result,missing
+73714,Brachium,브라키움,HR 5603,,,,no_result,no_result,missing
+106786,Bunda,분다,HR 8264,,,,no_result,no_result,missing
+746,Caph,카프,HR 21,,,,no_result,no_result,missing
+4422,Castula,카스툴라,HR 265,,,,no_result,no_result,missing
+86742,Cebalrai,케발라이,HR 6603,,,,no_result,no_result,missing
+20894,Chamukuy,차무쿠이,HR 1412,,,,no_result,no_result,missing
+61317,Chara,카라,HR 4785,,,,no_result,no_result,missing
+54879,Chertan,체르탄,HR 4359,,,,no_result,no_result,missing
+63125,Cor Caroli,코르 카롤리,HR 4915,,,,no_result,no_result,missing
+80463,Cujam,쿠잠,HR 6117,,,,no_result,no_result,missing
+100345,Dabih,다비흐,HR 7776,,,,no_result,no_result,missing
+14879,Dalim,달림,HR 963,,,,no_result,no_result,missing
+107556,Deneb Algedi,데네브 알게디,HR 8322,,,,no_result,no_result,missing
+64241,Diadem,디아뎀,* alf Com,,,,no_result,no_result,missing
+3419,Diphda,디프다,HR 188,,,,no_result,no_result,missing
+78401,Dschubba,드슈바,HR 5953,,,,no_result,no_result,missing
+86614,Dziban,지반,HR 6636,,,,no_result,no_result,missing
+75458,Edasich,에다시크,HR 5744,,,,no_result,no_result,missing
+70755,Elgafar,엘가파르,HR 5409,,,,no_result,no_result,missing
+29034,Elkurud,엘쿠루드,HR 2177,,,,no_result,no_result,missing
+25428,Elnath,엘나스,HR 1791,,,,no_result,no_result,missing
+87833,Eltanin,엘타닌,HR 6705,,,,no_result,no_result,missing
+107315,Enif,에니프,HR 8308,,,,no_result,no_result,missing
+116727,Errai,에라이,HR 8974,,,,no_result,no_result,missing
+78265,Fang,팡,HR 5944,,,,no_result,no_result,missing
+97165,Fawaris,파와리스,HR 7528,,,,no_result,no_result,missing
+48615,Felis,펠리스,HR 3923,,,,no_result,no_result,missing
+113368,Fomalhaut,포말하우트,HR 8728,,,,no_result,no_result,missing
+2920,Fulu,풀루,HR 153,,,,no_result,no_result,missing
+113889,Fumalsamakah,푸말사마카흐,HR 8773,,,,no_result,no_result,missing
+30122,Furud,푸루드,HR 2282,,,,no_result,no_result,missing
+87261,Fuyue,푸웨,HR 6630,,,,no_result,no_result,missing
+56211,Giausar,기아우사르,HR 4434,,,,no_result,no_result,missing
+59803,Gienah,기에나흐,HR 4662,,,,no_result,no_result,missing
+60260,Ginan,기난,HR 4700,,,,no_result,no_result,missing
+36188,Gomeisa,고메이사,HR 2845,,,,no_result,no_result,missing
+87585,Grumium,그루미움,HR 6688,,,,no_result,no_result,missing
+77450,Gudja,구디아,HR 5879,,,,no_result,no_result,missing
+84405,Guniibuu,구니부,* 36 Oph,,,,no_result,no_result,missing
+68702,Hadar,하다르,HR 5267,,,,no_result,no_result,missing
+23767,Haedus,하에두스,HR 1641,,,,no_result,no_result,missing
+9884,Hamal,하말,HR 617,,,,no_result,no_result,missing
+23015,Hassaleh,하살레,HR 1577,,,,no_result,no_result,missing
+26241,Hatysa,하트샤,HR 1899,,,,no_result,no_result,missing
+66249,Heze,헤제,HR 5107,,,,no_result,no_result,missing
+112029,Homam,호맘,HR 8634,,,,no_result,no_result,missing
+78104,Iklil,이크릴,HR 5928,,,,no_result,no_result,missing
+59747,Imai,이마이,HR 4656,,,,no_result,no_result,missing
+72105,Izar,이자르,HR 5506,,,,no_result,no_result,missing
+79374,Jabbah,자바,HR 6027,,,,no_result,no_result,missing
+37265,Jishui,지수이,HR 2930,,,,no_result,no_result,missing
+12706,Kaffaljidhma,카팔지드마,HR 804,,,,no_result,no_result,missing
+69427,Kang,캉,HR 5315,,,,no_result,no_result,missing
+90185,Kaus Australis,카우스 오스트랄리스,HR 6879,,,,no_result,no_result,missing
+90496,Kaus Borealis,카우스 보레알리스,HR 6913,,,,no_result,no_result,missing
+89931,Kaus Media,카우스 메디아,HR 6859,,,,no_result,no_result,missing
+19849,Keid,케이드,HR 1325,,,,no_result,no_result,missing
+69974,Khambalia,캄발리아,HR 5359,,,,no_result,no_result,missing
+104987,Kitalpha,키탈파,HR 8131,,,,no_result,no_result,missing
+72607,Kochab,코카브,HR 5563,,,,no_result,no_result,missing
+80816,Kornephoros,코르네포로스,HR 6148,,,,no_result,no_result,missing
+61359,Kraz,크라즈,HR 4786,,,,no_result,no_result,missing
+108917,Kurhah,쿠르하,HR 8417,,,,no_result,no_result,missing
+82396,Larawag,라라와그,HR 6241,,,,no_result,no_result,missing
+85696,Lesath,레사스,HR 6508,,,,no_result,no_result,missing
+13061,Lilii Borea,릴리 보레아,HR 824,,,,no_result,no_result,missing
+85693,Maasym,마심,HR 6526,,,,no_result,no_result,missing
+28380,Mahasim,마하심,HR 2095,,,,no_result,no_result,missing
+80883,Marfik,마르픽,HR 6149,,,,no_result,no_result,missing
+113963,Markab,마르카브,HR 8781,,,,no_result,no_result,missing
+45941,Markeb,마르케브,HR 3734,,,,no_result,no_result,missing
+79043,Marsic,마르식,* kap Her,,,,no_result,no_result,missing
+112158,Matar,마타르,HR 8650,,,,no_result,no_result,missing
+32246,Mebsuta,멥수타,HR 2473,,,,no_result,no_result,missing
+34088,Mekbuda,멕부다,HR 2650,,,,no_result,no_result,missing
+42556,Meleph,멜레프,HR 3429,,,,no_result,no_result,missing
+28360,Menkalinan,멘칼리난,HR 2088,,,,no_result,no_result,missing
+14135,Menkar,멘카르,HR 911,,,,no_result,no_result,missing
+18614,Menkib,멘키브,HR 1228,,,,no_result,no_result,missing
+72487,Merga,메르가,HR 5533,,,,no_result,no_result,missing
+94114,Meridiana,메리디아나,HR 7254,,,,no_result,no_result,missing
+45238,Miaplacidus,미아플라시두스,HR 3685,,,,no_result,no_result,missing
+42402,Minchir,민키르,HR 3418,,,,no_result,no_result,missing
+63090,Minelauva,미넬라우바,HR 4910,,,,no_result,no_result,missing
+10826,Mira,미라,HR 681,,,,no_result,no_result,missing
+5447,Mirach,미라크,HR 337,,,,no_result,no_result,missing
+13268,Miram,미람,HR 834,,,,no_result,no_result,missing
+15863,Mirfak,미르팍,HR 1017,,,,no_result,no_result,missing
+30324,Mirzam,미르잠,HR 2294,,,,no_result,no_result,missing
+14668,Misam,미삼,HR 941,,,,no_result,no_result,missing
+65378,Mizar,미자르,HR 5054,,,,no_result,no_result,missing
+8796,Mothallah,모탈라,HR 544,,,,no_result,no_result,missing
+34045,Muliphein,물리페인,HR 2657,,,,no_result,no_result,missing
+67927,Muphrid,무프리드,HR 5235,,,,no_result,no_result,missing
+41704,Muscida,무시다,HR 3323,,,,no_result,no_result,missing
+39429,Naos,나오스,HR 3165,,,,no_result,no_result,missing
+44946,Nahn,나흔,HR 3627,,,,no_result,no_result,missing
+106985,Nashira,나시라,HR 8278,,,,no_result,no_result,missing
+73555,Nekkar,네카르,HR 5602,,,,no_result,no_result,missing
+7607,Nembus,넴부스,HR 464,,,,no_result,no_result,missing
+25606,Nihal,니할,HR 1829,,,,no_result,no_result,missing
+92855,Nunki,눈키,HR 7121,,,,no_result,no_result,missing
+75695,Nusakan,누사칸,HR 5747,,,,no_result,no_result,missing
+93747,Okab,오카브,HR 7235,,,,no_result,no_result,missing
+81266,Paikauhale,파이카우할레,HR 6165,,,,no_result,no_result,missing
+26634,Phact,팍트,HR 1956,,,,no_result,no_result,missing
+40881,Piautos,피아우토스,HR 3268,,,,no_result,no_result,missing
+82545,Pipirima,피피리마,HR 6252,,,,no_result,no_result,missing
+104382,Polaris Australis,폴라리스 오스트랄리스,HR 7228,,,,no_result,no_result,missing
+89341,Polis,폴리스,HR 6812,,,,no_result,no_result,missing
+37826,Pollux,폴룩스,HR 2990,,,,no_result,no_result,missing
+61941,Porrima,포리마,HR 4825,,,,no_result,no_result,missing
+53229,Praecipua,프레시푸아,HR 4247,,,,no_result,no_result,missing
+20205,Prima Hyadum,프리마 히아둠,HR 1346,,,,no_result,no_result,missing
+29655,Propus,프로푸스,HR 2216,,,,no_result,no_result,missing
+17378,Rana,라나,HR 1136,,,,no_result,no_result,missing
+48455,Rasalas,라스알라스,HR 3905,,,,no_result,no_result,missing
+84345,Rasalgethi,라스알게티,* alf Her,,,,no_result,no_result,missing
+86032,Rasalhague,라스알하게,HR 6556,,,,no_result,no_result,missing
+85670,Rastaban,라스타반,HR 6536,,,,no_result,no_result,missing
+49669,Regulus,레굴루스,HR 3982,,,,no_result,no_result,missing
+5737,Revati,레바티,HR 361,,,,no_result,no_result,missing
+71683,Rigil Kentaurus,리길 켄타우로스,HR 5459,,,,no_result,no_result,missing
+6686,Ruchbah,루크바,HR 403,,,,no_result,no_result,missing
+95347,Rukbat,루크밧,HR 7348,,,,no_result,no_result,missing
+84012,Sabik,사빅,HR 6378,,,,no_result,no_result,missing
+23453,Saclateni,사클라테니,HR 1612,,,,no_result,no_result,missing
+110395,Sadachbia,사다흐비아,HR 8518,,,,no_result,no_result,missing
+112748,Sadalbari,사달바리,HR 8684,,,,no_result,no_result,missing
+109074,Sadalmelik,사달멜리크,HR 8414,,,,no_result,no_result,missing
+106278,Sadalsuud,사달수드,HR 8232,,,,no_result,no_result,missing
+100453,Sadr,사드르,HR 7796,,,,no_result,no_result,missing
+115250,Salm,살름,HR 8880,,,,no_result,no_result,missing
+86228,Sargas,사르가스,HR 6553,,,,no_result,no_result,missing
+84379,Sarin,사린,HR 6410,,,,no_result,no_result,missing
+21594,Sceptrum,셉트룸,HR 1481,,,,no_result,no_result,missing
+113881,Scheat,셰아트,HR 8775,,,,no_result,no_result,missing
+3179,Schedar,셰다르,HR 168,,,,no_result,no_result,missing
+20455,Secunda Hyadum,세쿤다 히아둠,HR 1373,,,,no_result,no_result,missing
+8886,Segin,세긴,HR 0542,,,,no_result,no_result,missing
+71075,Seginus,세기누스,HR 5435,,,,no_result,no_result,missing
+96757,Sham,샴,HR 7479,,,,no_result,no_result,missing
+85927,Shaula,샤울라,HR 6527,,,,no_result,no_result,missing
+92420,Sheliak,셸리악,HR 7106,,,,no_result,no_result,missing
+8903,Sheratan,셰라탄,HR 553,,,,no_result,no_result,missing
+32349,Sirius,시리우스,HR 2491,,,,no_result,no_result,missing
+111710,Situla,시툴라,HR 8610,,,,no_result,no_result,missing
+113136,Skat,스카트,HR 8709,,,,no_result,no_result,missing
+47508,Subra,수브라,HR 3852,,,,no_result,no_result,missing
+44816,Suhail,수하일,HR 3634,,,,no_result,no_result,missing
+93194,Sulafat,술라팟,HR 7178,,,,no_result,no_result,missing
+69701,Syrma,시르마,HR 5338,,,,no_result,no_result,missing
+22449,Tabit,타빗,HR 1543,,,,no_result,no_result,missing
+57399,Taiyangshou,타이양서우,HR 4518,,,,no_result,no_result,missing
+63076,Taiyi,타이이,HR 4916,,,,no_result,no_result,missing
+44127,Talitha,탈리타,HR 3569,,,,no_result,no_result,missing
+50801,Tania Australis,타니아 오스트랄리스,HR 4069,,,,no_result,no_result,missing
+50372,Tania Borealis,타니아 보레알리스,HR 4033,,,,no_result,no_result,missing
+97278,Tarazed,타라제드,HR 7525,,,,no_result,no_result,missing
+40526,Tarf,타르프,HR 3249,,,,no_result,no_result,missing
+30343,Tejat,테잣,HR 2286,,,,no_result,no_result,missing
+98066,Terebellum,테레벨룸,HR 7597,,,,no_result,no_result,missing
+21393,Theemin,테민,HR 1464,,,,no_result,no_result,missing
+112122,Tiaki,티아키,HR 8636,,,,no_result,no_result,missing
+26451,Tianguan,톈관,HR 1910,,,,no_result,no_result,missing
+62423,Tianyi,톈이,HR 4863,,,,no_result,no_result,missing
+71681,Toliman,톨리만,HR 5460,,,,no_result,no_result,missing
+8198,Torcular,토르쿨라,HR 510,,,,no_result,no_result,missing
+39757,Tureis,투레이스,HR 3185,,,,no_result,no_result,missing
+47431,Ukdah,우크다,HR 3845,,,,no_result,no_result,missing
+77070,Unukalhai,우누칼하이,HR 5854,,,,no_result,no_result,missing
+35550,Wasat,와삿,HR 2777,,,,no_result,no_result,missing
+27628,Wazn,와즌,HR 2040,,,,no_result,no_result,missing
+34444,Wezen,웨젠,HR 2693,,,,no_result,no_result,missing
+5348,Wurren,우렌,HR 338,,,,no_result,no_result,missing
+82514,Xamidimura,하미디무라,HR 6247,,,,no_result,no_result,missing
+69732,Xuange,쉬안거,HR 5351,,,,no_result,no_result,missing
+79882,Yed Posterior,예드 포스테리오르,HR 6075,,,,no_result,no_result,missing
+79593,Yed Prior,예드 프리오르,HR 6056,,,,no_result,no_result,missing
+85822,Yildun,일둔,HR 6789,,,,no_result,no_result,missing
+60129,Zaniah,자니아흐,HR 4689,,,,no_result,no_result,missing
+18543,Zaurak,자우락,HR 1231,,,,no_result,no_result,missing
+57757,Zavijava,자비야바,HR 4540,,,,no_result,no_result,missing
+48356,Zhang,장,HR 3903,,,,no_result,no_result,missing
+15197,Zibal,지발,HR 984,,,,no_result,no_result,missing
+54872,Zosma,조스마,HR 4357,,,,no_result,no_result,missing
+72622,Zubenelgenubi,주벤엘게누비,HR 5531,,,,no_result,no_result,missing
+76333,Zubenelhakrabi,주벤엘하크라비,HR 5787,,,,no_result,no_result,missing
+74785,Zubeneschamali,주벤에샤말리,HR 5685,,,,no_result,no_result,missing

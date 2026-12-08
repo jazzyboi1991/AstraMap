@@ -1,0 +1,322 @@
+hip,iau_name,korean_candidate,wiki_bayer,iau_bayer,wiki_constellation_code,iau_constellation_code,constellation_check,bayer_base_check,component_status
+13847,Acamar,아카마르,에리다누스자리 θ,θ1 Eri,Eri,Eri,match,match_base,not_verified
+7588,Achernar,아케르나르,에리다누스자리 α,α Eri,Eri,Eri,match,match_base,not_verified
+3821,Achird,아키르드,카시오페이아자리 η A,η Cas,Cas,Cas,match,match_base,not_verified
+78820,Acrab,아크라브,전갈자리 β Aa,β1 Sco,Sco,Sco,match,match_base,not_verified
+60718,Acrux,아크룩스,남십자자리 α Aa,α Cru,Cru,Cru,match,match_base,not_verified
+44066,Acubens,아쿠벤스,게자리 α Aa,α Cnc,Cnc,Cnc,match,match_base,not_verified
+50335,Adhafera,아다페라,사자자리 ζ Aa,ζ Leo,Leo,Leo,match,match_base,not_verified
+33579,Adhara,아다라,큰개자리 ε A,ε CMa,CMa,CMa,match,match_base,not_verified
+6411,Adhil,아드힐,안드로메다자리 ξ,ξ And,And,And,match,match_base,not_verified
+20889,Ain,아인,황소자리 ε Aa1,ε Tau,Tau,Tau,match,match_base,not_verified
+92761,Ainalrami,아이날라미,궁수자리 ν1 A,ν1 Sgr,Sgr,Sgr,match,match_base,not_verified
+94481,Aladfar,알아드파르,거문고자리 η Aa,η Lyr,Lyr,Lyr,match,match_base,not_verified
+94141,Albaldah,알발다흐,궁수자리 π A,π Sgr,Sgr,Sgr,match,match_base,not_verified
+102618,Albali,알발리,물병자리 ε,ε Aqr,Aqr,Aqr,match,match_base,not_verified
+95947,Albireo,알비레오,백조자리 β Aa,β Cyg,Cyg,Cyg,match,match_base,not_verified
+59199,Alchiba,알키바,까마귀자리 α,α Crv,Crv,Crv,match,match_base,not_verified
+65477,Alcor,알코르,큰곰자리 80 Ca,80 UMa,UMa,UMa,match,unknown,not_verified
+17702,Alcyone,알키오네,황소자리 α A,η Tau,Tau,Tau,match,different_base,not_verified
+21421,Aldebaran,알데바란,황소자리 α,α Tau,Tau,Tau,match,match_base,not_verified
+105199,Alderamin,알데라민,세페우스자리 α,α Cep,Cep,Cep,match,match_base,not_verified
+108085,Aldhanab,알다나브,두루미자리 γ,γ Gru,Gru,Gru,match,match_base,not_verified
+83895,Aldhibah,알디바흐,용자리 ζ A,ζ Dra,Dra,Dra,match,match_base,not_verified
+101421,Aldulfin,알둘핀,돌고래자리 ε,ε Del,Del,Del,match,match_base,not_verified
+106032,Alfirk,알피르크,세페우스자리 β Aa,β Cep,Cep,Cep,match,match_base,not_verified
+100064,Algedi,알게디,염소자리 α2 A,α2 Cap,Cap,Cap,match,match_base,not_verified
+1067,Algenib,알게니브,페가수스자리 γ,γ Peg,Peg,Peg,match,match_base,not_verified
+50583,Algieba,알기에바,사자자리 γ1,γ1 Leo,Leo,Leo,match,match_base,not_verified
+14576,Algol,알골,페르세우스자리 β Aa1,β Per,Per,Per,match,match_base,not_verified
+60965,Algorab,알고라브,까마귀자리 δ A,δ Crv,Crv,Crv,match,match_base,not_verified
+31681,Alhena,알헤나,쌍둥이자리 γ Aa,γ Gem,Gem,Gem,match,match_base,not_verified
+62956,Alioth,알리오스,큰곰자리 ε,ε UMa,UMa,UMa,match,match_base,not_verified
+102488,Aljanah,알자나흐,백조자리 ε Aa,ε Cyg,Cyg,Cyg,match,match_base,not_verified
+67301,Alkaid,알카이드,큰곰자리 η,η UMa,UMa,UMa,match,match_base,not_verified
+75411,Alkalurops,알칼루롭스,목동자리 μ1 Aa,μ Boo,Boo,Boo,match,match_base,not_verified
+44471,Alkaphrah,알카프라흐,큰곰자리 κ A,κ UMa,UMa,UMa,match,match_base,not_verified
+115623,Alkarab,알카라브,페가수스자리 υ,υ Peg,Peg,Peg,match,match_base,not_verified
+53740,Alkes,알케스,컵자리 α,α Crt,Crt,Crt,match,match_base,not_verified
+23416,Almaaz,알마즈,마차부자리 ε,ε Aur,Aur,Aur,match,match_base,not_verified
+9640,Almach,알마크,안드로메다자리 γ1,γ And,And,And,match,match_base,not_verified
+109268,Alnair,알나이르,두루미자리 α,α Gru,Gru,Gru,match,match_base,not_verified
+88635,Alnasl,알나슬,궁수자리 γ2,γ2 Sgr,Sgr,Sgr,match,match_base,not_verified
+26311,Alnilam,알닐람,오리온자리 ε,ε Ori,Ori,Ori,match,match_base,not_verified
+26727,Alnitak,알니탁,오리온자리 ζ Aa,ζ Ori,Ori,Ori,match,match_base,not_verified
+80112,Alniyat,알니얏,전갈자리 σ Aa1,σ Sco,Sco,Sco,match,match_base,not_verified
+46390,Alphard,알파르드,바다뱀자리 α,α Hya,Hya,Hya,match,match_base,not_verified
+76267,Alphecca,알페카,북쪽왕관자리 α,α CrB,CrB,CrB,match,match_base,not_verified
+677,Alpheratz,알페라츠,안드로메다자리 α Aa,α And,And,And,match,match_base,not_verified
+7097,Alpherg,알페르그,물고기자리 η A,η Psc,Psc,Psc,match,match_base,not_verified
+83608,Alrakis,알라키스,용자리 μ A,μ Dra,Dra,Dra,match,match_base,not_verified
+9487,Alrescha,알레샤,물고기자리 α A,α Psc,Psc,Psc,match,match_base,not_verified
+86782,Alruba,알루바,용자리HD 161693,,Dra,Dra,match,unknown,not_verified
+96100,Alsafi,알사피,용자리 σ,σ Dra,Dra,Dra,match,match_base,not_verified
+41075,Alsciaukat,알샤우캇,살쾡이자리 31,31 Lyn,Lyn,Lyn,match,unknown,not_verified
+42913,Alsephina,알세피나,돛자리 δ,δ Vel,Vel,Vel,match,match_base,not_verified
+98036,Alshain,알샤인,독수리자리 β A,β Aql,Aql,Aql,match,match_base,not_verified
+100310,Alshat,알샷,염소자리 ν A,ν Cap,Cap,Cap,match,match_base,not_verified
+97649,Altair,알타이르,독수리자리 α,α Aql,Aql,Aql,match,match_base,not_verified
+94376,Altais,알타이스,용자리 δ,δ Dra,Dra,Dra,match,match_base,not_verified
+46750,Alterf,알테르프,사자자리 λ,λ Leo,Leo,Leo,match,match_base,not_verified
+35904,Aludra,알우드라,큰개자리 η,η CMa,CMa,CMa,match,match_base,not_verified
+55203,Alula Australis,알울라 오스트랄리스,큰곰자리 ξ Aa,ξ UMa,UMa,UMa,match,match_base,not_verified
+55219,Alula Borealis,알울라 보레알리스,큰곰자리 ν,ν UMa,UMa,UMa,match,match_base,not_verified
+92946,Alya,알야,뱀자리 θ A,θ1 Ser,Ser,Ser,match,match_base,not_verified
+32362,Alzirr,알지르,쌍둥이자리 ξ,ξ Gem,Gem,Gem,match,match_base,not_verified
+110003,Ancha,안카,물병자리 θ,θ Aqr,Aqr,Aqr,match,match_base,not_verified
+13288,Angetenar,안게테나르,에리다누스자리 τ2,τ2 Eri,Eri,Eri,match,match_base,not_verified
+2081,Ankaa,안카,봉황자리 α,α Phe,Phe,Phe,match,match_base,not_verified
+95771,Anser,안세르,여우자리 α,α Vul,Vul,Vul,match,match_base,not_verified
+80763,Antares,안타레스,전갈자리 α A,α Sco,Sco,Sco,match,match_base,not_verified
+69673,Arcturus,아크투루스,목동자리 α,α Boo,Boo,Boo,match,match_base,not_verified
+95294,Arkab Posterior,아르카브 포스테리오르,궁수자리 β2,β2 Sgr,Sgr,Sgr,match,match_base,not_verified
+95241,Arkab Prior,아르카브 프리오르,궁수자리 β1,β1 Sgr,Sgr,Sgr,match,match_base,not_verified
+25985,Arneb,아르네브,토끼자리 α A,α Lep,Lep,Lep,match,match_base,not_verified
+93506,Ascella,아셀라,궁수자리 ζ A,ζ Sgr,Sgr,Sgr,match,match_base,not_verified
+42911,Asellus Australis,아셀루스 오스트랄리스,게자리 δ Aa,δ Cnc,Cnc,Cnc,match,match_base,not_verified
+42806,Asellus Borealis,아셀루스 보레알리스,게자리 γ Aa,γ Cnc,Cnc,Cnc,match,match_base,not_verified
+43109,Ashlesha,아슐레샤,바다뱀자리 ε A,ε Hya,Hya,Hya,match,match_base,not_verified
+45556,Aspidiske,아스피디스케,용골자리 ι,ι Car,Car,Car,match,match_base,not_verified
+17579,Asterope,아스테로페,황소자리 21 A,21 Tau,Tau,Tau,match,unknown,not_verified
+80331,Athebyne,아테바인,용자리 η A,η Dra,Dra,Dra,match,match_base,not_verified
+17448,Atik,아틱,페르세우스자리 ο A,ο Per,Per,Per,match,match_base,not_verified
+17847,Atlas,아틀라스,황소자리 27 Aa1,27 Tau,Tau,Tau,match,unknown,not_verified
+82273,Atria,아트리아,남쪽삼각형자리 α,α TrA,TrA,TrA,match,match_base,not_verified
+41037,Avior,아비오르,용골자리 ε A,ε Car,Car,Car,match,match_base,not_verified
+107136,Azelfafage,아젤파파게,백조자리 π1,π1 Cyg,Cyg,Cyg,match,match_base,not_verified
+13701,Azha,아즈하,에리다누스자리 η,η Eri,Eri,Eri,match,match_base,not_verified
+38170,Azmidi,아즈미디,고물자리 ξ Aa,ξ Pup,Pup,Pup,match,match_base,not_verified
+87937,Barnard's Star,바너드 별,뱀주인자리GJ 699,V2500 Oph,Oph,Oph,match,unknown,not_verified
+8645,Baten Kaitos,바텐 카이토스,고래자리 ζ Aa,ζ Cet,Cet,Cet,match,match_base,not_verified
+20535,Beemim,베밈,에리다누스자리 υ3,υ3 Eri,Eri,Eri,match,match_base,not_verified
+19587,Beid,베이드,에리다누스자리 ο1,ο1 Eri,Eri,Eri,match,match_base,not_verified
+25336,Bellatrix,벨라트릭스,오리온자리 α Aa,γ Ori,Ori,Ori,match,different_base,not_verified
+27989,Betelgeuse,베텔게우스,오리온자리 α Aa,α Ori,Ori,Ori,match,match_base,not_verified
+13209,Bharani,바라니,양자리 41 Aa,41 Ari,Ari,Ari,match,unknown,not_verified
+109427,Biham,비함,페가수스자리 θ,θ Peg,Peg,Peg,match,match_base,not_verified
+14838,Botein,보테인,양자리 δ,δ Ari,Ari,Ari,match,match_base,not_verified
+73714,Brachium,브라키움,천칭자리 σ A,σ Lib,Lib,Lib,match,match_base,not_verified
+106786,Bunda,분다,물병자리 ξ A,ξ Aqr,Aqr,Aqr,match,match_base,not_verified
+30438,Canopus,카노푸스,용골자리 α A,α Car,Car,Car,match,match_base,not_verified
+24608,Capella,카펠라,마차부자리 α Aa,α Aur,Aur,Aur,match,match_base,not_verified
+746,Caph,카프,카시오페이아자리 β A,β Cas,Cas,Cas,match,match_base,not_verified
+36850,Castor,카스토르,쌍둥이자리 α Aa,α Gem,Gem,Gem,match,match_base,not_verified
+4422,Castula,카스툴라,카시오페이아자리 υ2,υ2 Cas,Cas,Cas,match,match_base,not_verified
+86742,Cebalrai,케발라이,뱀주인자리 β,β Oph,Oph,Oph,match,match_base,not_verified
+17489,Celaeno,켈라에노,황소자리 16,16 Tau,Tau,Tau,match,unknown,not_verified
+20894,Chamukuy,차무쿠이,황소자리 θ2 Aa,θ2 Tau,Tau,Tau,match,match_base,not_verified
+61317,Chara,카라,사냥개자리 β Aa,β CVn,CVn,CVn,match,match_base,not_verified
+54879,Chertan,체르탄,사자자리 θ,θ Leo,Leo,Leo,match,match_base,not_verified
+63125,Cor Caroli,코르 카롤리,사냥개자리 α2 Aa,α2 CVn,CVn,CVn,match,match_base,not_verified
+80463,Cujam,쿠잠,헤르쿨레스자리 ω A,ω Her,,Her,unknown,match_base,not_verified
+23875,Cursa,쿠르사,에리다누스자리 β,β Eri,Eri,Eri,match,match_base,not_verified
+100345,Dabih,다비흐,염소자리 β1 Aa,β1 Cap,Cap,Cap,match,match_base,not_verified
+14879,Dalim,달림,화로자리 α A,α For,For,For,match,match_base,not_verified
+102098,Deneb,데네브,백조자리 α,α Cyg,Cyg,Cyg,match,match_base,not_verified
+107556,Deneb Algedi,데네브 알게디,염소자리 δ Aa,δ Cap,Cap,Cap,match,match_base,not_verified
+57632,Denebola,데네볼라,사자자리 β,β Leo,Leo,Leo,match,match_base,not_verified
+64241,Diadem,디아뎀,머리털자리 α A,α Com,Com,Com,match,match_base,not_verified
+3419,Diphda,디프다,고래자리 β,β Cet,Cet,Cet,match,match_base,not_verified
+78401,Dschubba,드슈바,전갈자리 δ A,δ Sco,Sco,Sco,match,match_base,not_verified
+54061,Dubhe,두베,큰곰자리 α A,α UMa,UMa,UMa,match,match_base,not_verified
+86614,Dziban,지반,용자리 ψ1 A,ψ1 Dra,Dra,Dra,match,match_base,not_verified
+75458,Edasich,에다시크,용자리 ι,ι Dra,Dra,Dra,match,match_base,not_verified
+17499,Electra,엘렉트라,황소자리 17,17 Tau,Tau,Tau,match,unknown,not_verified
+70755,Elgafar,엘가파르,처녀자리 φ A,ϕ Vir,Vir,Vir,match,match_base,not_verified
+29034,Elkurud,엘쿠루드,비둘기자리 θ,θ Col,Col,Col,match,match_base,not_verified
+25428,Elnath,엘나스,황소자리 β,β Tau,Tau,Tau,match,match_base,not_verified
+87833,Eltanin,엘타닌,용자리 γ,γ Dra,Dra,Dra,match,match_base,not_verified
+107315,Enif,에니프,페가수스자리 ε,ε Peg,Peg,Peg,match,match_base,not_verified
+116727,Errai,에라이,세페우스자리 γ Aa,γ Cep,Cep,Cep,match,match_base,not_verified
+78265,Fang,팡,전갈자리 π Aa,π Sco,Sco,Sco,match,match_base,not_verified
+97165,Fawaris,파와리스,백조자리 δ A,δ Cyg,Cyg,Cyg,match,match_base,not_verified
+48615,Felis,펠리스,바다뱀자리HD 85951,,Hya,Hya,match,unknown,not_verified
+113368,Fomalhaut,포말하우트,남쪽물고기자리 α A,α PsA,PsA,PsA,match,match_base,not_verified
+2920,Fulu,풀루,카시오페이아자리 ζ,ζ Cas,Cas,Cas,match,match_base,not_verified
+113889,Fumalsamakah,푸말사마카흐,물고기자리 β,β Psc,Psc,Psc,match,match_base,not_verified
+30122,Furud,푸루드,큰개자리 ζ Aa,ζ CMa,CMa,CMa,match,match_base,not_verified
+87261,Fuyue,푸웨,전갈자리 G,G Sco,Sco,Sco,match,unknown,not_verified
+61084,Gacrux,가크룩스,남십자자리 γ,γ Cru,Cru,Cru,match,match_base,not_verified
+56211,Giausar,기아우사르,용자리 λ,λ Dra,Dra,Dra,match,match_base,not_verified
+59803,Gienah,기에나흐,까마귀자리 γ A,γ Crv,Crv,Crv,match,match_base,not_verified
+60260,Ginan,기난,남십자자리 ε,ε Cru,Cru,Cru,match,match_base,not_verified
+36188,Gomeisa,고메이사,작은개자리 β A,β CMi,CMi,CMi,match,match_base,not_verified
+87585,Grumium,그루미움,용자리 ξ A,ξ Dra,Dra,Dra,match,match_base,not_verified
+77450,Gudja,구디아,뱀자리 κ,κ Ser,Ser,Ser,match,match_base,not_verified
+84405,Guniibuu,구니부,뱀주인자리 36 A,36 Oph,Oph,Oph,match,unknown,not_verified
+68702,Hadar,하다르,센타우루스자리 β Aa,β Cen,Cen,Cen,match,match_base,not_verified
+23767,Haedus,하에두스,마차부자리 η,η Aur,Aur,Aur,match,match_base,not_verified
+9884,Hamal,하말,양자리 α,α Ari,Ari,Ari,match,match_base,not_verified
+23015,Hassaleh,하살레,마차부자리 ι,ι Aur,Aur,Aur,match,match_base,not_verified
+26241,Hatysa,하트샤,오리온자리 ι,ι Ori,Ori,Ori,match,match_base,not_verified
+66249,Heze,헤제,처녀자리 ζ A,ζ Vir,Vir,Vir,match,match_base,not_verified
+112029,Homam,호맘,페가수스자리 ζ A,ζ Peg,Peg,Peg,match,match_base,not_verified
+78104,Iklil,이크릴,전갈자리 ρ Aa,ρ Sco,Sco,Sco,match,match_base,not_verified
+59747,Imai,이마이,남십자자리 δ,δ Cru,Cru,Cru,match,match_base,not_verified
+72105,Izar,이자르,목동자리 ε A,ε Boo,Boo,Boo,match,match_base,not_verified
+79374,Jabbah,자바,전갈자리 ν Aa,ν Sco,Sco,Sco,match,match_base,not_verified
+37265,Jishui,지수이,쌍둥이자리 ο,ο Gem,Gem,Gem,match,match_base,not_verified
+12706,Kaffaljidhma,카팔지드마,고래자리 γ A,γ Cet,Cet,Cet,match,match_base,not_verified
+69427,Kang,캉,처녀자리 κ,κ Vir,Vir,Vir,match,match_base,not_verified
+90185,Kaus Australis,카우스 오스트랄리스,궁수자리 ε,ε Sgr,Sgr,Sgr,match,match_base,not_verified
+90496,Kaus Borealis,카우스 보레알리스,궁수자리 λ,λ Sgr,Sgr,Sgr,match,match_base,not_verified
+89931,Kaus Media,카우스 메디아,궁수자리 δ,δ Sgr,Sgr,Sgr,match,match_base,not_verified
+19849,Keid,케이드,에리다누스자리 ο2 A,ο2 Eri,Eri,Eri,match,match_base,not_verified
+69974,Khambalia,캄발리아,처녀자리 λ A,λ Vir,Vir,Vir,match,match_base,not_verified
+104987,Kitalpha,키탈파,조랑말자리 α A,α Equ,Equ,Equ,match,match_base,not_verified
+72607,Kochab,코카브,작은곰자리 β,β UMi,UMi,UMi,match,match_base,not_verified
+80816,Kornephoros,코르네포로스,헤르쿨레스자리 β Aa,β Her,,Her,unknown,match_base,not_verified
+61359,Kraz,크라즈,까마귀자리 β,β Crv,Crv,Crv,match,match_base,not_verified
+108917,Kurhah,쿠르하,세페우스자리 ξ Aa,ξ Cep,Cep,Cep,match,match_base,not_verified
+82396,Larawag,라라와그,전갈자리 ε,ε Sco,Sco,Sco,match,match_base,not_verified
+62223,La Superba,라 수페르바,사냥개자리 Y,Y CVn,CVn,CVn,match,unknown,not_verified
+85696,Lesath,레사스,전갈자리 υ,υ Sco,Sco,Sco,match,match_base,not_verified
+13061,Lilii Borea,릴리 보레아,양자리 39,39 Ari,Ari,Ari,match,unknown,not_verified
+85693,Maasym,마심,헤르쿨레스자리 λ,λ Her,,Her,unknown,match_base,not_verified
+28380,Mahasim,마하심,마차부자리 θ A,θ Aur,Aur,Aur,match,match_base,not_verified
+17573,Maia,마이아,황소자리 20,20 Tau,Tau,Tau,match,unknown,not_verified
+80883,Marfik,마르픽,뱀주인자리 λ A,λ Oph,Oph,Oph,match,match_base,not_verified
+113963,Markab,마르카브,페가수스자리 α,α Peg,Peg,Peg,match,match_base,not_verified
+45941,Markeb,마르케브,돛자리 κ,κ Vel,Vel,Vel,match,match_base,not_verified
+79043,Marsic,마르식,헤르쿨레스자리 κ A,κ Her,,Her,unknown,match_base,not_verified
+112158,Matar,마타르,페가수스자리 η Aa,η Peg,Peg,Peg,match,match_base,not_verified
+32246,Mebsuta,멥수타,쌍둥이자리 ε,ε Gem,Gem,Gem,match,match_base,not_verified
+59774,Megrez,메그레즈,큰곰자리 δ,δ UMa,UMa,UMa,match,match_base,not_verified
+26207,Meissa,메이사,오리온자리 λ A,λ Ori,Ori,Ori,match,match_base,not_verified
+34088,Mekbuda,멕부다,쌍둥이자리 ζ Aa,ζ Gem,Gem,Gem,match,match_base,not_verified
+42556,Meleph,멜레프,게자리 ε Aa,ε Cnc,Cnc,Cnc,match,match_base,not_verified
+28360,Menkalinan,멘칼리난,마차부자리 β Aa,β Aur,Aur,Aur,match,match_base,not_verified
+14135,Menkar,멘카르,고래자리 α,α Cet,Cet,Cet,match,match_base,not_verified
+68933,Menkent,멘켄트,센타우루스자리 θ,θ Cen,Cen,Cen,match,match_base,not_verified
+18614,Menkib,멘키브,페르세우스자리 ξ,ξ Per,Per,Per,match,match_base,not_verified
+53910,Merak,메라크,큰곰자리 β,β UMa,UMa,UMa,match,match_base,not_verified
+72487,Merga,메르가,목동자리 38,38 Boo,Boo,Boo,match,unknown,not_verified
+94114,Meridiana,메리디아나,남쪽왕관자리 α,α CrA,CrA,CrA,match,match_base,not_verified
+17608,Merope,메로페,황소자리 23 Aa,23 Tau,Tau,Tau,match,unknown,not_verified
+45238,Miaplacidus,미아플라시두스,용골자리 β,β Car,Car,Car,match,match_base,not_verified
+62434,Mimosa,미모사,남십자자리 β,β Cru,Cru,Cru,match,match_base,not_verified
+42402,Minchir,민키르,바다뱀자리 σ,σ Hya,Hya,Hya,match,match_base,not_verified
+63090,Minelauva,미넬라우바,처녀자리 δ,δ Vir,Vir,Vir,match,match_base,not_verified
+25930,Mintaka,민타카,오리온자리 δ Aa,δ Ori,Ori,Ori,match,match_base,not_verified
+10826,Mira,미라,고래자리 ο Aa,ο Cet,Cet,Cet,match,match_base,not_verified
+5447,Mirach,미라크,안드로메다자리 β,β And,And,And,match,match_base,not_verified
+13268,Miram,미람,페르세우스자리 η A,η Per,Per,Per,match,match_base,not_verified
+15863,Mirfak,미르팍,페르세우스자리 α,α Per,Per,Per,match,match_base,not_verified
+30324,Mirzam,미르잠,큰개자리 β,β CMa,CMa,CMa,match,match_base,not_verified
+14668,Misam,미삼,페르세우스자리 κ Aa,κ Per,Per,Per,match,match_base,not_verified
+65378,Mizar,미자르,큰곰자리 ζ Aa,ζ UMa,UMa,UMa,match,match_base,not_verified
+8796,Mothallah,모탈라,삼각형자리 α,α Tri,Tri,Tri,match,match_base,not_verified
+34045,Muliphein,물리페인,큰개자리 γ,γ CMa,CMa,CMa,match,match_base,not_verified
+67927,Muphrid,무프리드,목동자리 η Aa,η Boo,Boo,Boo,match,match_base,not_verified
+41704,Muscida,무시다,큰곰자리 ο A,ο UMa,UMa,UMa,match,match_base,not_verified
+39429,Naos,나오스,고물자리 ζ,ζ Pup,Pup,Pup,match,match_base,not_verified
+44946,Nahn,나흔,게자리 ξ A,ξ Cnc,Cnc,Cnc,match,match_base,not_verified
+106985,Nashira,나시라,염소자리 γ A,γ Cap,Cap,Cap,match,match_base,not_verified
+73555,Nekkar,네카르,목동자리 β,β Boo,Boo,Boo,match,match_base,not_verified
+7607,Nembus,넴부스,안드로메다자리 51,51 And,And,And,match,unknown,not_verified
+25606,Nihal,니할,토끼자리 β A,β Lep,Lep,Lep,match,match_base,not_verified
+92855,Nunki,눈키,궁수자리 σ Aa,σ Sgr,Sgr,Sgr,match,match_base,not_verified
+75695,Nusakan,누사칸,북쪽왕관자리 β A,β CrB,CrB,CrB,match,match_base,not_verified
+93747,Okab,오카브,독수리자리 ζ A,ζ Aql,Aql,Aql,match,match_base,not_verified
+81266,Paikauhale,파이카우할레,전갈자리 τ A,τ Sco,Sco,Sco,match,match_base,not_verified
+100751,Peacock,피콕,공작자리 α Aa,α Pav,Pav,Pav,match,match_base,not_verified
+26634,Phact,팍트,비둘기자리 α,α Col,Col,Col,match,match_base,not_verified
+58001,Phecda,페크다,큰곰자리 γ,γ UMa,UMa,UMa,match,match_base,not_verified
+75097,Pherkad,페르카드,작은곰자리 γ,γ UMi,UMi,UMi,match,match_base,not_verified
+40881,Piautos,피아우토스,게자리 λ,λ Cnc,Cnc,Cnc,match,match_base,not_verified
+82545,Pipirima,피피리마,전갈자리 μ2 A,μ2 Sco,Sco,Sco,match,match_base,not_verified
+17851,Pleione,플레이오네,황소자리 28 Aa,28 Tau,Tau,Tau,match,unknown,not_verified
+11767,Polaris,폴라리스,작은곰자리 α Aa,α UMi,UMi,UMi,match,match_base,not_verified
+104382,Polaris Australis,폴라리스 오스트랄리스,팔분의자리 σ,σ Oct,Oct,Oct,match,match_base,not_verified
+89341,Polis,폴리스,궁수자리 μ1 Aa,μ Sgr,Sgr,Sgr,match,match_base,not_verified
+37826,Pollux,폴룩스,쌍둥이자리 β,β Gem,Gem,Gem,match,match_base,not_verified
+61941,Porrima,포리마,처녀자리 γ A,γ Vir,Vir,Vir,match,match_base,not_verified
+53229,Praecipua,프레시푸아,작은사자자리 46,46 LMi,LMi,LMi,match,unknown,not_verified
+20205,Prima Hyadum,프리마 히아둠,황소자리 γ A,γ Tau,Tau,Tau,match,match_base,not_verified
+37279,Procyon,프로키온,작은개자리 α A,α CMi,CMi,CMi,match,match_base,not_verified
+29655,Propus,프로푸스,쌍둥이자리 η A,η Gem,Gem,Gem,match,match_base,not_verified
+70890,Proxima Centauri,프록시마 센타우리,센타우루스자리 α CGJ 551,α Cen,Cen,Cen,match,match_base,not_verified
+17378,Rana,라나,에리다누스자리 δ,δ Eri,Eri,Eri,match,match_base,not_verified
+48455,Rasalas,라스알라스,사자자리 μ,μ Leo,Leo,Leo,match,match_base,not_verified
+84345,Rasalgethi,라스알게티,헤르쿨레스자리 α1 Aa,α1 Her,,Her,unknown,match_base,not_verified
+86032,Rasalhague,라스알하게,뱀주인자리 α A,α Oph,Oph,Oph,match,match_base,not_verified
+85670,Rastaban,라스타반,용자리 β A,β Dra,Dra,Dra,match,match_base,not_verified
+49669,Regulus,레굴루스,사자자리 α A,α Leo,Leo,Leo,match,match_base,not_verified
+5737,Revati,레바티,물고기자리 ζ A,ζ Psc,Psc,Psc,match,match_base,not_verified
+24436,Rigel,리겔,오리온자리 β A,β Ori,Ori,Ori,match,match_base,not_verified
+71683,Rigil Kentaurus,리길 켄타우로스,센타우루스자리 α A,α Cen,Cen,Cen,match,match_base,not_verified
+101769,Rotanev,로타네브,돌고래자리 β A,β Del,Del,Del,match,match_base,not_verified
+6686,Ruchbah,루크바,카시오페이아자리 δ Aa,δ Cas,Cas,Cas,match,match_base,not_verified
+95347,Rukbat,루크밧,궁수자리 α,α Sgr,Sgr,Sgr,match,match_base,not_verified
+84012,Sabik,사빅,뱀주인자리 η A,η Oph,Oph,Oph,match,match_base,not_verified
+23453,Saclateni,사클라테니,마차부자리 ζ A,ζ Aur,Aur,Aur,match,match_base,not_verified
+110395,Sadachbia,사다흐비아,물병자리 γ Aa,γ Aqr,Aqr,Aqr,match,match_base,not_verified
+112748,Sadalbari,사달바리,페가수스자리 μ,μ Peg,Peg,Peg,match,match_base,not_verified
+109074,Sadalmelik,사달멜리크,물병자리 α A,α Aqr,Aqr,Aqr,match,match_base,not_verified
+106278,Sadalsuud,사달수드,물병자리 β A,β Aqr,Aqr,Aqr,match,match_base,not_verified
+100453,Sadr,사드르,백조자리 γ A,γ Cyg,Cyg,Cyg,match,match_base,not_verified
+27366,Saiph,사이프,오리온자리 κ,κ Ori,Ori,Ori,match,match_base,not_verified
+115250,Salm,살름,페가수스자리 τ,τ Peg,Peg,Peg,match,match_base,not_verified
+86228,Sargas,사르가스,전갈자리 θ A,θ Sco,Sco,Sco,match,match_base,not_verified
+84379,Sarin,사린,헤르쿨레스자리 δ Aa,δ Her,,Her,unknown,match_base,not_verified
+21594,Sceptrum,셉트룸,에리다누스자리 53 A,53 Eri,Eri,Eri,match,unknown,not_verified
+113881,Scheat,셰아트,페가수스자리 β,β Peg,Peg,Peg,match,match_base,not_verified
+3179,Schedar,셰다르,카시오페이아자리 α,α Cas,Cas,Cas,match,match_base,not_verified
+20455,Secunda Hyadum,세쿤다 히아둠,황소자리 δ1 Aa,δ1 Tau,Tau,Tau,match,match_base,not_verified
+8886,Segin,세긴,카시오페이아자리 ε,ε Cas,Cas,Cas,match,match_base,not_verified
+71075,Seginus,세기누스,목동자리 γ Aa,γ Boo,Boo,Boo,match,match_base,not_verified
+96757,Sham,샴,화살자리 α,α Sge,Sge,Sge,match,match_base,not_verified
+85927,Shaula,샤울라,전갈자리 λ Aa,λ Sco,Sco,Sco,match,match_base,not_verified
+92420,Sheliak,셸리악,거문고자리 β Aa1,β Lyr,Lyr,Lyr,match,match_base,not_verified
+8903,Sheratan,셰라탄,양자리 β A,β Ari,Ari,Ari,match,match_base,not_verified
+32349,Sirius,시리우스,큰개자리 α A,α CMa,CMa,CMa,match,match_base,not_verified
+111710,Situla,시툴라,물병자리 κ A,κ Aqr,Aqr,Aqr,match,match_base,not_verified
+113136,Skat,스카트,물병자리 δ A,δ Aqr,Aqr,Aqr,match,match_base,not_verified
+65474,Spica,스피카,처녀자리 α Aa,α Vir,Vir,Vir,match,match_base,not_verified
+101958,Sualocin,수알로킨,돌고래자리 α Aa,α Del,Del,Del,match,match_base,not_verified
+47508,Subra,수브라,사자자리 ο Aa,ο Leo,Leo,Leo,match,match_base,not_verified
+44816,Suhail,수하일,돛자리 λ,λ Vel,Vel,Vel,match,match_base,not_verified
+93194,Sulafat,술라팟,거문고자리 γ,γ Lyr,Lyr,Lyr,match,match_base,not_verified
+69701,Syrma,시르마,처녀자리 ι,ι Vir,Vir,Vir,match,match_base,not_verified
+22449,Tabit,타빗,오리온자리 π3,π3 Ori,Ori,Ori,match,match_base,not_verified
+57399,Taiyangshou,타이양서우,큰곰자리 χ,χ UMa,UMa,UMa,match,match_base,not_verified
+63076,Taiyi,타이이,용자리 8,8 Dra,Dra,Dra,match,unknown,not_verified
+44127,Talitha,탈리타,큰곰자리 ι Aa,ι UMa,UMa,UMa,match,match_base,not_verified
+50801,Tania Australis,타니아 오스트랄리스,큰곰자리 μ A,μ UMa,UMa,UMa,match,match_base,not_verified
+50372,Tania Borealis,타니아 보레알리스,큰곰자리 λ A,λ UMa,UMa,UMa,match,match_base,not_verified
+97278,Tarazed,타라제드,독수리자리 γ,γ Aql,Aql,Aql,match,match_base,not_verified
+40526,Tarf,타르프,게자리 β A,β Cnc,Cnc,Cnc,match,match_base,not_verified
+17531,Taygeta,타이게타,황소자리 19 Aa,19 Tau,Tau,Tau,match,unknown,not_verified
+40167,Tegmine,테그미네,게자리 ζ1 A,ζ Cnc,Cnc,Cnc,match,match_base,not_verified
+30343,Tejat,테잣,쌍둥이자리 μ Aa,μ Gem,Gem,Gem,match,match_base,not_verified
+98066,Terebellum,테레벨룸,궁수자리 ω A,ω Sgr,Sgr,Sgr,match,match_base,not_verified
+21393,Theemin,테민,에리다누스자리 υ2,υ2 Eri,Eri,Eri,match,match_base,not_verified
+68756,Thuban,투반,용자리 α A,α Dra,Dra,Dra,match,match_base,not_verified
+112122,Tiaki,티아키,두루미자리 β,β Gru,Gru,Gru,match,match_base,not_verified
+26451,Tianguan,톈관,황소자리 ζ A,ζ Tau,Tau,Tau,match,match_base,not_verified
+62423,Tianyi,톈이,용자리 7,7 Dra,Dra,Dra,match,unknown,not_verified
+71681,Toliman,톨리만,센타우루스자리 α B,α Cen,Cen,Cen,match,match_base,not_verified
+8198,Torcular,토르쿨라,물고기자리 ο A,ο Psc,Psc,Psc,match,match_base,not_verified
+39757,Tureis,투레이스,고물자리 ρ A,ρ Pup,Pup,Pup,match,match_base,not_verified
+47431,Ukdah,우크다,바다뱀자리 ι,ι Hya,Hya,Hya,match,match_base,not_verified
+77070,Unukalhai,우누칼하이,뱀자리 α,α Ser,Ser,Ser,match,match_base,not_verified
+91262,Vega,베가,거문고자리 α,α Lyr,Lyr,Lyr,match,match_base,not_verified
+63608,Vindemiatrix,빈데미아트릭스,처녀자리 ε,ε Vir,Vir,Vir,match,match_base,not_verified
+35550,Wasat,와삿,쌍둥이자리 δ Aa,δ Gem,Gem,Gem,match,match_base,not_verified
+27628,Wazn,와즌,비둘기자리 β,β Col,Col,Col,match,match_base,not_verified
+34444,Wezen,웨젠,큰개자리 δ,δ CMa,CMa,CMa,match,match_base,not_verified
+5348,Wurren,우렌,봉황자리 ζ Aa,ζ Phe,Phe,Phe,match,match_base,not_verified
+82514,Xamidimura,하미디무라,전갈자리 μ1 Aa,μ1 Sco,Sco,Sco,match,match_base,not_verified
+69732,Xuange,쉬안거,목동자리 λ,λ Boo,Boo,Boo,match,match_base,not_verified
+79882,Yed Posterior,예드 포스테리오르,뱀주인자리 ε,ε Oph,Oph,Oph,match,match_base,not_verified
+79593,Yed Prior,예드 프리오르,뱀주인자리 δ,δ Oph,Oph,Oph,match,match_base,not_verified
+85822,Yildun,일둔,작은곰자리 δ,δ UMi,UMi,UMi,match,match_base,not_verified
+60129,Zaniah,자니아흐,처녀자리 η Aa,η Vir,Vir,Vir,match,match_base,not_verified
+18543,Zaurak,자우락,에리다누스자리 γ,γ Eri,Eri,Eri,match,match_base,not_verified
+57757,Zavijava,자비야바,처녀자리 β,β Vir,Vir,Vir,match,match_base,not_verified
+48356,Zhang,장,바다뱀자리 υ1 A,υ1 Hya,Hya,Hya,match,match_base,not_verified
+15197,Zibal,지발,에리다누스자리 ζ Aa,ζ Eri,Eri,Eri,match,match_base,not_verified
+54872,Zosma,조스마,사자자리 δ,δ Leo,Leo,Leo,match,match_base,not_verified
+72622,Zubenelgenubi,주벤엘게누비,천칭자리 α2 Aa,α2 Lib,Lib,Lib,match,match_base,not_verified
+76333,Zubenelhakrabi,주벤엘하크라비,천칭자리 γ A,γ Lib,Lib,Lib,match,match_base,not_verified
+74785,Zubeneschamali,주벤에샤말리,천칭자리 β,β Lib,Lib,Lib,match,match_base,not_verified

@@ -17,3 +17,13 @@ data/processed/cheongju/topographic_map_v2_5000/cheongju_only/layers/
 data/processed/cheongju/*
 !data/processed/cheongju/GIS건물통합정보_청주시_20261109.zip
 !data/processed/cheongju/GIS건물통합정보_청주시_20261109.metadata.json
+
+# Local credentials
+.env.local
+
+# Local documentation stays out of the public repository
+/docs
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]

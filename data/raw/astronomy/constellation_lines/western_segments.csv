@@ -1,0 +1,677 @@
+"constellation","abbreviation","segment","hip_start","hip_end"
+"Aquila","Aql",1,98036,97649
+"Aquila","Aql",2,97649,97278
+"Aquila","Aql",3,97649,95501
+"Aquila","Aql",4,95501,97804
+"Aquila","Aql",5,99473,97804
+"Aquila","Aql",6,95501,93747
+"Aquila","Aql",7,93747,93244
+"Aquila","Aql",8,95501,93805
+"Andromeda","And",1,677,3092
+"Andromeda","And",2,3092,5447
+"Andromeda","And",3,9640,5447
+"Andromeda","And",4,5447,4436
+"Andromeda","And",5,4436,3881
+"Sculptor","Scl",1,116231,4577
+"Sculptor","Scl",2,4577,115102
+"Sculptor","Scl",3,115102,116231
+"Ara","Ara",1,88714,85792
+"Ara","Ara",2,85792,83081
+"Ara","Ara",3,83081,82363
+"Ara","Ara",4,82363,85727
+"Ara","Ara",5,85727,85267
+"Ara","Ara",6,85267,85258
+"Ara","Ara",7,85258,88714
+"Libra","Lib",1,77853,76333
+"Libra","Lib",2,76333,74785
+"Libra","Lib",3,74785,72622
+"Libra","Lib",4,72622,73714
+"Libra","Lib",5,73714,76333
+"Cetus","Cet",1,10324,11484
+"Cetus","Cet",2,8102,3419
+"Cetus","Cet",3,3419,1562
+"Cetus","Cet",4,3419,5364
+"Cetus","Cet",5,5364,6537
+"Cetus","Cet",6,6537,8645
+"Cetus","Cet",7,8645,11345
+"Cetus","Cet",8,11345,12390
+"Cetus","Cet",9,12390,12770
+"Cetus","Cet",10,12770,11783
+"Cetus","Cet",11,11783,8102
+"Cetus","Cet",12,10826,12390
+"Cetus","Cet",13,10826,12387
+"Cetus","Cet",14,12387,12706
+"Cetus","Cet",15,12706,14135
+"Cetus","Cet",16,14135,13954
+"Cetus","Cet",17,13954,12828
+"Cetus","Cet",18,12828,11484
+"Cetus","Cet",19,11484,12093
+"Cetus","Cet",20,12093,12706
+"Aries","Ari",1,13209,9884
+"Aries","Ari",2,9884,8903
+"Aries","Ari",3,8903,8832
+"Scutum","Sct",1,92175,92202
+"Scutum","Sct",2,92202,92814
+"Scutum","Sct",3,92814,90595
+"Scutum","Sct",4,90595,91117
+"Scutum","Sct",5,91117,92175
+"Pyxis","Pyx",1,42515,42828
+"Pyxis","Pyx",2,42828,43409
+"Bootes","Boo",1,71795,69673
+"Bootes","Boo",2,69673,72105
+"Bootes","Boo",3,72105,74666
+"Bootes","Boo",4,74666,73555
+"Bootes","Boo",5,73555,71075
+"Bootes","Boo",6,71075,71053
+"Bootes","Boo",7,71053,69673
+"Bootes","Boo",8,69673,67927
+"Bootes","Boo",9,67927,67459
+"Caelum","Cae",1,21060,21770
+"Caelum","Cae",2,21770,21861
+"Chamaeleon","Cha",1,40702,51839
+"Chamaeleon","Cha",2,51839,60000
+"Cancer","Cnc",1,43103,42806
+"Cancer","Cnc",2,42806,40843
+"Cancer","Cnc",3,42806,42911
+"Cancer","Cnc",4,42911,40526
+"Cancer","Cnc",5,42911,44066
+"Capricornus","Cap",1,100064,100345
+"Capricornus","Cap",2,100345,104139
+"Capricornus","Cap",3,104139,105515
+"Capricornus","Cap",4,105515,106985
+"Capricornus","Cap",5,106985,107556
+"Capricornus","Cap",6,105515,105881
+"Capricornus","Cap",7,105881,104139
+"Capricornus","Cap",8,100345,102485
+"Capricornus","Cap",9,104139,102978
+"Carina","Car",1,45238,50099
+"Carina","Car",2,50099,52419
+"Carina","Car",3,52419,52468
+"Carina","Car",4,52468,54463
+"Carina","Car",5,54463,53253
+"Carina","Car",6,53253,51232
+"Carina","Car",7,51232,50371
+"Carina","Car",8,50371,45556
+"Carina","Car",9,42568,41037
+"Carina","Car",10,41037,30438
+"Carina","Car",11,45080,45556
+"Carina","Car",12,45080,42568
+"Carina","Car",13,30438,31685
+"Carina","Car",14,41037,39429
+"Cassiopeia","Cas",1,8886,6686
+"Cassiopeia","Cas",2,6686,4427
+"Cassiopeia","Cas",3,4427,3179
+"Cassiopeia","Cas",4,3179,746
+"Centaurus","Cen",1,71683,68702
+"Centaurus","Cen",2,68702,66657
+"Centaurus","Cen",3,66657,68002
+"Centaurus","Cen",4,68002,68282
+"Centaurus","Cen",5,68282,67472
+"Centaurus","Cen",6,67472,67464
+"Centaurus","Cen",7,67464,65936
+"Centaurus","Cen",8,65936,65109
+"Centaurus","Cen",9,67464,68933
+"Centaurus","Cen",10,67472,71352
+"Centaurus","Cen",11,71352,73334
+"Centaurus","Cen",12,68002,61932
+"Centaurus","Cen",13,61932,60823
+"Centaurus","Cen",14,60823,59196
+"Centaurus","Cen",15,59196,56480
+"Centaurus","Cen",16,56480,56561
+"Cepheus","Cep",1,109492,112724
+"Cepheus","Cep",2,112724,106032
+"Cepheus","Cep",3,106032,105199
+"Cepheus","Cep",4,105199,109492
+"Cepheus","Cep",5,112724,116727
+"Cepheus","Cep",6,116727,106032
+"Coma Berenices","Com",1,64241,64394
+"Coma Berenices","Com",2,64394,60742
+"Canes Venatici","CVn",1,61317,63125
+"Auriga","Aur",1,28380,28360
+"Auriga","Aur",2,28360,24608
+"Auriga","Aur",3,24608,23453
+"Auriga","Aur",4,23453,23015
+"Auriga","Aur",5,25428,23015
+"Auriga","Aur",6,25428,28380
+"Columba","Col",1,30277,29807
+"Columba","Col",2,29807,28199
+"Columba","Col",3,28199,27628
+"Columba","Col",4,27628,28328
+"Columba","Col",5,27628,26634
+"Columba","Col",6,26634,25859
+"Circinus","Cir",1,71908,75323
+"Circinus","Cir",2,71908,74824
+"Crater","Crt",1,53740,54682
+"Crater","Crt",2,54682,55705
+"Crater","Crt",3,55705,55282
+"Crater","Crt",4,55282,53740
+"Crater","Crt",5,55282,55687
+"Crater","Crt",6,55687,56633
+"Crater","Crt",7,56633,58188
+"Crater","Crt",8,58188,57283
+"Crater","Crt",9,57283,55705
+"Corona Australis","CrA",1,91875,92989
+"Corona Australis","CrA",2,92989,93174
+"Corona Australis","CrA",3,93174,93825
+"Corona Australis","CrA",4,93825,94114
+"Corona Australis","CrA",5,94114,94160
+"Corona Australis","CrA",6,94160,94005
+"Corona Australis","CrA",7,94005,93542
+"Corona Australis","CrA",8,93542,92953
+"Corona Australis","CrA",9,91875,90887
+"Corona Borealis","CrB",1,76127,75695
+"Corona Borealis","CrB",2,75695,76267
+"Corona Borealis","CrB",3,76267,76952
+"Corona Borealis","CrB",4,76952,77512
+"Corona Borealis","CrB",5,77512,78159
+"Corona Borealis","CrB",6,78159,78493
+"Corvus","Crv",1,61174,60965
+"Corvus","Crv",2,60965,59803
+"Corvus","Crv",3,59803,59316
+"Corvus","Crv",4,59316,59199
+"Corvus","Crv",5,59316,61359
+"Corvus","Crv",6,61359,60965
+"Crux","Cru",1,61084,60718
+"Crux","Cru",2,62434,59747
+"Cygnus","Cyg",1,94779,95853
+"Cygnus","Cyg",2,95853,97165
+"Cygnus","Cyg",3,97165,100453
+"Cygnus","Cyg",4,100453,102098
+"Cygnus","Cyg",5,100453,102488
+"Cygnus","Cyg",6,102488,104732
+"Cygnus","Cyg",7,104732,107310
+"Cygnus","Cyg",8,100453,98110
+"Cygnus","Cyg",9,98110,95947
+"Delphinus","Del",1,101421,101769
+"Delphinus","Del",2,101769,101958
+"Delphinus","Del",3,101958,102532
+"Delphinus","Del",4,102532,102281
+"Delphinus","Del",5,102281,101769
+"Dorado","Dor",1,27100,27890
+"Dorado","Dor",2,27890,26069
+"Dorado","Dor",3,26069,27100
+"Dorado","Dor",4,26069,21281
+"Dorado","Dor",5,21281,19893
+"Draco","Dra",1,87585,87833
+"Draco","Dra",2,87833,85670
+"Draco","Dra",3,85670,85829
+"Draco","Dra",4,85829,87585
+"Draco","Dra",5,87585,94376
+"Draco","Dra",6,94376,97433
+"Draco","Dra",7,97433,94648
+"Draco","Dra",8,94648,89937
+"Draco","Dra",9,89937,83895
+"Draco","Dra",10,83895,80331
+"Draco","Dra",11,80331,78527
+"Draco","Dra",12,78527,75458
+"Draco","Dra",13,75458,68756
+"Draco","Dra",14,68756,61281
+"Draco","Dra",15,61281,56211
+"Norma","Nor",1,79509,80000
+"Norma","Nor",2,80000,80582
+"Norma","Nor",3,80582,78639
+"Norma","Nor",4,78639,80000
+"Norma","Nor",5,78639,79509
+"Eridanus","Eri",1,7588,9007
+"Eridanus","Eri",2,9007,10602
+"Eridanus","Eri",3,10602,11407
+"Eridanus","Eri",4,11407,12413
+"Eridanus","Eri",5,12413,12486
+"Eridanus","Eri",6,12486,13847
+"Eridanus","Eri",7,13847,15510
+"Eridanus","Eri",8,15510,17797
+"Eridanus","Eri",9,17797,17874
+"Eridanus","Eri",10,17874,20042
+"Eridanus","Eri",11,20042,20535
+"Eridanus","Eri",12,20535,21393
+"Eridanus","Eri",13,21393,17651
+"Eridanus","Eri",14,17651,16611
+"Eridanus","Eri",15,16611,15474
+"Eridanus","Eri",16,15474,14146
+"Eridanus","Eri",17,14146,12843
+"Eridanus","Eri",18,12843,13701
+"Eridanus","Eri",19,13701,15197
+"Eridanus","Eri",20,15197,16537
+"Eridanus","Eri",21,16537,17378
+"Eridanus","Eri",22,17378,21444
+"Eridanus","Eri",23,21444,22109
+"Eridanus","Eri",24,22109,22701
+"Eridanus","Eri",25,22701,23875
+"Eridanus","Eri",26,23875,23972
+"Eridanus","Eri",27,23972,21594
+"Sagitta","Sge",1,96837,97365
+"Sagitta","Sge",2,97365,96757
+"Sagitta","Sge",3,97365,98337
+"Sagitta","Sge",4,98337,98920
+"Fornax","For",1,13147,14879
+"Gemini","Gem",1,31681,34088
+"Gemini","Gem",2,34088,35550
+"Gemini","Gem",3,35550,35350
+"Gemini","Gem",4,35350,32362
+"Gemini","Gem",5,35550,36962
+"Gemini","Gem",6,36962,37740
+"Gemini","Gem",7,36962,37826
+"Gemini","Gem",8,36962,36046
+"Gemini","Gem",9,36046,34693
+"Gemini","Gem",10,34693,36850
+"Gemini","Gem",11,34693,33018
+"Gemini","Gem",12,34693,32246
+"Gemini","Gem",13,32246,30883
+"Gemini","Gem",14,32246,30343
+"Gemini","Gem",15,30343,29655
+"Gemini","Gem",16,29655,28734
+"Camelopardalis","Cam",1,16228,18505
+"Camelopardalis","Cam",2,18505,22783
+"Camelopardalis","Cam",3,16228,17959
+"Camelopardalis","Cam",4,17959,22783
+"Camelopardalis","Cam",5,17959,25110
+"Canis Major","CMa",1,33160,34045
+"Canis Major","CMa",2,34045,33347
+"Canis Major","CMa",3,33347,32349
+"Canis Major","CMa",4,32349,33977
+"Canis Major","CMa",5,33977,34444
+"Canis Major","CMa",6,34444,35037
+"Canis Major","CMa",7,35037,35904
+"Canis Major","CMa",8,33579,33856
+"Canis Major","CMa",9,33856,34444
+"Canis Major","CMa",10,33856,33165
+"Canis Major","CMa",11,33165,31592
+"Canis Major","CMa",12,31592,31416
+"Canis Major","CMa",13,31592,30324
+"Canis Major","CMa",14,31592,32349
+"Canis Major","CMa",15,33579,32759
+"Canis Major","CMa",16,30122,33579
+"Canis Major","CMa",17,33347,33160
+"Ursa Major","UMa",1,67301,65378
+"Ursa Major","UMa",2,65378,62956
+"Ursa Major","UMa",3,62956,59774
+"Ursa Major","UMa",4,59774,54061
+"Ursa Major","UMa",5,54061,53910
+"Ursa Major","UMa",6,53910,58001
+"Ursa Major","UMa",7,58001,59774
+"Ursa Major","UMa",8,58001,57399
+"Ursa Major","UMa",9,57399,54539
+"Ursa Major","UMa",10,54539,50372
+"Ursa Major","UMa",11,54539,50801
+"Ursa Major","UMa",12,53910,48402
+"Ursa Major","UMa",13,48402,46853
+"Ursa Major","UMa",14,46853,44471
+"Ursa Major","UMa",15,46853,44127
+"Ursa Major","UMa",16,48402,48319
+"Ursa Major","UMa",17,48319,41704
+"Ursa Major","UMa",18,41704,46733
+"Ursa Major","UMa",19,46733,54061
+"Grus","Gru",1,114131,110997
+"Grus","Gru",2,110997,109268
+"Grus","Gru",3,109268,112122
+"Grus","Gru",4,112122,114421
+"Grus","Gru",5,114421,114131
+"Grus","Gru",6,112122,113638
+"Grus","Gru",7,112122,112623
+"Grus","Gru",8,109268,109111
+"Grus","Gru",9,109111,108085
+"Hercules","Her",1,86414,87808
+"Hercules","Her",2,87808,85112
+"Hercules","Her",3,85112,84606
+"Hercules","Her",4,84606,84380
+"Hercules","Her",5,84380,81833
+"Hercules","Her",6,81833,81126
+"Hercules","Her",7,81126,79992
+"Hercules","Her",8,79992,77760
+"Hercules","Her",9,81833,81693
+"Hercules","Her",10,81693,80816
+"Hercules","Her",11,80816,80170
+"Hercules","Her",12,81693,83207
+"Hercules","Her",13,83207,85693
+"Hercules","Her",14,85693,84379
+"Hercules","Her",15,86974,87933
+"Hercules","Her",16,87933,88794
+"Hercules","Her",17,83207,84380
+"Hercules","Her",18,86974,85693
+"Horologium","Hor",1,19747,12484
+"Horologium","Hor",2,12484,14240
+"Hydra","Hya",1,42799,42402
+"Hydra","Hya",2,42402,42313
+"Hydra","Hya",3,42313,43109
+"Hydra","Hya",4,43109,43234
+"Hydra","Hya",5,43234,42799
+"Hydra","Hya",6,43234,43813
+"Hydra","Hya",7,43813,45336
+"Hydra","Hya",8,45336,46776
+"Hydra","Hya",9,46776,46509
+"Hydra","Hya",10,46509,46390
+"Hydra","Hya",11,46390,48356
+"Hydra","Hya",12,48356,49841
+"Hydra","Hya",13,49841,51069
+"Hydra","Hya",14,51069,52943
+"Hydra","Hya",15,52943,56343
+"Hydra","Hya",16,56343,57936
+"Hydra","Hya",17,57936,64166
+"Hydra","Hya",18,64166,64962
+"Hydrus","Hyi",1,2021,17678
+"Hydrus","Hyi",2,17678,12394
+"Hydrus","Hyi",3,12394,11001
+"Hydrus","Hyi",4,11001,9236
+"Indus","Ind",1,105319,101772
+"Indus","Ind",2,101772,103227
+"Indus","Ind",3,103227,105319
+"Lacerta","Lac",1,109937,111104
+"Lacerta","Lac",2,111104,111022
+"Lacerta","Lac",3,111022,110609
+"Lacerta","Lac",4,110609,110538
+"Lacerta","Lac",5,110538,111169
+"Lacerta","Lac",6,111169,111022
+"Monoceros","Mon",1,29651,30867
+"Monoceros","Mon",2,30867,34769
+"Monoceros","Mon",3,34769,30419
+"Monoceros","Mon",4,30419,29151
+"Monoceros","Mon",5,34769,39863
+"Monoceros","Mon",6,39863,37447
+"Lepus","Lep",1,28910,28103
+"Lepus","Lep",2,28103,27288
+"Lepus","Lep",3,27288,25985
+"Lepus","Lep",4,25985,24305
+"Lepus","Lep",5,25985,27654
+"Lepus","Lep",6,27654,27072
+"Lepus","Lep",7,27072,25606
+"Lepus","Lep",8,25606,23685
+"Lepus","Lep",9,25985,25606
+"Lepus","Lep",10,24305,24845
+"Lepus","Lep",11,24305,24327
+"Lepus","Lep",12,23685,24305
+"Lepus","Lep",13,24327,24244
+"Lepus","Lep",14,24845,24873
+"Leo","Leo",1,57632,54879
+"Leo","Leo",2,54879,49669
+"Leo","Leo",3,49669,49583
+"Leo","Leo",4,49583,50583
+"Leo","Leo",5,50583,54872
+"Leo","Leo",6,54872,57632
+"Leo","Leo",7,50583,50335
+"Leo","Leo",8,50335,48455
+"Leo","Leo",9,48455,47908
+"Leo","Leo",10,54872,54879
+"Lupus","Lup",1,77634,78970
+"Lupus","Lup",2,78970,78384
+"Lupus","Lup",3,78384,77634
+"Lupus","Lup",4,78384,76297
+"Lupus","Lup",5,76297,75141
+"Lupus","Lup",6,75141,75177
+"Lupus","Lup",7,75141,73273
+"Lupus","Lup",8,76297,76552
+"Lupus","Lup",9,76552,74395
+"Lupus","Lup",10,74395,71860
+"Lupus","Lup",11,74395,71536
+"Lupus","Lup",12,71860,70576
+"Lupus","Lup",13,71860,73273
+"Lynx","Lyn",1,45860,45688
+"Lynx","Lyn",2,45688,44700
+"Lynx","Lyn",3,44700,44248
+"Lynx","Lyn",4,44248,41075
+"Lynx","Lyn",5,41075,36145
+"Lynx","Lyn",6,36145,33449
+"Lynx","Lyn",7,33449,30060
+"Lyra","Lyr",1,91262,91971
+"Lyra","Lyr",2,91971,92420
+"Lyra","Lyr",3,92420,93194
+"Lyra","Lyr",4,93194,92791
+"Lyra","Lyr",5,92791,91971
+"Antlia","Ant",1,51172,48926
+"Microscopium","Mic",1,105140,103738
+"Microscopium","Mic",2,103738,102831
+"Musca","Mus",1,62322,57363
+"Musca","Mus",2,57363,61199
+"Musca","Mus",3,61199,61585
+"Musca","Mus",4,61585,62322
+"Octans","Oct",1,107089,112405
+"Octans","Oct",2,112405,70638
+"Octans","Oct",3,70638,107089
+"Apus","Aps",1,72370,81065
+"Apus","Aps",2,81065,81852
+"Ophiuchus","Oph",1,86032,86742
+"Ophiuchus","Oph",2,84012,86742
+"Ophiuchus","Oph",3,86032,83000
+"Ophiuchus","Oph",4,83000,79882
+"Ophiuchus","Oph",5,79882,81377
+"Ophiuchus","Oph",6,81377,84012
+"Ophiuchus","Oph",7,84012,85755
+"Orion","Ori",1,26727,26311
+"Orion","Ori",2,26311,25930
+"Orion","Ori",3,29434,29426
+"Orion","Ori",4,29434,28716
+"Orion","Ori",5,28716,27913
+"Orion","Ori",6,29426,29038
+"Orion","Ori",7,29038,27913
+"Orion","Ori",8,29426,28614
+"Orion","Ori",9,28614,27989
+"Orion","Ori",10,27989,26727
+"Orion","Ori",11,26727,27366
+"Orion","Ori",12,27366,24436
+"Orion","Ori",13,24436,25930
+"Orion","Ori",14,25930,25336
+"Orion","Ori",15,25336,26207
+"Orion","Ori",16,26207,27989
+"Orion","Ori",17,25336,22449
+"Orion","Ori",18,22449,22549
+"Orion","Ori",19,22549,22730
+"Orion","Ori",20,22730,23123
+"Orion","Ori",21,22449,22509
+"Orion","Ori",22,22509,22845
+"Orion","Ori",23,29038,28614
+"Pavo","Pav",1,100751,105858
+"Pavo","Pav",2,105858,102395
+"Pavo","Pav",3,102395,99240
+"Pavo","Pav",4,99240,100751
+"Pavo","Pav",5,99240,98495
+"Pavo","Pav",6,98495,91792
+"Pavo","Pav",7,91792,93015
+"Pavo","Pav",8,93015,99240
+"Pavo","Pav",9,93015,92609
+"Pavo","Pav",10,92609,90098
+"Pavo","Pav",11,90098,88866
+"Pavo","Pav",12,88866,92609
+"Pavo","Pav",13,88866,86929
+"Pegasus","Peg",1,1067,113963
+"Pegasus","Peg",2,113881,112158
+"Pegasus","Peg",3,112158,109352
+"Pegasus","Peg",4,113881,112748
+"Pegasus","Peg",5,112748,112440
+"Pegasus","Peg",6,112440,109176
+"Pegasus","Peg",7,109176,107354
+"Pegasus","Peg",8,113963,112447
+"Pegasus","Peg",9,112447,112029
+"Pegasus","Peg",10,112029,109427
+"Pegasus","Peg",11,109427,107315
+"Pegasus","Peg",12,677,113881
+"Pegasus","Peg",13,677,1067
+"Pegasus","Peg",14,113881,113963
+"Pictor","Pic",1,32607,27530
+"Pictor","Pic",2,27530,27321
+"Perseus","Per",1,17448,18246
+"Perseus","Per",2,18246,18614
+"Perseus","Per",3,18614,18532
+"Perseus","Per",4,18532,17358
+"Perseus","Per",5,17358,15863
+"Perseus","Per",6,15863,14328
+"Perseus","Per",7,14328,13268
+"Perseus","Per",8,15863,14576
+"Perseus","Per",9,14576,14354
+"Perseus","Per",10,14354,13254
+"Equuleus","Equ",1,104521,104858
+"Equuleus","Equ",2,104858,105570
+"Equuleus","Equ",3,105570,104987
+"Equuleus","Equ",4,104987,104521
+"Canis Minor","CMi",1,37279,36188
+"Leo Minor","LMi",1,53229,51233
+"Leo Minor","LMi",2,51233,49593
+"Leo Minor","LMi",3,49593,46952
+"Leo Minor","LMi",4,49593,53229
+"Vulpecula","Vul",1,95771,98543
+"Ursa Minor","UMi",1,11767,85822
+"Ursa Minor","UMi",2,85822,82080
+"Ursa Minor","UMi",3,82080,77055
+"Ursa Minor","UMi",4,77055,79822
+"Ursa Minor","UMi",5,79822,75097
+"Ursa Minor","UMi",6,75097,72607
+"Ursa Minor","UMi",7,72607,77055
+"Phoenix","Phe",1,5348,5165
+"Phoenix","Phe",2,5165,2072
+"Phoenix","Phe",3,2072,5348
+"Phoenix","Phe",4,5165,7083
+"Phoenix","Phe",5,7083,8837
+"Phoenix","Phe",6,8837,5165
+"Phoenix","Phe",7,5165,6867
+"Phoenix","Phe",8,6867,2072
+"Phoenix","Phe",9,2072,2081
+"Phoenix","Phe",10,2081,765
+"Phoenix","Phe",11,765,2072
+"Pisces","Psc",1,4889,5742
+"Pisces","Psc",2,4889,6193
+"Pisces","Psc",3,6193,5742
+"Pisces","Psc",4,5742,7097
+"Pisces","Psc",5,7097,8198
+"Pisces","Psc",6,8198,9487
+"Pisces","Psc",7,9487,8833
+"Pisces","Psc",8,8833,7884
+"Pisces","Psc",9,7884,7007
+"Pisces","Psc",10,7007,4906
+"Pisces","Psc",11,4906,3760
+"Pisces","Psc",12,3760,1645
+"Pisces","Psc",13,1645,118268
+"Pisces","Psc",14,118268,116771
+"Pisces","Psc",15,116771,116928
+"Pisces","Psc",16,116928,115738
+"Pisces","Psc",17,115738,114971
+"Pisces","Psc",18,114971,115830
+"Pisces","Psc",19,115830,116771
+"Piscis Austrinus","PsA",1,113368,111954
+"Piscis Austrinus","PsA",2,111954,108661
+"Piscis Austrinus","PsA",3,108661,107608
+"Piscis Austrinus","PsA",4,107608,109422
+"Piscis Austrinus","PsA",5,109422,111188
+"Piscis Austrinus","PsA",6,111188,113246
+"Volans","Vol",1,37504,34481
+"Volans","Vol",2,34481,39794
+"Volans","Vol",3,39794,37504
+"Volans","Vol",4,39794,35228
+"Volans","Vol",5,39794,41312
+"Volans","Vol",6,41312,44382
+"Volans","Vol",7,44382,39794
+"Puppis","Pup",1,39757,38146
+"Puppis","Pup",2,38146,35264
+"Puppis","Pup",3,35264,31685
+"Puppis","Pup",4,31685,32768
+"Puppis","Pup",5,32768,36377
+"Puppis","Pup",6,36377,39429
+"Puppis","Pup",7,39429,39757
+"Reticulum","Ret",1,19780,19921
+"Reticulum","Ret",2,19921,18597
+"Reticulum","Ret",3,18597,17440
+"Reticulum","Ret",4,17440,19780
+"Sagittarius","Sgr",1,89931,90496
+"Sagittarius","Sgr",2,89642,90185
+"Sagittarius","Sgr",3,90185,88635
+"Sagittarius","Sgr",4,88635,87072
+"Sagittarius","Sgr",5,88635,89931
+"Sagittarius","Sgr",6,89931,90185
+"Sagittarius","Sgr",7,90185,93506
+"Sagittarius","Sgr",8,93506,92041
+"Sagittarius","Sgr",9,92041,89931
+"Sagittarius","Sgr",10,92041,90496
+"Sagittarius","Sgr",11,90496,89341
+"Sagittarius","Sgr",12,93506,93864
+"Sagittarius","Sgr",13,93864,92855
+"Sagittarius","Sgr",14,92855,92041
+"Sagittarius","Sgr",15,92855,93085
+"Sagittarius","Sgr",16,93085,93683
+"Sagittarius","Sgr",17,93683,94820
+"Sagittarius","Sgr",18,94820,95168
+"Sagittarius","Sgr",19,93864,96406
+"Sagittarius","Sgr",20,96406,98688
+"Sagittarius","Sgr",21,98688,98412
+"Sagittarius","Sgr",22,98412,98032
+"Sagittarius","Sgr",23,98032,95347
+"Sagittarius","Sgr",24,98032,95294
+"Scorpius","Sco",1,85927,86670
+"Scorpius","Sco",2,86670,87073
+"Scorpius","Sco",3,87073,86228
+"Scorpius","Sco",4,86228,84143
+"Scorpius","Sco",5,84143,82671
+"Scorpius","Sco",6,82671,82514
+"Scorpius","Sco",7,82514,82396
+"Scorpius","Sco",8,82396,81266
+"Scorpius","Sco",9,81266,80763
+"Scorpius","Sco",10,80763,78401
+"Scorpius","Sco",11,80763,78265
+"Scorpius","Sco",12,80763,78820
+"Serpens","Ser",1,77516,77622
+"Serpens","Ser",2,77622,77070
+"Serpens","Ser",3,77070,76276
+"Serpens","Ser",4,76276,77233
+"Serpens","Ser",5,77233,78072
+"Serpens","Ser",6,78072,77450
+"Serpens","Ser",7,77450,77233
+"Serpens","Ser",8,92946,89962
+"Serpens","Ser",9,89962,86565
+"Serpens","Ser",10,86565,86263
+"Serpens","Ser",11,86263,84880
+"Sextans","Sex",1,51437,49641
+"Mensa","Men",1,25918,21949
+"Taurus","Tau",1,25428,21881
+"Taurus","Tau",2,21881,20889
+"Taurus","Tau",3,21421,26451
+"Taurus","Tau",4,20205,20455
+"Taurus","Tau",5,20205,18724
+"Taurus","Tau",6,18724,15900
+"Taurus","Tau",7,21421,20889
+"Taurus","Tau",8,21421,20894
+"Taurus","Tau",9,20894,20205
+"Taurus","Tau",10,20889,20648
+"Taurus","Tau",11,20648,20455
+"Taurus","Tau",12,20455,17847
+"Telescopium","Tel",1,90568,90422
+"Tucana","Tuc",1,110130,114996
+"Tucana","Tuc",2,114996,1599
+"Tucana","Tuc",3,114996,2484
+"Triangulum","Tri",1,10670,10064
+"Triangulum","Tri",2,10064,8796
+"Triangulum","Tri",3,8796,10670
+"Triangulum Australe","TrA",1,82273,74946
+"Triangulum Australe","TrA",2,74946,77952
+"Triangulum Australe","TrA",3,77952,82273
+"Aquarius","Aqr",1,106278,109074
+"Aquarius","Aqr",2,109074,110395
+"Aquarius","Aqr",3,110395,110960
+"Aquarius","Aqr",4,110960,111497
+"Aquarius","Aqr",5,111497,112961
+"Aquarius","Aqr",6,112961,114855
+"Aquarius","Aqr",7,114855,115438
+"Aquarius","Aqr",8,109074,110003
+"Aquarius","Aqr",9,110003,109139
+"Aquarius","Aqr",10,110003,111123
+"Aquarius","Aqr",11,111123,112716
+"Aquarius","Aqr",12,112716,113136
+"Aquarius","Aqr",13,113136,114341
+"Aquarius","Aqr",14,102618,106278
+"Virgo","Vir",1,57380,60129
+"Virgo","Vir",2,60129,61941
+"Virgo","Vir",3,61941,65474
+"Virgo","Vir",4,65474,69427
+"Virgo","Vir",5,69427,69701
+"Virgo","Vir",6,69701,71957
+"Virgo","Vir",7,65474,66249
+"Virgo","Vir",8,66249,68520
+"Virgo","Vir",9,68520,72220
+"Virgo","Vir",10,66249,63090
+"Virgo","Vir",11,63090,63608
+"Virgo","Vir",12,63090,61941
+"Vela","Vel",1,39953,42536
+"Vela","Vel",2,42536,42913
+"Vela","Vel",3,42913,45941
+"Vela","Vel",4,45941,48774
+"Vela","Vel",5,48774,52727
+"Vela","Vel",6,52727,51986
+"Vela","Vel",7,51986,50191
+"Vela","Vel",8,50191,46651
+"Vela","Vel",9,46651,44816
+"Vela","Vel",10,44816,39953

@@ -1,0 +1,12 @@
+iau_name,hip,current_catalog_ra,current_catalog_dec,hip_ra_j1991_25,hip_dec_j1991_25,historical_current_difference_arcsec,decision
+Alkalurops,75411,225.408175,37.3771556,231.12306762,+37.37696091,16345.174,do_not_use_iau_table_coordinates_pending_review
+Alrakis,83608,255.088923,54.4700278,256.33409280,+54.46986308,2604.341,do_not_use_iau_table_coordinates_pending_review
+Alrescha,9487,30.51125939,30.51175823,030.51166929,+02.76376048,99892.884,do_not_use_iau_table_coordinates_pending_review
+Alsephina,42913,120.745063,-54.7088194,131.17582214,-54.70856797,21674.537,do_not_use_iau_table_coordinates_pending_review
+Errai,116727,345.655808,77.6323642,354.83742516,+77.63196681,7071.783,do_not_use_iau_table_coordinates_pending_review
+Guniibuu,84405,258.8365985,-26.60169922,258.83869698,-26.60004896,10.909,do_not_use_iau_table_coordinates_pending_review
+Kurhah,108917,330.9425715,64.62797577,330.94650782,+64.62775425,7.948,do_not_use_iau_table_coordinates_pending_review
+Mira,10826,30.3224417,-2.97763889,034.83661103,-02.97706055,16229.079,do_not_use_iau_table_coordinates_pending_review
+Mizar,65378,195.398762,54.9253611,200.98091604,+54.92541525,11545.886,do_not_use_iau_table_coordinates_pending_review
+Rasalgethi,84345,255.244128,14.3903333,258.66192687,+14.39025314,11917.869,do_not_use_iau_table_coordinates_pending_review
+Tegmine,40167,120.203536,17.6477778,123.05295353,+17.64813756,9775.762,do_not_use_iau_table_coordinates_pending_review

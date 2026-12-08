@@ -1,0 +1,844 @@
+{
+  "snapshot_date": "2026-12-07",
+  "targets": [
+    {
+      "id": "hip:91919",
+      "hip": 91919,
+      "name": "거문고자리 엡실론1 항성계",
+      "source": "https://www.stelledoppie.it/index2.php?iddoppia=76722&menu=29",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:91926",
+      "hip": 91926,
+      "name": "거문고자리 엡실론2 항성계",
+      "source": "https://www.stelledoppie.it/index2.php?iddoppia=76722&menu=29",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:24186",
+      "hip": 24186,
+      "name": "캅테인의 별",
+      "source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=HIP+24186",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:93864",
+      "hip": 93864,
+      "name": "궁수자리 타우",
+      "source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:92041",
+      "hip": 92041,
+      "name": "궁수자리 화이",
+      "source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:35264",
+      "hip": 35264,
+      "name": "고물자리 파이",
+      "source": "https://academic.oup.com/mnras/article-pdf/516/1/693/45615910/stac1969.pdf",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:70497",
+      "hip": 70497,
+      "name": "목동자리 세타",
+      "source": "https://www.asso-sterenn.fr/comprendre/les-chemins-du-ciel-etoile/bouvier/",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:69713",
+      "hip": 69713,
+      "name": "목동자리 이오타",
+      "source": "https://bestdoubles.wordpress.com/2010/06/06/kappa-bootis-asellus-tertius-17/",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:69481",
+      "hip": 69481,
+      "name": "목동자리 카파 · HIP 69481",
+      "source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:69483",
+      "hip": 69483,
+      "name": "목동자리 카파 · HIP 69483",
+      "source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:77952",
+      "hip": 77952,
+      "name": "남쪽삼각형자리 베타",
+      "source": "https://news.sky-map.org/starview?locale=CA&object_id=342&object_name=HR+5897",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:86670",
+      "hip": 86670,
+      "name": "전갈자리 기르타브 · HIP 86670",
+      "source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:78727",
+      "hip": 78727,
+      "name": "전갈자리 기르타브 · HIP 78727",
+      "source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "position_status": "hip_decimal_coordinates_unavailable"
+    },
+    {
+      "id": "hip:78820",
+      "hip": 78820,
+      "name": "전갈자리 그라피아스 · HIP 78820",
+      "source": "https://en.wikipedia.org/wiki/Beta_Scorpii",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:81377",
+      "hip": 81377,
+      "name": "뱀주인자리 제타",
+      "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Zeta+Ophiuchi",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:61932",
+      "hip": 61932,
+      "name": "센타우루스자리 감마",
+      "source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:87108",
+      "hip": 87108,
+      "name": "뱀주인자리 감마",
+      "source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "hip:39953",
+      "hip": 39953,
+      "name": "돛자리 감마2",
+      "source": "https://www.star-facts.com/regor/",
+      "position_status": "hip_decimal_coordinates_available"
+    },
+    {
+      "id": "simbad:Teegarden",
+      "hip": null,
+      "name": "티가든의 별",
+      "designation": "SO J025300.5+165258",
+      "position_status": "not_available",
+      "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NAME+Teegarden%27s+star"
+    },
+    {
+      "id": "asterism:al_naama_al_warida",
+      "hip": null,
+      "name": "물 마시는 타조 별무리",
+      "kind": "asterism",
+      "member_designations": [
+        "γ Sgr",
+        "δ Sgr",
+        "ε Sgr",
+        "η Sgr"
+      ],
+      "position_status": "not_available",
+      "source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202024.4.pdf"
+    },
+    {
+      "id": "hip:89642",
+      "hip": 89642,
+      "name": "궁수자리 에타",
+      "source": "https://en.wikipedia.org/wiki/Eta_Sagittarii",
+      "position_status": "hip_decimal_coordinates_available"
+    }
+  ],
+  "aliases": [
+    {
+      "term": "Double Double",
+      "id": "hip:91919",
+      "kind": "reviewed_alias",
+      "source": "https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab",
+      "identity_source": "https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab",
+      "scope": "system_group"
+    },
+    {
+      "term": "Double Double",
+      "id": "hip:91926",
+      "kind": "reviewed_alias",
+      "source": "https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab",
+      "identity_source": "https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab",
+      "scope": "system_group"
+    },
+    {
+      "term": "더블더블",
+      "id": "hip:91919",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab",
+      "scope": "system_group"
+    },
+    {
+      "term": "더블더블",
+      "id": "hip:91926",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab",
+      "scope": "system_group"
+    },
+    {
+      "term": "Geminga",
+      "id": "iau:Geminga",
+      "kind": "reviewed_alias",
+      "source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/wg-starnames-annual-report-2021-2022.pdf",
+      "identity_source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/wg-starnames-annual-report-2021-2022.pdf",
+      "scope": "named_object"
+    },
+    {
+      "term": "게밍가",
+      "id": "iau:Geminga",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/wg-starnames-annual-report-2021-2022.pdf",
+      "scope": "named_object"
+    },
+    {
+      "term": "Herschel's Garnet Star",
+      "id": "iau:Garnet Star",
+      "kind": "reviewed_alias",
+      "source": "https://iauarchive.eso.org/public/themes/naming_stars/",
+      "identity_source": "https://iauarchive.eso.org/public/themes/naming_stars/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "허셜 석류석 별",
+      "id": "iau:Garnet Star",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://iauarchive.eso.org/public/themes/naming_stars/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Kapteyn's star",
+      "id": "hip:24186",
+      "kind": "reviewed_alias",
+      "source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=HIP+24186",
+      "identity_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=HIP+24186",
+      "scope": "star"
+    },
+    {
+      "term": "캅테인 별",
+      "id": "hip:24186",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=HIP+24186",
+      "scope": "star"
+    },
+    {
+      "term": "Navi",
+      "id": "iau:Tiansi",
+      "kind": "reviewed_alias",
+      "source": "https://www.obliquity.org/skyeye/misc/altname.html",
+      "identity_source": "https://www.obliquity.org/skyeye/misc/altname.html",
+      "scope": "system_alias"
+    },
+    {
+      "term": "나비",
+      "id": "iau:Tiansi",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.obliquity.org/skyeye/misc/altname.html",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Namalsadirah",
+      "id": "hip:93864",
+      "kind": "reviewed_alias",
+      "source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "scope": "system_group"
+    },
+    {
+      "term": "나말사디라흐",
+      "id": "hip:93864",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "scope": "system_group"
+    },
+    {
+      "term": "Namalsadirah",
+      "id": "hip:92041",
+      "kind": "reviewed_alias",
+      "source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "scope": "system_group"
+    },
+    {
+      "term": "나말사디라흐",
+      "id": "hip:92041",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "scope": "system_group"
+    },
+    {
+      "term": "Unurgunite",
+      "id": "iau:Nganurganity",
+      "kind": "reviewed_alias",
+      "source": "https://iauarchive.eso.org/public/themes/naming_stars/",
+      "identity_source": "https://iauarchive.eso.org/public/themes/naming_stars/",
+      "scope": "historical_name"
+    },
+    {
+      "term": "우너구나이트",
+      "id": "iau:Nganurganity",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://iauarchive.eso.org/public/themes/naming_stars/",
+      "scope": "historical_name"
+    },
+    {
+      "term": "Ahadi",
+      "id": "hip:35264",
+      "kind": "reviewed_alias",
+      "source": "https://academic.oup.com/mnras/article-pdf/516/1/693/45615910/stac1969.pdf",
+      "identity_source": "https://academic.oup.com/mnras/article-pdf/516/1/693/45615910/stac1969.pdf",
+      "scope": "system_alias"
+    },
+    {
+      "term": "아하디",
+      "id": "hip:35264",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://academic.oup.com/mnras/article-pdf/516/1/693/45615910/stac1969.pdf",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Asellus Primus",
+      "id": "hip:70497",
+      "kind": "reviewed_alias",
+      "source": "https://www.asso-sterenn.fr/comprendre/les-chemins-du-ciel-etoile/bouvier/",
+      "identity_source": "https://www.asso-sterenn.fr/comprendre/les-chemins-du-ciel-etoile/bouvier/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "아셀루스 프리무스",
+      "id": "hip:70497",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.asso-sterenn.fr/comprendre/les-chemins-du-ciel-etoile/bouvier/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Asellus Secundus",
+      "id": "hip:69713",
+      "kind": "reviewed_alias",
+      "source": "https://bestdoubles.wordpress.com/2010/06/06/kappa-bootis-asellus-tertius-17/",
+      "identity_source": "https://bestdoubles.wordpress.com/2010/06/06/kappa-bootis-asellus-tertius-17/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "아셀루스 세쿤두스",
+      "id": "hip:69713",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://bestdoubles.wordpress.com/2010/06/06/kappa-bootis-asellus-tertius-17/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Asellus Tertius",
+      "id": "hip:69481",
+      "kind": "reviewed_alias",
+      "source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "identity_source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "scope": "system_group"
+    },
+    {
+      "term": "Asellus Tertius",
+      "id": "hip:69483",
+      "kind": "reviewed_alias",
+      "source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "identity_source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "scope": "system_group"
+    },
+    {
+      "term": "아셀루스 테르티우스",
+      "id": "hip:69481",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "scope": "system_group"
+    },
+    {
+      "term": "아셀루스 테르티우스",
+      "id": "hip:69483",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis",
+      "scope": "system_group"
+    },
+    {
+      "term": "Betria",
+      "id": "hip:77952",
+      "kind": "reviewed_alias",
+      "source": "https://news.sky-map.org/starview?locale=CA&object_id=342&object_name=HR+5897",
+      "identity_source": "https://news.sky-map.org/starview?locale=CA&object_id=342&object_name=HR+5897",
+      "scope": "system_alias"
+    },
+    {
+      "term": "베트리아",
+      "id": "hip:77952",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://news.sky-map.org/starview?locale=CA&object_id=342&object_name=HR+5897",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Girtab",
+      "id": "hip:86670",
+      "kind": "reviewed_alias",
+      "source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "identity_source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "Girtab",
+      "id": "hip:78727",
+      "kind": "reviewed_alias",
+      "source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "identity_source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "기르타브",
+      "id": "hip:86670",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "기르타브",
+      "id": "hip:78727",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "Graffias",
+      "id": "hip:78727",
+      "kind": "reviewed_alias",
+      "source": "https://en.wikipedia.org/wiki/Beta_Scorpii",
+      "identity_source": "https://en.wikipedia.org/wiki/Beta_Scorpii",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "Graffias",
+      "id": "hip:78820",
+      "kind": "reviewed_alias",
+      "source": "https://en.wikipedia.org/wiki/Beta_Scorpii",
+      "identity_source": "https://en.wikipedia.org/wiki/Beta_Scorpii",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "그라피아스",
+      "id": "hip:78727",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://en.wikipedia.org/wiki/Beta_Scorpii",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "그라피아스",
+      "id": "hip:78820",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://en.wikipedia.org/wiki/Beta_Scorpii",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "Han",
+      "id": "hip:81377",
+      "kind": "reviewed_alias",
+      "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Zeta+Ophiuchi",
+      "identity_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Zeta+Ophiuchi",
+      "scope": "system_alias"
+    },
+    {
+      "term": "한",
+      "id": "hip:81377",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Zeta+Ophiuchi",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Mulifain",
+      "id": "hip:61932",
+      "kind": "reviewed_alias",
+      "source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf",
+      "identity_source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "물리파인",
+      "id": "hip:61932",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "Muliphen",
+      "id": "hip:87108",
+      "kind": "reviewed_alias",
+      "source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "물리펜",
+      "id": "hip:87108",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf",
+      "scope": "ambiguous_historical_name"
+    },
+    {
+      "term": "Regor",
+      "id": "hip:39953",
+      "kind": "reviewed_alias",
+      "source": "https://www.star-facts.com/regor/",
+      "identity_source": "https://www.star-facts.com/regor/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "레고르",
+      "id": "hip:39953",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.star-facts.com/regor/",
+      "scope": "system_alias"
+    },
+    {
+      "term": "Teegarden's star",
+      "id": "simbad:Teegarden",
+      "kind": "reviewed_alias",
+      "source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NAME+Teegarden%27s+star",
+      "identity_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NAME+Teegarden%27s+star",
+      "scope": "named_object"
+    },
+    {
+      "term": "티가든 별",
+      "id": "simbad:Teegarden",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NAME+Teegarden%27s+star",
+      "scope": "named_object"
+    },
+    {
+      "term": "Mesarthim",
+      "id": "iau:Mesarthim",
+      "kind": "reviewed_alias",
+      "source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/WGSN_bulletin2.pdf",
+      "identity_source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/WGSN_bulletin2.pdf",
+      "scope": "name_only_component_disputed"
+    },
+    {
+      "term": "메사르팀",
+      "id": "iau:Mesarthim",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/WGSN_bulletin2.pdf",
+      "scope": "name_only_component_disputed"
+    },
+    {
+      "term": "Namalwarid",
+      "id": "asterism:al_naama_al_warida",
+      "kind": "reviewed_alias",
+      "source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202024.4.pdf",
+      "identity_source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202024.4.pdf",
+      "scope": "asterism_or_member"
+    },
+    {
+      "term": "Namalwarid",
+      "id": "hip:89642",
+      "kind": "reviewed_alias",
+      "source": "https://en.wikipedia.org/wiki/Eta_Sagittarii",
+      "identity_source": "https://en.wikipedia.org/wiki/Eta_Sagittarii",
+      "scope": "asterism_or_member"
+    },
+    {
+      "term": "나말와리드",
+      "id": "asterism:al_naama_al_warida",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202024.4.pdf",
+      "scope": "asterism_or_member"
+    },
+    {
+      "term": "나말와리드",
+      "id": "hip:89642",
+      "kind": "reviewed_alias",
+      "source": "https://librewiki.net/index.php?title=고유_이름이_있는_항성_목록&oldid=2014454",
+      "identity_source": "https://en.wikipedia.org/wiki/Eta_Sagittarii",
+      "scope": "asterism_or_member"
+    }
+  ],
+  "decisions": [
+    {
+      "source_name": "Ahadi",
+      "korean_candidate": "아하디",
+      "wiki_bayer": "고물자리 π",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:35264"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://academic.oup.com/mnras/article-pdf/516/1/693/45615910/stac1969.pdf"
+    },
+    {
+      "source_name": "Asellus Primus",
+      "korean_candidate": "아셀루스 프리무스",
+      "wiki_bayer": "목동자리 θ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:70497"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://www.asso-sterenn.fr/comprendre/les-chemins-du-ciel-etoile/bouvier/"
+    },
+    {
+      "source_name": "Asellus Secundus",
+      "korean_candidate": "아셀루스 세쿤두스",
+      "wiki_bayer": "목동자리 ι",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:69713"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://bestdoubles.wordpress.com/2010/06/06/kappa-bootis-asellus-tertius-17/"
+    },
+    {
+      "source_name": "Asellus Tertius",
+      "korean_candidate": "아셀루스 테르티우스",
+      "wiki_bayer": "목동자리 κ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:69481",
+        "hip:69483"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://en.wikipedia.org/wiki/Kappa_Bo%C3%B6tis"
+    },
+    {
+      "source_name": "Betria",
+      "korean_candidate": "베트리아",
+      "wiki_bayer": "남쪽삼각형자리 β",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:77952"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://news.sky-map.org/starview?locale=CA&object_id=342&object_name=HR+5897"
+    },
+    {
+      "source_name": "Double Double",
+      "korean_candidate": "더블더블",
+      "wiki_bayer": "거문고자리 ε",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:91919",
+        "hip:91926"
+      ],
+      "reason": "단일 HIP에 연결 금지; 후보 HIP 91919와 91926",
+      "identity_source": "https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab"
+    },
+    {
+      "source_name": "Geminga",
+      "korean_candidate": "게밍가",
+      "wiki_bayer": "쌍둥이자리PSR B0633+17",
+      "status": "indexed",
+      "target_ids": [
+        "iau:Geminga"
+      ],
+      "reason": "HIP 없이 별도 유형의 천체로 취급",
+      "identity_source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/wg-starnames-annual-report-2021-2022.pdf"
+    },
+    {
+      "source_name": "Girtab",
+      "korean_candidate": "기르타브",
+      "wiki_bayer": "전갈자리 κ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:86670",
+        "hip:78727"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://www.brastro.org/newsletter/2022-07-July_Newsletter.pdf"
+    },
+    {
+      "source_name": "Graffias",
+      "korean_candidate": "그라피아스",
+      "wiki_bayer": "전갈자리 ξ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:78727",
+        "hip:78820"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://en.wikipedia.org/wiki/Beta_Scorpii"
+    },
+    {
+      "source_name": "Han",
+      "korean_candidate": "한",
+      "wiki_bayer": "뱀주인자리 ζ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:81377"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=Zeta+Ophiuchi"
+    },
+    {
+      "source_name": "Herschel's Garnet Star",
+      "korean_candidate": "허셜 석류석 별",
+      "wiki_bayer": "세페우스자리 μ",
+      "status": "indexed_system",
+      "target_ids": [
+        "iau:Garnet Star"
+      ],
+      "reason": "HIP 107259 후보; 성분 및 한국어명 별도 확인",
+      "identity_source": "https://iauarchive.eso.org/public/themes/naming_stars/"
+    },
+    {
+      "source_name": "Kapteyn's star",
+      "korean_candidate": "캅테인 별",
+      "wiki_bayer": "화가자리 VZ",
+      "status": "indexed",
+      "target_ids": [
+        "hip:24186"
+      ],
+      "reason": "HIP 24186 식별 확인; 육안 관측 대상 아님",
+      "identity_source": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=HIP+24186"
+    },
+    {
+      "source_name": "Mesarthim",
+      "korean_candidate": "메사르팀",
+      "wiki_bayer": "양자리 γ2 A",
+      "status": "indexed_disputed_component",
+      "target_ids": [
+        "iau:Mesarthim"
+      ],
+      "reason": "IAU 명칭 항목으로 검색만 연결; γ1·γ2 및 HIP 구성원 대응 충돌로 위치 자동 연결 금지",
+      "identity_source": "https://www.iau.org/static/science/scientific_bodies/working_groups/280/WGSN_bulletin2.pdf"
+    },
+    {
+      "source_name": "Mulifain",
+      "korean_candidate": "물리파인",
+      "wiki_bayer": "센타우루스자리 γ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:61932"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf"
+    },
+    {
+      "source_name": "Muliphen",
+      "korean_candidate": "물리펜",
+      "wiki_bayer": "뱀주인자리 γ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:87108"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf"
+    },
+    {
+      "source_name": "Navi",
+      "korean_candidate": "나비",
+      "wiki_bayer": "카시오페이아자리 γ",
+      "status": "indexed_system",
+      "target_ids": [
+        "iau:Tiansi"
+      ],
+      "reason": "HIP 4427 후보; IAU 이름 Tiansi와 구별",
+      "identity_source": "https://www.obliquity.org/skyeye/misc/altname.html"
+    },
+    {
+      "source_name": "Namalsadirah",
+      "korean_candidate": "나말사디라흐",
+      "wiki_bayer": "궁수자리 τ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:93864"
+      ],
+      "reason": "HIP 93864 후보; 동일 이름 φ 항목과 별개",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf"
+    },
+    {
+      "source_name": "Namalsadirah",
+      "korean_candidate": "나말사디라흐",
+      "wiki_bayer": "궁수자리 φ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:92041"
+      ],
+      "reason": "HIP 92041 후보; 동일 이름 τ 항목과 별개",
+      "identity_source": "https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf"
+    },
+    {
+      "source_name": "Namalwarid",
+      "korean_candidate": "나말와리드",
+      "wiki_bayer": "궁수자리 η",
+      "status": "indexed_asterism_and_member",
+      "target_ids": [
+        "asterism:al_naama_al_warida",
+        "hip:89642"
+      ],
+      "reason": "동일 계열의 별무리 이름과 η Sgr 개별 용례를 분리; 별무리 전체가 한 별이라는 뜻 아님",
+      "identity_source": "https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202024.4.pdf"
+    },
+    {
+      "source_name": "Regor",
+      "korean_candidate": "레고르",
+      "wiki_bayer": "돛자리 γ",
+      "status": "indexed_system",
+      "target_ids": [
+        "hip:39953"
+      ],
+      "reason": "천체계 또는 역사적 별칭으로 연결; 개별 구성원과 다른 용례는 별도 확인",
+      "identity_source": "https://www.star-facts.com/regor/"
+    },
+    {
+      "source_name": "Teegarden's star",
+      "korean_candidate": "티가든 별",
+      "wiki_bayer": "양자리",
+      "status": "indexed",
+      "target_ids": [
+        "simbad:Teegarden"
+      ],
+      "reason": "HIP가 없는 별도 천체로 등록; 위치는 미확보",
+      "identity_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NAME+Teegarden%27s+star"
+    },
+    {
+      "source_name": "Unurgunite",
+      "korean_candidate": "우너구나이트",
+      "wiki_bayer": "큰개자리 σ",
+      "status": "indexed",
+      "target_ids": [
+        "iau:Nganurganity"
+      ],
+      "reason": "HIP 33856 후보; IAU 원본이 이전 철자와 정정 사유 설명",
+      "identity_source": "https://iauarchive.eso.org/public/themes/naming_stars/"
+    }
+  ],
+  "notes": "HIP 대상은 계 수준이며 구성원 일치는 확정하지 않는다. 한국어 별칭의 원본 이용 조건을 확인하기 전 배포하지 않는다."
+}

@@ -1,0 +1,322 @@
+hip,iau_name,current_designation,historical_designation,historical_component,historical_wds,hip_ccdm,hip_components,hip_component_solutions,catalog_coordinate_difference_arcsec,coordinate_review,name_component_status,system_id_check,measurement_component_status
+13847,Acamar,* tet Eri,HR 897,A,02583-4018,02583-4018,AB,A|B,0.028,within_5_arcsec,historical_corroborated_alternative_identifier,match,not_verified
+7588,Achernar,HR 472,HR 472,A,,,,,0.001,within_5_arcsec,historical_explicit,not_comparable,not_verified
+3821,Achird,HR 219,HR 219,A,00491+5749,00491+5749,AB,A|B,0.045,within_5_arcsec,historical_explicit,match,not_verified
+78820,Acrab,* bet Sco,HR 5984,Aa,16054-1948,16054-1948,,A,0.229,within_5_arcsec,historical_corroborated_alternative_identifier,match,not_verified
+60718,Acrux,* alf Cru,HR 4730,Aa,12266-6306,12266-6306,AB,A|B,0.0,within_5_arcsec,historical_corroborated_alternative_identifier,match,not_verified
+44066,Acubens,HR 3572,HR 3572,Aa,08585+1151,08585+1151,,,0.198,within_5_arcsec,historical_explicit,match,not_verified
+50335,Adhafera,HR 4031,HR 4031,Aa,10167+2325,10166+2327,,,0.022,within_5_arcsec,historical_explicit,different,not_verified
+33579,Adhara,HR 2618,HR 2618,A,06586-2858,06586-2858,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+6411,Adhil,HR 390,HR 390,,,,,,0.01,within_5_arcsec,not_specified,not_comparable,not_verified
+20889,Ain,HR 1409,HR 1409,Aa1,04286+1911,04286+1911,,,0.016,within_5_arcsec,historical_explicit,match,not_verified
+92761,Ainalrami,HR 7116,HR 7116,A,18542-2245,18542-2245,,,0.016,within_5_arcsec,historical_explicit,match,not_verified
+94481,Aladfar,HR 7298,HR 7298,Aa,19138+3909,19138+3908,,,0.018,within_5_arcsec,historical_explicit,different,not_verified
+94141,Albaldah,HR 7264,HR 7264,A,19098-2101,19098-2101,,,0.004,within_5_arcsec,historical_explicit,match,not_verified
+102618,Albali,HR 7950,HR 7950,,,,,,0.045,within_5_arcsec,not_specified,not_comparable,not_verified
+95947,Albireo,HR 7417,HR 7417,Aa,19307+2758,19307+2758,AC,A|C,0.132,within_5_arcsec,historical_explicit,match,not_verified
+59199,Alchiba,HR 4623,HR 4623,,,,,,0.011,within_5_arcsec,not_specified,not_comparable,not_verified
+65477,Alcor,HR 5062,HR 5062,Ca,13239+5456,13240+5456,,,0.022,within_5_arcsec,historical_explicit,different,not_verified
+17702,Alcyone,HR 1165,HR 1165,A,03475+2406,03474+2407,,,0.002,within_5_arcsec,historical_explicit,different,not_verified
+21421,Aldebaran,HR 1457,HR 1457,,04359+1631,04359+1631,,,0.001,within_5_arcsec,not_specified,match,not_verified
+105199,Alderamin,HR 8162,HR 8162,,21186+6235,21186+6236,,,0.002,within_5_arcsec,not_specified,different,not_verified
+108085,Aldhanab,HR 8353,HR 8353,,,,,,0.132,within_5_arcsec,not_specified,not_comparable,not_verified
+83895,Aldhibah,HR 6396,HR 6396,A,17088+6543,,,,0.148,within_5_arcsec,historical_explicit,not_comparable,not_verified
+101421,Aldulfin,HR 7852,HR 7852,,,,,,0.025,within_5_arcsec,not_specified,not_comparable,not_verified
+106032,Alfirk,HR 8238,HR 8238,Aa,21287+7034,21287+7034,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+100064,Algedi,HR 7754,HR 7754,,20181-1233,20181-1233,,,0.004,within_5_arcsec,not_specified,match,not_verified
+1067,Algenib,HR 39,HR 39,,00132+1511,00132+1511,,,0.024,within_5_arcsec,not_specified,match,not_verified
+50583,Algieba,* gam Leo,HR 4057,,10200+1950,10199+1951,AB,A|B,0.057,within_5_arcsec,identifier_mismatch_review,different,not_verified
+14576,Algol,HR 936,HR 936,Aa1,03082+4057,03082+4057,,,0.011,within_5_arcsec,historical_explicit,match,not_verified
+60965,Algorab,HR 4757,HR 4757,A,12299-1631,12299-1631,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+31681,Alhena,HR 2421,HR 2421,Aa,06377+1624,06377+1624,,,0.002,within_5_arcsec,historical_explicit,match,not_verified
+62956,Alioth,HR 4905,HR 4905,A,12540+5558,,,,0.0,within_5_arcsec,historical_explicit,not_comparable,not_verified
+102488,Aljanah,HR 7949,HR 7949,Aa,20462+3358,20462+3358,,,0.286,within_5_arcsec,historical_explicit,match,not_verified
+67301,Alkaid,HR 5191,HR 5191,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+75411,Alkalurops,HR 5733,HR 5733,Aa,15245+3723,15245+3722,,,16345.174,over_5_arcsec_review,coordinate_disagreement_review,different,not_verified
+44471,Alkaphrah,HR 3594,HR 3594,A,09036+4709,09036+4709,AB,A|B,0.001,within_5_arcsec,historical_explicit,match,not_verified
+115623,Alkarab,HR 8905,HR 8905,,,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+53740,Alkes,HR 4287,HR 4287,,,,,,0.012,within_5_arcsec,not_specified,not_comparable,not_verified
+23416,Almaaz,HR 1605,HR 1605,,05020+4349,05020+4350,,,0.023,within_5_arcsec,not_specified,different,not_verified
+9640,Almach,HR 603,HR 603,A,02039+4220,02039+4220,AB,A|B,0.014,within_5_arcsec,historical_explicit,match,not_verified
+109268,Alnair,HR 8425,HR 8425,,22082-4658,22082-4658,,,0.002,within_5_arcsec,not_specified,match,not_verified
+88635,Alnasl,HR 6746,HR 6746,,,,,,0.045,within_5_arcsec,not_specified,not_comparable,not_verified
+26311,Alnilam,HR 1903,HR 1903,,05362-0112,05363-0112,,,0.001,within_5_arcsec,not_specified,different,not_verified
+26727,Alnitak,* zet Ori,HR 1948,Aa,05407-0157,05408-0156,AB,A|B,0.002,within_5_arcsec,identifier_mismatch_review,different,not_verified
+80112,Alniyat,HR 6084,HR 6084,Aa1,16212-2536,16212-2536,AC,A|C,0.001,within_5_arcsec,historical_explicit,match,not_verified
+46390,Alphard,HR 3748,HR 3748,,09276-0840,09277-0841,,,0.012,within_5_arcsec,not_specified,different,not_verified
+76267,Alphecca,HR 5793,HR 5793,,,,,,0.03,within_5_arcsec,not_specified,not_comparable,not_verified
+677,Alpheratz,HR 15,HR 15,Aa,00084+2905,00083+2905,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+7097,Alpherg,HR 437,HR 437,A,01315+1521,01315+1521,AB,A|B,0.037,within_5_arcsec,historical_explicit,match,not_verified
+83608,Alrakis,* mu. Dra,HR 6370,A,17053+5428,17053+5428,AB,A|B,2604.341,over_5_arcsec_review,identifier_mismatch_review,match,not_verified
+9487,Alrescha,* alf Psc,HR 596,A,02020+0246,02020+0246,AB,A|B,99892.884,over_5_arcsec_review,identifier_mismatch_review,match,not_verified
+86782,Alruba,HR 6618,HR 6618,,,,,,0.072,within_5_arcsec,not_specified,not_comparable,not_verified
+96100,Alsafi,HR 7462,HR 7462,,19324+6940,19322+6941,,,0.002,within_5_arcsec,not_specified,different,not_verified
+41075,Alsciaukat,HR 3275,HR 3275,,,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+42913,Alsephina,HR 3485,HR 3485,Aa,08447-5443,08448-5442,AB,A|B,21674.537,over_5_arcsec_review,coordinate_disagreement_review,different,not_verified
+98036,Alshain,HR 7602,HR 7602,A,19553+0624,19553+0625,,,0.005,within_5_arcsec,historical_explicit,different,not_verified
+100310,Alshat,HR 7773,HR 7773,A,20207-1246,20207-1246,,,0.007,within_5_arcsec,historical_explicit,match,not_verified
+97649,Altair,HR 7557,HR 7557,,19508+0852,19508+0852,,,0.001,within_5_arcsec,not_specified,match,not_verified
+94376,Altais,HR 7310,HR 7310,,19126+6740,19126+6740,,,0.011,within_5_arcsec,not_specified,match,not_verified
+46750,Alterf,HR 3773,HR 3773,,,,,,0.05,within_5_arcsec,not_specified,not_comparable,not_verified
+35904,Aludra,HR 2827,HR 2827,,07241-2918,07240-2918,,,0.002,within_5_arcsec,not_specified,different,not_verified
+55203,Alula Australis,* ksi UMa,HR 4375,Aa,11182+3132,11182+3132,,,0.602,within_5_arcsec,historical_corroborated_alternative_identifier,match,not_verified
+55219,Alula Borealis,HR 4377,HR 4377,,11185+3306,11185+3306,,,0.006,within_5_arcsec,not_specified,match,not_verified
+92946,Alya,* tet Ser,HR 7141,A,18562+0412,18563+0413,,A,0.017,within_5_arcsec,identifier_mismatch_review,different,not_verified
+32362,Alzirr,HR 2484,HR 2484,,,,,,0.011,within_5_arcsec,not_specified,not_comparable,not_verified
+110003,Ancha,HR 8499,HR 8499,,,,,,0.009,within_5_arcsec,not_specified,not_comparable,not_verified
+13288,Angetenar,HR 850,HR 850,,02510-2100,02510-2100,,,0.078,within_5_arcsec,not_specified,match,not_verified
+2081,Ankaa,HR 99,HR 99,,00263-4218,00263-4218,,,0.453,within_5_arcsec,not_specified,match,not_verified
+95771,Anser,HR 7405,HR 7405,,19287+2440,19288+2442,,,0.01,within_5_arcsec,not_specified,different,not_verified
+80763,Antares,HR 6134,HR 6134,A,16294-2626,16294-2626,,,0.002,within_5_arcsec,historical_explicit,match,not_verified
+69673,Arcturus,HR 5340,HR 5340,,14157+1911,14157+1911,AB,A|B,0.001,within_5_arcsec,not_specified,match,not_verified
+95294,Arkab Posterior,HR 7343,HR 7343,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+95241,Arkab Prior,HR 7337,HR 7337,,19226-4428,19226-4428,,,0.075,within_5_arcsec,not_specified,match,not_verified
+25985,Arneb,HR 1865,HR 1865,A,05327-1749,05327-1750,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+93506,Ascella,HR 7194,HR 7194,A,19026-2953,19026-2953,AB,A|B,0.001,within_5_arcsec,historical_explicit,match,not_verified
+42911,Asellus Australis,HR 3461,HR 3461,Aa,08447+1809,08447+1809,,,0.006,within_5_arcsec,historical_explicit,match,not_verified
+42806,Asellus Borealis,HR 3449,HR 3449,Aa,08433+2128,08433+2128,,,0.017,within_5_arcsec,historical_explicit,match,not_verified
+43109,Ashlesha,HR 3482,HR 3482,A,08468+0625,08468+0625,AC,A|C,0.037,within_5_arcsec,historical_explicit,match,not_verified
+45556,Aspidiske,HR 3699,HR 3699,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+17579,Asterope,HR 1151,HR 1151,A,03459+2433,,,,0.01,within_5_arcsec,historical_explicit,not_comparable,not_verified
+80331,Athebyne,HR 6132,HR 6132,A,16240+6131,16239+6130,,,0.016,within_5_arcsec,historical_explicit,different,not_verified
+17448,Atik,HR 1131,HR 1131,A,03443+3217,03443+3217,AB,A|B,0.026,within_5_arcsec,historical_explicit,match,not_verified
+17847,Atlas,HR 1178,HR 1178,Aa1,03492+2403,03492+2403,,,0.008,within_5_arcsec,historical_explicit,match,not_verified
+82273,Atria,HR 6217,HR 6217,,16487-6902,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+41037,Avior,HR 3307,HR 3307,A,08225-5931,08225-5931,AB,A|B,0.001,within_5_arcsec,historical_explicit,match,not_verified
+107136,Azelfafage,HR 8301,HR 8301,,,,,,0.04,within_5_arcsec,not_specified,not_comparable,not_verified
+13701,Azha,HR 874,HR 874,,,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+38170,Azmidi,HR 3045,HR 3045,,07493-2452,07493-2452,,,0.023,within_5_arcsec,not_specified,match,not_verified
+87937,Barnard's Star,GJ 699,GJ 699,,,17578+0441,,,0.0,within_5_arcsec,not_specified,not_comparable,not_verified
+8645,Baten Kaitos,HR 539,HR 539,Aa,01515-1020,01515-1019,,,0.052,within_5_arcsec,historical_explicit,different,not_verified
+20535,Beemim,HR 1393,HR 1393,,,,,,0.137,within_5_arcsec,not_specified,not_comparable,not_verified
+19587,Beid,HR 1298,HR 1298,,,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+25336,Bellatrix,HR 1790,HR 1790,,05251+0621,05252+0620,,,0.002,within_5_arcsec,not_specified,different,not_verified
+27989,Betelgeuse,HR 2061,HR 2061,Aa,05552+0724,05552+0724,,,0.0,within_5_arcsec,historical_explicit,match,not_verified
+13209,Bharani,HR 838,HR 838,Aa,02500+2716,02499+2715,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+109427,Biham,HR 8450,HR 8450,,,,,,0.216,within_5_arcsec,not_specified,not_comparable,not_verified
+14838,Botein,HR 951,HR 951,,,,,,0.016,within_5_arcsec,not_specified,not_comparable,not_verified
+73714,Brachium,HR 5603,HR 5603,A,15041-2517,,,,0.035,within_5_arcsec,historical_explicit,not_comparable,not_verified
+106786,Bunda,HR 8264,HR 8264,A,21378-0751,,,,0.005,within_5_arcsec,historical_explicit,not_comparable,not_verified
+30438,Canopus,HR 2326,HR 2326,A,06240-5242,,,,0.001,within_5_arcsec,historical_explicit,not_comparable,not_verified
+24608,Capella,HR 1708,HR 1708,Aa,05167+4600,05168+4559,,,0.002,within_5_arcsec,historical_explicit,different,not_verified
+746,Caph,HR 21,HR 21,A,00092+5909,00092+5909,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+36850,Castor,HR 2891,HR 2891,Aa,07346+3153,07346+3153,AB,A|B,0.135,within_5_arcsec,historical_explicit,match,not_verified
+4422,Castula,HR 265,HR 265,,,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+86742,Cebalrai,HR 6603,HR 6603,,,,,,0.017,within_5_arcsec,not_specified,not_comparable,not_verified
+17489,Celaeno,HR 1140,HR 1140,,03448+2417,,,,0.009,within_5_arcsec,not_specified,not_comparable,not_verified
+20894,Chamukuy,HR 1412,HR 1412,Aa,04287+1552,04286+1554,,,0.03,within_5_arcsec,historical_explicit,different,not_verified
+61317,Chara,HR 4785,HR 4785,Aa,12337+4121,,,,0.006,within_5_arcsec,historical_explicit,not_comparable,not_verified
+54879,Chertan,HR 4359,HR 4359,,,,,,0.016,within_5_arcsec,not_specified,not_comparable,not_verified
+63125,Cor Caroli,HR 4915,HR 4915,Aa,12560+3819,12560+3819,,A,0.009,within_5_arcsec,historical_explicit,match,not_verified
+80463,Cujam,HR 6117,HR 6117,A,16254+1402,16254+1402,,,0.025,within_5_arcsec,historical_explicit,match,not_verified
+23875,Cursa,HR 1666,HR 1666,,05078-0505,05079-0506,,,0.244,within_5_arcsec,not_specified,different,not_verified
+100345,Dabih,HR 7776,HR 7776,Aa,20210-1447,20210-1447,,,0.089,within_5_arcsec,historical_explicit,match,not_verified
+14879,Dalim,HR 963,HR 963,A,03121-2859,03121-2859,AB,A|B,0.033,within_5_arcsec,historical_explicit,match,not_verified
+102098,Deneb,HR 7924,HR 7924,,20414+4517,20415+4517,,,0.001,within_5_arcsec,not_specified,different,not_verified
+107556,Deneb Algedi,HR 8322,HR 8322,Aa,21470-1608,21470-1607,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+57632,Denebola,HR 4534,HR 4534,,11491+1434,11490+1433,,,0.001,within_5_arcsec,not_specified,different,not_verified
+64241,Diadem,* alf Com,HR 4968,A,13100+1732,13100+1732,,,0.039,within_5_arcsec,historical_corroborated_alternative_identifier,match,not_verified
+3419,Diphda,HR 188,HR 188,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+78401,Dschubba,HR 5953,HR 5953,A,16003-2237,16003-2237,AB,A|B,0.018,within_5_arcsec,historical_explicit,match,not_verified
+54061,Dubhe,HR 4301,HR 4301,A,11037+6145,11037+6145,AB,A|B,0.779,within_5_arcsec,historical_explicit,match,not_verified
+86614,Dziban,HR 6636,HR 6636,A,17419+7209,17420+7209,,A,1.35,within_5_arcsec,historical_explicit,different,not_verified
+75458,Edasich,HR 5744,HR 5744,,15249+5858,15250+5859,,,0.014,within_5_arcsec,not_specified,different,not_verified
+17499,Electra,HR 1142,HR 1142,,03449+2407,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+70755,Elgafar,HR 5409,HR 5409,A,14282-0214,14282-0214,AB,A|B,0.014,within_5_arcsec,historical_explicit,match,not_verified
+29034,Elkurud,HR 2177,HR 2177,,,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+25428,Elnath,HR 1791,HR 1791,Aa,05263+2836,05263+2836,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+87833,Eltanin,HR 6705,HR 6705,,17566+5129,17566+5129,,,0.001,within_5_arcsec,not_specified,match,not_verified
+107315,Enif,HR 8308,HR 8308,,21442+0953,21441+0953,,,0.001,within_5_arcsec,not_specified,different,not_verified
+116727,Errai,HR 8974,HR 8974,Aa,23393+7738,,,,7071.783,over_5_arcsec_review,coordinate_disagreement_review,not_comparable,not_verified
+78265,Fang,HR 5944,HR 5944,Aa,15589-2607,15589-2607,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+97165,Fawaris,HR 7528,HR 7528,A,19450+4508,19450+4508,AB,A|B,0.007,within_5_arcsec,historical_explicit,match,not_verified
+48615,Felis,HR 3923,HR 3923,,,,,,0.033,within_5_arcsec,not_specified,not_comparable,not_verified
+113368,Fomalhaut,HR 8728,HR 8728,A,22577-2937,,,,0.001,within_5_arcsec,historical_explicit,not_comparable,not_verified
+2920,Fulu,HR 153,HR 153,,,,,,0.009,within_5_arcsec,not_specified,not_comparable,not_verified
+113889,Fumalsamakah,HR 8773,HR 8773,,,,,,0.012,within_5_arcsec,not_specified,not_comparable,not_verified
+30122,Furud,HR 2282,HR 2282,Aa,06203-3004,06203-3003,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+87261,Fuyue,HR 6630,HR 6630,,17499-3703,17499-3703,,,0.103,within_5_arcsec,not_specified,match,not_verified
+61084,Gacrux,HR 4763,HR 4763,,12312-5707,12312-5706,,,0.002,within_5_arcsec,not_specified,different,not_verified
+56211,Giausar,HR 4434,HR 4434,,,,,,0.005,within_5_arcsec,not_specified,not_comparable,not_verified
+59803,Gienah,HR 4662,HR 4662,A,12158-1733,,,,0.009,within_5_arcsec,historical_explicit,not_comparable,not_verified
+60260,Ginan,HR 4700,HR 4700,,,,,,0.01,within_5_arcsec,not_specified,not_comparable,not_verified
+36188,Gomeisa,HR 2845,HR 2845,A,07272+0817,07272+0818,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+87585,Grumium,HR 6688,HR 6688,A,17535+5652,17535+5653,,,0.015,within_5_arcsec,historical_explicit,different,not_verified
+77450,Gudja,HR 5879,HR 5879,,,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+84405,Guniibuu,* 36 Oph,HR 6402,A,17153-2636,17155-2635,BA,B|A,10.909,over_5_arcsec_review,identifier_mismatch_review,different,not_verified
+68702,Hadar,HR 5267,HR 5267,Aa,14038-6022,14038-6022,AB,A|B,0.001,within_5_arcsec,historical_explicit,match,not_verified
+23767,Haedus,HR 1641,HR 1641,,,,,,0.01,within_5_arcsec,not_specified,not_comparable,not_verified
+9884,Hamal,HR 617,HR 617,,,,,,0.002,within_5_arcsec,not_specified,not_comparable,not_verified
+23015,Hassaleh,HR 1577,HR 1577,,,,,,0.026,within_5_arcsec,not_specified,not_comparable,not_verified
+26241,Hatysa,HR 1899,HR 1899,Aa,05354-0555,05355-0555,,,0.078,within_5_arcsec,historical_explicit,different,not_verified
+66249,Heze,HR 5107,HR 5107,A,13347-0036,,,,0.016,within_5_arcsec,historical_explicit,not_comparable,not_verified
+112029,Homam,HR 8634,HR 8634,A,22415+1050,22415+1050,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+78104,Iklil,HR 5928,HR 5928,Aa,15569-2913,15569-2913,,,0.014,within_5_arcsec,historical_explicit,match,not_verified
+59747,Imai,HR 4656,HR 4656,,,,,,0.017,within_5_arcsec,not_specified,not_comparable,not_verified
+72105,Izar,HR 5506,HR 5506,A,14450+2704,14449+2704,AB,A|B,0.093,within_5_arcsec,historical_explicit,different,not_verified
+79374,Jabbah,HR 6027,HR 6027,Aa,16120-1928,16120-1928,AB,A|B,0.063,within_5_arcsec,historical_explicit,match,not_verified
+37265,Jishui,HR 2930,HR 2930,,,,,,0.144,within_5_arcsec,not_specified,not_comparable,not_verified
+12706,Kaffaljidhma,HR 804,HR 804,A,02433+0314,02433+0314,AB,A|B,1.004,within_5_arcsec,historical_explicit,match,not_verified
+69427,Kang,HR 5315,HR 5315,,,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+90185,Kaus Australis,HR 6879,HR 6879,A,18242-3423,18242-3423,,,0.002,within_5_arcsec,historical_explicit,match,not_verified
+90496,Kaus Borealis,HR 6913,HR 6913,,18280-2525,,,,0.011,within_5_arcsec,not_specified,not_comparable,not_verified
+89931,Kaus Media,HR 6859,HR 6859,,18210-2950,18210-2950,,,0.014,within_5_arcsec,not_specified,match,not_verified
+19849,Keid,HR 1325,HR 1325,A,04153-0739,04153-0739,,,0.009,within_5_arcsec,historical_explicit,match,not_verified
+69974,Khambalia,HR 5359,HR 5359,A,14191-1322,,,,0.018,within_5_arcsec,historical_explicit,not_comparable,not_verified
+104987,Kitalpha,HR 8131,HR 8131,A,21158+0515,21158+0515,,,0.171,within_5_arcsec,historical_explicit,match,not_verified
+72607,Kochab,HR 5563,HR 5563,,14507+7409,14506+7410,,,0.001,within_5_arcsec,not_specified,different,not_verified
+80816,Kornephoros,HR 6148,HR 6148,Aa,16302+2129,16302+2129,,,0.011,within_5_arcsec,historical_explicit,match,not_verified
+61359,Kraz,HR 4786,HR 4786,,,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+108917,Kurhah,HR 8417,HR 8417,Aa,22038+6438,22038+6437,AB,A|B,7.948,over_5_arcsec_review,coordinate_disagreement_review,different,not_verified
+82396,Larawag,HR 6241,HR 6241,,,,,,0.002,within_5_arcsec,not_specified,not_comparable,not_verified
+62223,La Superba,HR 4846,HR 4846,,,,,,0.016,within_5_arcsec,not_specified,not_comparable,not_verified
+85696,Lesath,HR 6508,HR 6508,,,,,,0.026,within_5_arcsec,not_specified,not_comparable,not_verified
+13061,Lilii Borea,HR 824,HR 824,,,,,,0.014,within_5_arcsec,not_specified,not_comparable,not_verified
+85693,Maasym,HR 6526,HR 6526,,,,,,0.006,within_5_arcsec,not_specified,not_comparable,not_verified
+28380,Mahasim,HR 2095,HR 2095,A,05597+3713,05597+3713,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+17573,Maia,HR 1149,HR 1149,,03458+2422,,,,0.032,within_5_arcsec,not_specified,not_comparable,not_verified
+80883,Marfik,HR 6149,HR 6149,A,16309+0159,16309+0159,AB,A|B,0.193,within_5_arcsec,historical_explicit,match,not_verified
+113963,Markab,HR 8781,HR 8781,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+45941,Markeb,HR 3734,HR 3734,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+79043,Marsic,* kap Her,HR 6008,A,16081+1703,16081+1703,,A,0.009,within_5_arcsec,historical_corroborated_alternative_identifier,match,not_verified
+112158,Matar,HR 8650,HR 8650,Aa,22430+3013,22430+3014,,,0.168,within_5_arcsec,historical_explicit,different,not_verified
+32246,Mebsuta,HR 2473,HR 2473,,06439+2508,06440+2508,,,0.012,within_5_arcsec,not_specified,different,not_verified
+59774,Megrez,HR 4660,HR 4660,,12154+5702,12155+5702,,,0.01,within_5_arcsec,not_specified,different,not_verified
+26207,Meissa,HR 1879,HR 1879,A,05351+0956,05351+0956,AB,A|B,0.008,within_5_arcsec,historical_explicit,match,not_verified
+34088,Mekbuda,HR 2650,HR 2650,Aa,07041+2034,07041+2035,,,0.013,within_5_arcsec,historical_explicit,different,not_verified
+42556,Meleph,HR 3429,HR 3429,Aa,08405+1933,08404+1932,,,0.014,within_5_arcsec,historical_explicit,different,not_verified
+28360,Menkalinan,HR 2088,HR 2088,Aa,05595+4457,05596+4457,,,0.002,within_5_arcsec,historical_explicit,different,not_verified
+14135,Menkar,HR 911,HR 911,,,,,,0.012,within_5_arcsec,not_specified,not_comparable,not_verified
+68933,Menkent,HR 5288,HR 5288,,14067-3622,14067-3622,,,0.013,within_5_arcsec,not_specified,match,not_verified
+18614,Menkib,HR 1228,HR 1228,,03590+3547,,,,0.022,within_5_arcsec,not_specified,not_comparable,not_verified
+53910,Merak,HR 4295,HR 4295,,,,,,0.038,within_5_arcsec,not_specified,not_comparable,not_verified
+72487,Merga,HR 5533,HR 5533,,,,,,0.009,within_5_arcsec,not_specified,not_comparable,not_verified
+94114,Meridiana,HR 7254,HR 7254,,,,,,0.009,within_5_arcsec,not_specified,not_comparable,not_verified
+17608,Merope,HR 1156,HR 1156,Aa,03463+2357,03463+2357,,,0.188,within_5_arcsec,historical_explicit,match,not_verified
+45238,Miaplacidus,HR 3685,HR 3685,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+62434,Mimosa,HR 4853,HR 4853,,12477-5941,12478-5940,,,0.052,within_5_arcsec,not_specified,different,not_verified
+42402,Minchir,HR 3418,HR 3418,,,,,,0.003,within_5_arcsec,not_specified,not_comparable,not_verified
+63090,Minelauva,HR 4910,HR 4910,,12556+0324,12557+0323,,,0.004,within_5_arcsec,not_specified,different,not_verified
+25930,Mintaka,HR 1852,HR 1852,Aa,05320-0018,05320-0018,AD,A|D,0.0,within_5_arcsec,historical_explicit,match,not_verified
+10826,Mira,HR 681,HR 681,Aa,02193-0259,02194-0258,,,16229.079,over_5_arcsec_review,coordinate_disagreement_review,different,not_verified
+5447,Mirach,HR 337,HR 337,,01097+3537,01097+3537,,,0.01,within_5_arcsec,not_specified,match,not_verified
+13268,Miram,HR 834,HR 834,A,02507+5554,02506+5553,,,0.01,within_5_arcsec,historical_explicit,different,not_verified
+15863,Mirfak,HR 1017,HR 1017,,03243+4952,03243+4951,,,0.001,within_5_arcsec,not_specified,different,not_verified
+30324,Mirzam,HR 2294,HR 2294,,06227-1757,06227-1757,,,0.001,within_5_arcsec,not_specified,match,not_verified
+14668,Misam,HR 941,HR 941,Aa,03095+4451,03095+4451,,,0.453,within_5_arcsec,historical_explicit,match,not_verified
+65378,Mizar,HR 5054,HR 5054,Aa,13239+5456,13240+5456,AC,A|C,11545.886,over_5_arcsec_review,coordinate_disagreement_review,different,not_verified
+8796,Mothallah,HR 544,HR 544,,01531+2935,01531+2935,,,0.043,within_5_arcsec,not_specified,match,not_verified
+34045,Muliphein,HR 2657,HR 2657,,,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+67927,Muphrid,HR 5235,HR 5235,Aa,13547+1824,13547+1824,,,0.014,within_5_arcsec,historical_explicit,match,not_verified
+41704,Muscida,HR 3323,HR 3323,A,08303+6043,08303+6043,,,0.008,within_5_arcsec,historical_explicit,match,not_verified
+39429,Naos,HR 3165,HR 3165,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+44946,Nahn,HR 3627,HR 3627,A,09094+2203,09094+2203,,,0.113,within_5_arcsec,historical_explicit,match,not_verified
+106985,Nashira,HR 8278,HR 8278,A,,,,,0.277,within_5_arcsec,historical_explicit,not_comparable,not_verified
+73555,Nekkar,HR 5602,HR 5602,,,,,,0.006,within_5_arcsec,not_specified,not_comparable,not_verified
+7607,Nembus,HR 464,HR 464,,,,,,0.013,within_5_arcsec,not_specified,not_comparable,not_verified
+25606,Nihal,HR 1829,HR 1829,A,05282-2046,05283-2046,,,0.011,within_5_arcsec,historical_explicit,different,not_verified
+92855,Nunki,HR 7121,HR 7121,Aa,18553-2618,18552-2618,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+75695,Nusakan,HR 5747,HR 5747,A,15278+2906,15278+2906,,,0.308,within_5_arcsec,historical_explicit,match,not_verified
+93747,Okab,HR 7235,HR 7235,A,19054+1352,19055+1352,,,0.002,within_5_arcsec,historical_explicit,different,not_verified
+81266,Paikauhale,HR 6165,HR 6165,A,16359-2813,,,,0.0,within_5_arcsec,historical_explicit,not_comparable,not_verified
+100751,Peacock,HR 7790,HR 7790,Aa,20256-5644,20257-5644,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+26634,Phact,HR 1956,HR 1956,,05396-3404,05396-3404,,,0.001,within_5_arcsec,not_specified,match,not_verified
+58001,Phecda,HR 4554,HR 4554,Aa,11538+5342,,,,0.039,within_5_arcsec,historical_explicit,not_comparable,not_verified
+75097,Pherkad,HR 5735,HR 5735,,,,,,0.066,within_5_arcsec,not_specified,not_comparable,not_verified
+40881,Piautos,HR 3268,HR 3268,,,,,,0.002,within_5_arcsec,not_specified,not_comparable,not_verified
+82545,Pipirima,HR 6252,HR 6252,A,16523-3801,,,,0.001,within_5_arcsec,historical_explicit,not_comparable,not_verified
+17851,Pleione,HR 1180,HR 1180,Aa,03492+2408,,,,0.007,within_5_arcsec,historical_explicit,not_comparable,not_verified
+11767,Polaris,HR 424,HR 424,Aa,02318+8916,02319+8915,,,0.0,within_5_arcsec,historical_explicit,different,not_verified
+104382,Polaris Australis,HR 7228,HR 7228,,,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+89341,Polis,HR 6812,HR 6812,Aa,18138-2104,18138-2104,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+37826,Pollux,HR 2990,HR 2990,,07453+2802,07454+2802,,,0.001,within_5_arcsec,not_specified,different,not_verified
+61941,Porrima,HR 4825,HR 4825,A,12417-0127,12417-0127,AB,A|B,0.254,within_5_arcsec,historical_explicit,match,not_verified
+53229,Praecipua,HR 4247,HR 4247,,,,,,0.208,within_5_arcsec,not_specified,not_comparable,not_verified
+20205,Prima Hyadum,HR 1346,HR 1346,A,04198+1538,,,,0.004,within_5_arcsec,historical_explicit,not_comparable,not_verified
+37279,Procyon,HR 2943,HR 2943,A,07393+0514,07393+0514,,,0.026,within_5_arcsec,historical_explicit,match,not_verified
+29655,Propus,HR 2216,HR 2216,A,06149+2230,06149+2230,AB,A|B,0.167,within_5_arcsec,historical_explicit,match,not_verified
+70890,Proxima Centauri,GJ 551,GJ 551,C,14396-6050,14396-6050,,,0.0,within_5_arcsec,historical_explicit,match,not_verified
+17378,Rana,HR 1136,,,,,,,,not_comparable,not_in_historical_snapshot,not_comparable,not_verified
+48455,Rasalas,HR 3905,HR 3905,,,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+84345,Rasalgethi,* alf Her,HR 6406,Aa,17146+1423,17146+1424,AB,A|B,11917.869,over_5_arcsec_review,identifier_mismatch_review,different,not_verified
+86032,Rasalhague,HR 6556,HR 6556,A,17349+1234,17349+1234,,,0.017,within_5_arcsec,historical_explicit,match,not_verified
+85670,Rastaban,HR 6536,HR 6536,A,17304+5218,17305+5218,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+49669,Regulus,HR 3982,HR 3982,A,10084+1158,10083+1159,,,0.002,within_5_arcsec,historical_explicit,different,not_verified
+5737,Revati,HR 361,HR 361,A,01137+0735,01137+0735,,A,0.029,within_5_arcsec,historical_explicit,match,not_verified
+24436,Rigel,HR 1713,HR 1713,A,05145-0812,05145-0812,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+71683,Rigil Kentaurus,HR 5459,HR 5459,A,14396-6050,14396-6050,,A,0.023,within_5_arcsec,historical_explicit,match,not_verified
+101769,Rotanev,HR 7882,HR 7882,A,20375+1436,20375+1436,AB,A|B,0.118,within_5_arcsec,historical_explicit,match,not_verified
+6686,Ruchbah,HR 403,HR 403,Aa,01258+6014,01259+6014,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+95347,Rukbat,HR 7348,HR 7348,,,,,,0.019,within_5_arcsec,not_specified,not_comparable,not_verified
+84012,Sabik,HR 6378,HR 6378,A,17104-1544,17104-1544,AB,A|B,0.724,within_5_arcsec,historical_explicit,match,not_verified
+23453,Saclateni,HR 1612,HR 1612,A,05025+4105,,,,0.052,within_5_arcsec,historical_explicit,not_comparable,not_verified
+110395,Sadachbia,HR 8518,HR 8518,Aa,22217-0123,22217-0123,,,0.079,within_5_arcsec,historical_explicit,match,not_verified
+112748,Sadalbari,HR 8684,HR 8684,,,,,,0.021,within_5_arcsec,not_specified,not_comparable,not_verified
+109074,Sadalmelik,HR 8414,HR 8414,A,22058-0019,22058-0019,,,0.009,within_5_arcsec,historical_explicit,match,not_verified
+106278,Sadalsuud,HR 8232,HR 8232,A,21316-0534,21316-0534,,,0.008,within_5_arcsec,historical_explicit,match,not_verified
+100453,Sadr,HR 7796,HR 7796,A,20222+4015,20222+4015,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+27366,Saiph,HR 2004,HR 2004,,,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+115250,Salm,HR 8880,HR 8880,,,,,,0.091,within_5_arcsec,not_specified,not_comparable,not_verified
+86228,Sargas,HR 6553,HR 6553,A,17373-4300,17373-4300,AB,A|B,0.017,within_5_arcsec,historical_explicit,match,not_verified
+84379,Sarin,HR 6410,HR 6410,Aa,17150+2450,17151+2451,,,0.013,within_5_arcsec,historical_explicit,different,not_verified
+21594,Sceptrum,HR 1481,HR 1481,A,04382-1418,04382-1418,AB,A|B,0.044,within_5_arcsec,historical_explicit,match,not_verified
+113881,Scheat,HR 8775,HR 8775,,23038+2805,23038+2804,,,0.008,within_5_arcsec,not_specified,different,not_verified
+3179,Schedar,HR 168,HR 168,,00405+5632,00405+5632,,,0.017,within_5_arcsec,not_specified,match,not_verified
+20455,Secunda Hyadum,HR 1373,HR 1373,Aa,04230+1732,04229+1733,,,0.037,within_5_arcsec,historical_explicit,different,not_verified
+8886,Segin,HR 0542,HR 0542,,,,,,0.056,within_5_arcsec,not_specified,not_comparable,not_verified
+71075,Seginus,HR 5435,HR 5435,Aa,14321+3818,14321+3818,,,0.011,within_5_arcsec,historical_explicit,match,not_verified
+96757,Sham,HR 7479,HR 7479,,19401+1801,19401+1801,,,0.009,within_5_arcsec,not_specified,match,not_verified
+85927,Shaula,HR 6527,HR 6527,Aa,17336-3706,17336-3706,,,0.002,within_5_arcsec,historical_explicit,match,not_verified
+92420,Sheliak,HR 7106,HR 7106,Aa1,18501+3322,18501+3322,,,0.007,within_5_arcsec,historical_explicit,match,not_verified
+8903,Sheratan,HR 553,HR 553,A,01546+2049,,,,0.002,within_5_arcsec,historical_explicit,not_comparable,not_verified
+32349,Sirius,HR 2491,HR 2491,A,06451-1643,06451-1643,,,0.001,within_5_arcsec,historical_explicit,match,not_verified
+111710,Situla,HR 8610,HR 8610,A,22378-0414,22377-0414,,,0.007,within_5_arcsec,historical_explicit,different,not_verified
+113136,Skat,HR 8709,HR 8709,A,,,,,0.107,within_5_arcsec,historical_explicit,not_comparable,not_verified
+65474,Spica,HR 5056,HR 5056,Aa,13252-1110,13252-1109,,,0.002,within_5_arcsec,historical_explicit,different,not_verified
+101958,Sualocin,HR 7906,HR 7906,Aa,20396+1555,20396+1555,AG,A|G,0.332,within_5_arcsec,historical_explicit,match,not_verified
+47508,Subra,HR 3852,HR 3852,Aa,09412+0954,09412+0954,,,0.021,within_5_arcsec,historical_explicit,match,not_verified
+44816,Suhail,HR 3634,HR 3634,,09080-4326,09080-4326,,,0.008,within_5_arcsec,not_specified,match,not_verified
+93194,Sulafat,HR 7178,HR 7178,,18589+3241,18590+3242,,,0.005,within_5_arcsec,not_specified,different,not_verified
+69701,Syrma,HR 5338,HR 5338,,,,,,0.02,within_5_arcsec,not_specified,not_comparable,not_verified
+22449,Tabit,HR 1543,HR 1543,,04498+0658,04499+0657,,,0.012,within_5_arcsec,not_specified,different,not_verified
+57399,Taiyangshou,HR 4518,HR 4518,,,,,,0.006,within_5_arcsec,not_specified,not_comparable,not_verified
+63076,Taiyi,HR 4916,HR 4916,,,,,,0.002,within_5_arcsec,not_specified,not_comparable,not_verified
+44127,Talitha,HR 3569,HR 3569,Aa,08592+4803,08592+4803,,,0.005,within_5_arcsec,historical_explicit,match,not_verified
+50801,Tania Australis,HR 4069,HR 4069,A,,,,,0.155,within_5_arcsec,historical_explicit,not_comparable,not_verified
+50372,Tania Borealis,HR 4033,HR 4033,A,,,,,0.212,within_5_arcsec,historical_explicit,not_comparable,not_verified
+97278,Tarazed,HR 7525,HR 7525,,19463+1037,19462+1037,,,0.015,within_5_arcsec,not_specified,different,not_verified
+40526,Tarf,HR 3249,HR 3249,A,08165+0911,08165+0911,,,0.002,within_5_arcsec,historical_explicit,match,not_verified
+17531,Taygeta,HR 1145,HR 1145,Aa,03452+2428,03452+2429,,,0.068,within_5_arcsec,historical_explicit,different,not_verified
+40167,Tegmine,HR 3208,HR 3208,A,08122+1739,08123+1738,,A|B|C,9775.762,over_5_arcsec_review,coordinate_disagreement_review,different,not_verified
+30343,Tejat,HR 2286,HR 2286,Aa,06230+2231,06230+2230,,,0.001,within_5_arcsec,historical_explicit,different,not_verified
+98066,Terebellum,HR 7597,HR 7597,A,,,,,0.629,within_5_arcsec,historical_explicit,not_comparable,not_verified
+21393,Theemin,HR 1464,HR 1464,,,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+68756,Thuban,HR 5291,HR 5291,A,14044+6423,,,,0.084,within_5_arcsec,historical_explicit,not_comparable,not_verified
+112122,Tiaki,HR 8636,HR 8636,,,,,,0.002,within_5_arcsec,not_specified,not_comparable,not_verified
+26451,Tianguan,HR 1910,HR 1910,A,,,,,0.001,within_5_arcsec,historical_explicit,not_comparable,not_verified
+62423,Tianyi,HR 4863,HR 4863,,,,,,0.003,within_5_arcsec,not_specified,not_comparable,not_verified
+71681,Toliman,HR 5460,HR 5460,B,14396-6050,14396-6050,,B,0.002,within_5_arcsec,historical_explicit,match,not_verified
+8198,Torcular,HR 510,HR 510,A,01454+0909,,,,0.11,within_5_arcsec,historical_explicit,not_comparable,not_verified
+39757,Tureis,HR 3185,HR 3185,A,08075-2418,08075-2418,,,0.002,within_5_arcsec,historical_explicit,match,not_verified
+47431,Ukdah,HR 3845,HR 3845,,,,,,0.007,within_5_arcsec,not_specified,not_comparable,not_verified
+77070,Unukalhai,HR 5854,HR 5854,,15443+0626,15442+0626,,,0.005,within_5_arcsec,not_specified,different,not_verified
+91262,Vega,HR 7001,HR 7001,,18369+3846,18369+3847,,,0.001,within_5_arcsec,not_specified,different,not_verified
+63608,Vindemiatrix,HR 4932,HR 4932,,13022+1058,13022+1057,,,0.01,within_5_arcsec,not_specified,different,not_verified
+35550,Wasat,HR 2777,HR 2777,Aa,07201+2159,07201+2159,,,0.084,within_5_arcsec,historical_explicit,match,not_verified
+27628,Wazn,HR 2040,HR 2040,,05510-3546,,,,0.001,within_5_arcsec,not_specified,not_comparable,not_verified
+34444,Wezen,HR 2693,HR 2693,Aa,07084-2624,,,,0.002,within_5_arcsec,historical_explicit,not_comparable,not_verified
+5348,Wurren,HR 338,HR 338,Aa,01084-5515,01084-5515,,A|B|C,0.011,within_5_arcsec,historical_explicit,match,not_verified
+82514,Xamidimura,HR 6247,HR 6247,Aa,16519-3803,,,,0.078,within_5_arcsec,historical_explicit,not_comparable,not_verified
+69732,Xuange,HR 5351,HR 5351,,14164+4605,,,,0.008,within_5_arcsec,not_specified,not_comparable,not_verified
+79882,Yed Posterior,HR 6075,HR 6075,,16183-0442,16183-0442,,,0.013,within_5_arcsec,not_specified,match,not_verified
+79593,Yed Prior,HR 6056,HR 6056,,16143-0342,16143-0342,,,0.012,within_5_arcsec,not_specified,match,not_verified
+85822,Yildun,HR 6789,HR 6789,,17322+8635,,,,0.011,within_5_arcsec,not_specified,not_comparable,not_verified
+60129,Zaniah,HR 4689,HR 4689,Aa,12199-0040,,,,0.178,within_5_arcsec,historical_explicit,not_comparable,not_verified
+18543,Zaurak,HR 1231,HR 1231,,03580-1331,03580-1331,,,0.009,within_5_arcsec,not_specified,match,not_verified
+57757,Zavijava,HR 4540,HR 4540,,11507+0146,11507+0146,,,0.021,within_5_arcsec,not_specified,match,not_verified
+48356,Zhang,HR 3903,HR 3903,A,,,,,0.29,within_5_arcsec,historical_explicit,not_comparable,not_verified
+15197,Zibal,HR 984,HR 984,Aa,03158-0849,,,,0.016,within_5_arcsec,historical_explicit,not_comparable,not_verified
+54872,Zosma,HR 4357,HR 4357,,11141+2031,11141+2032,,,0.001,within_5_arcsec,not_specified,different,not_verified
+72622,Zubenelgenubi,HR 5531,HR 5531,Aa,14509-1603,14508-1602,,,0.002,within_5_arcsec,historical_explicit,different,not_verified
+76333,Zubenelhakrabi,HR 5787,HR 5787,A,15355-1447,15355-1447,,,0.002,within_5_arcsec,historical_explicit,match,not_verified
+74785,Zubeneschamali,HR 5685,HR 5685,,,,,,0.002,within_5_arcsec,not_specified,not_comparable,not_verified

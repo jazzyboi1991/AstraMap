@@ -1,0 +1,23 @@
+source_name,korean_candidate,wiki_bayer,original_status,bayer_base_candidates,resolution,identity_review,review_source
+(Ahadi),(아하디),고물자리 π,no_exact_iau_match,,계 수준 별칭 후보; 개별 구성원 미확인,별칭 확인; π Pup,https://www.glyphweb.com/esky/stars/ahadi.html
+(Asellus Primus),(아셀루스 프리무스),목동자리 θ,no_exact_iau_match,,계 수준 별칭 후보,역사적 명칭; θ Boo,https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf
+(Asellus Secundus),(아셀루스 세쿤두스),목동자리 ι,no_exact_iau_match,,계 수준 별칭 후보; 구성원 미확인,역사적 명칭; ι Boo,https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf
+(Asellus Tertius),(아셀루스 테르티우스),목동자리 κ,no_exact_iau_match,,κ¹·κ² 구성원 구분 전 단일 HIP 연결 금지,역사적 명칭; κ Boo,https://www.rasc.ca/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.14.pdf
+(Betria),(베트리아),남쪽삼각형자리 β,no_exact_iau_match,,계 수준 별칭 후보,별칭 후보; β TrA,https://www.handprint.com/ASTRO/starnames.html
+(Double Double),(더블더블),거문고자리 ε,no_exact_iau_match,Pongaponga (HIP 91919),단일 HIP에 연결 금지; 후보 HIP 91919와 91926,복수 항성계; ε¹ Lyr·ε² Lyr,https://github.com/Stellarium/stellarium-skycultures/blob/master/common_names.tab
+Geminga,게밍가,쌍둥이자리PSR B0633+17,missing_hip_review,,HIP 없이 별도 유형의 천체로 취급,IAU 명칭; PSR B0633+17 펄서,https://www.iau.org/static/science/scientific_bodies/working_groups/280/wg-starnames-annual-report-2021-2022.pdf
+(Girtab),(기르타브),전갈자리 κ,no_exact_iau_match,,계 수준 별칭 후보,별칭 후보; κ Sco,https://www.handprint.com/ASTRO/starnames.html
+(Graffias),(그라피아스),전갈자리 ξ,no_exact_iau_match,,자동 연결 금지; 원문은 ξ Sco,동명 이의; ξ Sco와 β Sco 모두 사용,https://www.handprint.com/ASTRO/starnames.html
+(Han),(한),뱀주인자리 ζ,no_exact_iau_match,,계 수준 별칭 후보,역사적 이름; ζ Oph,https://www.star-facts.com/zeta-ophiuchi/
+(Herschel's Garnet Star),(허셜 석류석 별),세페우스자리 μ,no_exact_iau_match,,HIP 107259 후보; 성분 및 한국어명 별도 확인,μ Cep의 별칭; IAU 명칭 Garnet Star,https://iauarchive.eso.org/public/themes/naming_stars/
+(Kapteyn's star),(캅테인 별),화가자리 VZ,no_exact_iau_match,,HIP 24186 식별 확인; 육안 관측 대상 아님,VZ Pic = Gl 191,https://simbad.u-strasbg.fr/simbad/sim-id?Ident=HIP+24186
+Mesarthim,메사르팀,양자리 γ2 A,missing_hip_review,Mesarthim (HIP ?),γ¹·γ² 및 구성원 불일치; 단일 HIP 연결 금지,IAU 항목 γ Ari; 보조 자료 γ² A,https://iauarchive.eso.org/public/themes/naming_stars/
+(Mulifain),(물리파인),센타우루스자리 γ,no_exact_iau_match,,유사 이름 및 구성원 재확인; 단일 HIP 연결 금지,γ Cen 후보,https://en.wikipedia.org/wiki/Gamma_Ophiuchi
+(Muliphen),(물리펜),뱀주인자리 γ,no_exact_iau_match,Bake-eo (HIP 87108),유사 이름 및 구성원 재확인; 단일 HIP 연결 금지,γ Oph 후보,https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf
+(Navi),(나비),카시오페이아자리 γ,no_exact_iau_match,Tiansi (HIP 4427),HIP 4427 후보; IAU 이름 Tiansi와 구별,별칭; γ Cas,https://www.obliquity.org/skyeye/misc/altname.html
+(Namalsadirah),(나말사디라흐),궁수자리 τ,no_exact_iau_match,,HIP 93864 후보; 동일 이름 φ 항목과 별개,역사적 항성군; τ Sgr는 II,https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf
+(Namalsadirah),(나말사디라흐),궁수자리 φ,no_exact_iau_match,Nandou (HIP 92041),HIP 92041 후보; 동일 이름 τ 항목과 별개,역사적 항성군; φ Sgr는 I,https://rasc.rocks/sites/default/files/World%20Asterisms%20Project%20Handbook%20V%202025.6.pdf
+(Namalwarid),(나말와리드),궁수자리 η,no_exact_iau_match,Heryibwia (HIP 89642),개별 구성원 확인; HIP 89642 후보,역사적 항성군 이름; η Sgr 후보,https://www.handprint.com/ASTRO/starnames.html
+(Regor),(레고르),돛자리 γ,no_exact_iau_match,,다중성; 구성원과 HIP 미확정,별칭; γ Vel,https://en.wikipedia.org/wiki/Stars_named_after_people
+(Teegarden's star),(티가든 별),양자리,no_exact_iau_match,,Hipparcos 외 천체; 별도 식별자로 관리,SO 025300.5+165258,https://www.obliquity.org/skyeye/misc/altname.html
+Unurgunite,우너구나이트,큰개자리 σ,no_exact_iau_match,Nganurganity (HIP 33856),HIP 33856 후보; IAU 원본이 이전 철자와 정정 사유 설명,σ CMa의 이전 철자; IAU 현행 Nganurganity,https://iauarchive.eso.org/public/themes/naming_stars/

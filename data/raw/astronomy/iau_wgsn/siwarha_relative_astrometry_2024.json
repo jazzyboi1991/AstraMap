@@ -1,0 +1,35 @@
+{
+  "object": "Siwarha",
+  "component_designation": "alpha Orionis B",
+  "primary_designation": "alpha Orionis A (Betelgeuse)",
+  "observation_date": "2024-12-06",
+  "measurement": {
+    "separation_mas": 52.32,
+    "separation_error_mas": 0.18,
+    "position_angle_deg": 117.12,
+    "position_angle_error_deg": 0.60,
+    "position_angle_convention": "degrees east of north",
+    "relative_ra_cosdec_mas": 46.568,
+    "relative_dec_mas": -23.850,
+    "relative_offset_method": "derived from separation and position angle; x=rho*sin(PA), y=rho*cos(PA)",
+    "relative_ra_cosdec_error_mas": 0.297,
+    "relative_dec_error_mas": 0.495,
+    "filter": "CntHa continuum near H-alpha (644.9 nm)",
+    "flux_ratio_companion_to_primary": 0.000824,
+    "flux_ratio_error": 0.000104,
+    "detection_significance_sigma": 6.1
+  },
+  "interpretation": {
+    "status": "candidate_companion_detected; gravitational_binding_not_yet_confirmed",
+    "absolute_astrometry_available": false,
+    "caution": "This is a relative position measured at one epoch, not a standalone J2000/J2016 RA/Dec or a complete orbit. The paper says a second epoch on the opposite side of the primary is needed for definitive confirmation and orbit constraints."
+  },
+  "source": {
+    "citation": "Montarges et al. 2026, A&A 711, L12, VLT/SPHERE images of the candidate companion of Betelgeuse",
+    "doi": "10.1051/0004-6361/202661023",
+    "url": "https://www.aanda.org/articles/aa/full_html/2026/07/aa61023-26/aa61023-26.html",
+    "license": "CC BY 4.0",
+    "retrieved": "2026-12-07",
+    "source_section": "Abstract; Section 3.1; Conclusions"
+  }
+}
