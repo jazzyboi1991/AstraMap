@@ -1,0 +1,901 @@
+{
+  "schema_version": 1,
+  "bundle_id": "astramap-mobile-data-v1",
+  "built_at_utc": "2026-12-11T17:56:57+00:00",
+  "distribution_status": "development_only_not_cleared_for_public_or_commercial_release",
+  "asset_count": 111,
+  "total_payload_bytes": 1146983,
+  "search_index_path": "stars/star_search_index.json",
+  "named_star_ids_resolve_to": "stars/star_encyclopedia_v1.json.gz",
+  "supplemental_target_ids_resolve_to": "stars/special_star_search.json",
+  "assets": [
+    {
+      "path": "stars/star_atlas_v1.json.gz",
+      "source_path": "data/processed/astronomy/catalog/star_atlas_v1.json.gz",
+      "size_bytes": 479985,
+      "sha256": "ed0bd87cf38d5d0466422bb97884d617a15221201254ccb787b4f91faf1aef9d",
+      "rights_status": "review_required",
+      "rights_note": "ESA Hipparcos and Gaia measurements; ESA archive terms apply where sourced there; rights review and any commercial authorization remain pending."
+    },
+    {
+      "path": "stars/star_encyclopedia_v1.json.gz",
+      "source_path": "data/processed/astronomy/catalog/star_encyclopedia_v1.json.gz",
+      "size_bytes": 199176,
+      "sha256": "e1ce273b3dc76b126f48865b83a68675250107f56c259aa36158568778340feb",
+      "rights_status": "review_required",
+      "rights_note": "Mixed-source records include ESA astrometry, IAU names, Wikidata labels, and Korean names; see the rights register for component-level conditions."
+    },
+    {
+      "path": "stars/star_search_index.json",
+      "source_path": "data/processed/astronomy/catalog/star_search_index_provisional.json",
+      "size_bytes": 217376,
+      "sha256": "b8948356daf0e83ee979d9264c0e5c2cc4053f962e407480a11fbf0efe9524b1",
+      "rights_status": "review_required",
+      "rights_note": "Derived from provisional named-star catalog; inherits source conditions of the included names and labels."
+    },
+    {
+      "path": "stars/special_star_search.json",
+      "source_path": "data/processed/astronomy/catalog/special_star_search.json",
+      "size_bytes": 33088,
+      "sha256": "3fb7546a60f67bff3b40fd1a4dd1f25429aeb533c76e0b8829815865021a6641",
+      "rights_status": "review_required",
+      "rights_note": "Mixed-source supplemental names and identifiers; see the rights register."
+    },
+    {
+      "path": "encyclopedia/content_v1.json",
+      "source_path": "data/processed/astronomy/catalog/encyclopedia_content_v1.json",
+      "size_bytes": 71614,
+      "sha256": "05e3914babf823de5f1af81c43b8ce6e87792401d59fcd62798e3e0f2a865ffd",
+      "rights_status": "review_required",
+      "rights_note": "Mixed-source text and attributes; see the rights register. Do not treat as cleared for public redistribution."
+    },
+    {
+      "path": "assets/constellation_icons_v1.json",
+      "source_path": "data/processed/astronomy/assets/constellation_icons_v1.json",
+      "size_bytes": 17596,
+      "sha256": "a3cef80dad8610bff81103755d3871bb5f92c34a44f07fe31207328f9fded626",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; CC BY-SA 4.0 and Free Art License notices and applicable ShareAlike terms must accompany distribution."
+    },
+    {
+      "path": "licenses/ASSET_ATTRIBUTION.md",
+      "source_path": "data/processed/astronomy/assets/ASSET_ATTRIBUTION.md",
+      "size_bytes": 1397,
+      "sha256": "c5281fb59ee23ce8a66370742c9a73d05d25bcc85713292979bb07af408e76c9",
+      "rights_status": "review_required",
+      "rights_note": "Attribution and license notice for visual assets."
+    },
+    {
+      "path": "licenses/ASTRONOMY_CATALOG_SOURCES.md",
+      "source_path": "data/processed/astronomy/catalog/README.md",
+      "size_bytes": 3647,
+      "sha256": "dbf90a6370b1b9cec451cda110835c538f6559d933377f6c13569b016d4d7253",
+      "rights_status": "review_required",
+      "rights_note": "Source and scope notes for astronomy catalogs."
+    },
+    {
+      "path": "licenses/ENCYCLOPEDIA_CONTENT_SOURCES.md",
+      "source_path": "data/processed/astronomy/catalog/ENCYCLOPEDIA_CONTENT.md",
+      "size_bytes": 9623,
+      "sha256": "43b8e6507c3c97a1cad679c35ad7821cbf2435dfa90ab719e6c093cc4c22ca88",
+      "rights_status": "review_required",
+      "rights_note": "Source and scope notes for encyclopedia content."
+    },
+    {
+      "path": "licenses/NAMED_STAR_CATALOG_SOURCES.md",
+      "source_path": "data/processed/astronomy/catalog/NAMED_STAR_CATALOG.md",
+      "size_bytes": 5507,
+      "sha256": "24e6ecf3a14af8149f0a5d3a4b194c266a40ebc95d942dfe64d32de35c130d66",
+      "rights_status": "review_required",
+      "rights_note": "Source and scope notes for named-star records."
+    },
+    {
+      "path": "licenses/DATA_RIGHTS_AND_DISTRIBUTION.md",
+      "source_path": "data/processed/astronomy/data_rights_review_2026-12-12.md",
+      "size_bytes": 7426,
+      "sha256": "557dfa4756b3b08ac33c38f29b5a84c72a9c7455c1c247f6b2103b96d95808c3",
+      "rights_status": "review_required",
+      "rights_note": "Current source-by-source rights review; bundle remains development-only."
+    },
+    {
+      "path": "README.md",
+      "source_path": "data/processed/astronomy/mobile_bundle_spec.md",
+      "size_bytes": 3895,
+      "sha256": "75768a5dc8fbd91d500ed5c25ac22fe11f89be770367d9be5f996d219ef51c8b",
+      "rights_status": "review_required",
+      "rights_note": "Bundle schema, rebuild steps, benchmark scope, and release gate."
+    },
+    {
+      "path": "assets/icons/constellation.svg",
+      "source_path": "data/processed/astronomy/assets/icons/constellation.svg",
+      "size_bytes": 461,
+      "sha256": "4eb0fd6d167576aa2f28b5f28042b434f646ac77568e42b046b24d3b8086737c",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/double_star.svg",
+      "source_path": "data/processed/astronomy/assets/icons/double_star.svg",
+      "size_bytes": 294,
+      "sha256": "6d50d56e6a2d729e4a9696c4d23335c4b52b12957b76d026bcab20b6382e0852",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/galaxy.svg",
+      "source_path": "data/processed/astronomy/assets/icons/galaxy.svg",
+      "size_bytes": 379,
+      "sha256": "5119cb9a38c359364d7b0b35f9d9d3057d5f083577325033ae5b04340c639778",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/globular_cluster.svg",
+      "source_path": "data/processed/astronomy/assets/icons/globular_cluster.svg",
+      "size_bytes": 630,
+      "sha256": "835ec879e2502a665c13592e74dceaed1aff3e490aa3de9828eea0cdfff04f5a",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/moon.svg",
+      "source_path": "data/processed/astronomy/assets/icons/moon.svg",
+      "size_bytes": 257,
+      "sha256": "f6c51a1712aeec650161cdcd427537befc8c3bb7e06cea54eb7c754280d0ff99",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/nebula.svg",
+      "source_path": "data/processed/astronomy/assets/icons/nebula.svg",
+      "size_bytes": 410,
+      "sha256": "731cbaa3654e5885355475cb8251c2c0182d7904453b38654ab2e19096788c14",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/open_cluster.svg",
+      "source_path": "data/processed/astronomy/assets/icons/open_cluster.svg",
+      "size_bytes": 548,
+      "sha256": "db389b2e980ba5dbcc30ca83ba42f4093145c8653a1625c00152f2d2fe19f2cb",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/planet.svg",
+      "source_path": "data/processed/astronomy/assets/icons/planet.svg",
+      "size_bytes": 309,
+      "sha256": "78eda2e3c4cd022231259335b4f238f8b3e99c98030529d53780511aa4f7dad5",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/star.svg",
+      "source_path": "data/processed/astronomy/assets/icons/star.svg",
+      "size_bytes": 295,
+      "sha256": "99d86f448d8b744e28f93b8c24c5c794c03664132d356988508c5884428421d1",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/sun.svg",
+      "source_path": "data/processed/astronomy/assets/icons/sun.svg",
+      "size_bytes": 343,
+      "sha256": "2e66c377bb86ab9c0980a216998e0eaf6986142fc7d6d4d6cb5bae5f72050d0c",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/icons/unknown.svg",
+      "source_path": "data/processed/astronomy/assets/icons/unknown.svg",
+      "size_bytes": 293,
+      "sha256": "73b393ff7569697d854e2ae395043f8e6f5ee40b1d80c27aec1325816ef5c863",
+      "rights_status": "review_required",
+      "rights_note": "Project-created simple SVG icon; project-level license is not yet declared."
+    },
+    {
+      "path": "assets/constellations/And.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/And.svg",
+      "size_bytes": 887,
+      "sha256": "cb1c8a0492f060d4d6d5b4d449f6f6a44789f31b41f848e54312c35e7b3dfd6d",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Ant.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Ant.svg",
+      "size_bytes": 575,
+      "sha256": "063da26b85878dcf32ce867881a9de64edb4598899a5569436e75bd00486fd39",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Aps.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Aps.svg",
+      "size_bytes": 646,
+      "sha256": "cf022d5edb75b2685ddceab21b8fdf5acce3b815e9436fb858509cea45977e30",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Aql.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Aql.svg",
+      "size_bytes": 1106,
+      "sha256": "b984f6055b7f253b4fae907fbc33daeeea1ba161c21fa9b46c20ab3a01726c23",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Aqr.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Aqr.svg",
+      "size_bytes": 1559,
+      "sha256": "170c58a79fc583437e0209fbe58e33cef1110b97768f9405d20643cb1ea0616e",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Ara.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Ara.svg",
+      "size_bytes": 984,
+      "sha256": "072b5f96c0e52141ce365093c928307dd721520f307eba7990e8dad8114c1f4b",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Ari.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Ari.svg",
+      "size_bytes": 719,
+      "sha256": "29cd7d9966f6f5717d4c2184d8b75d142876aaa7e0edf1c962707ae741ff728c",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Aur.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Aur.svg",
+      "size_bytes": 914,
+      "sha256": "38e7420fccffdf40d557f88dcedf24bcffe1ae26a87dde67a80517eff210e08d",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Boo.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Boo.svg",
+      "size_bytes": 1136,
+      "sha256": "e715db54f9be8fec1123ea0c8cd7852434ccdf1e17ba796cc97318864d6909f1",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/CMa.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/CMa.svg",
+      "size_bytes": 1709,
+      "sha256": "f0e743f57f2e408a02f97cf0ca68664e17e5e52a42fc8758f63c5bc84ab1b93d",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/CMi.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/CMi.svg",
+      "size_bytes": 575,
+      "sha256": "a376ffe671c4bb23e665aafdd9adc9621fbd2cc0459389262b503a7ed091b2cf",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/CVn.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/CVn.svg",
+      "size_bytes": 580,
+      "sha256": "da002dcc3e51bce99ea40f47f3984500cd3175b3e9107d64cf8c05a0532688a5",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cae.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cae.svg",
+      "size_bytes": 648,
+      "sha256": "a37cfea43bf9684a1920d31d95c0c08abcbd026da0de8d8cc20a8f55f3327598",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cam.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cam.svg",
+      "size_bytes": 841,
+      "sha256": "d4e893c9d7925bf5ba759ffe5deac2590fd236bcf9a16229aaf448c006b2b253",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cap.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cap.svg",
+      "size_bytes": 1148,
+      "sha256": "58d4b6ea3a7a2f5ada25bdf6761a611beae660ec9a6f183e617905376b21f970",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Car.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Car.svg",
+      "size_bytes": 1556,
+      "sha256": "954f80f971c0d0ccbd23732f5ac8c9d78b0dd0fb78b7154c19939de26bd613c3",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cas.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cas.svg",
+      "size_bytes": 813,
+      "sha256": "9960e9c4de894d6f927b8a8961a66b45e29d9e2092343dff3244d4b0a438775a",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cen.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cen.svg",
+      "size_bytes": 1718,
+      "sha256": "be332961d1ad2919e40b751e64c786a45fe5d527d4ab13a315b4d110ef9d689e",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cep.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cep.svg",
+      "size_bytes": 875,
+      "sha256": "a411c818d050b622d8b21fa9937a613352e9be13b0583c079ce48e54cf89dd68",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cet.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cet.svg",
+      "size_bytes": 1932,
+      "sha256": "c6b5d42fa74ffd356b77e2a8f1d0c4ee19336c5114d807e40a2fef10055a0d06",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cha.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cha.svg",
+      "size_bytes": 655,
+      "sha256": "4a33715b67b6ad007ddced50b71a316eccdaa42ed31a090bef7ead1fce95d027",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cir.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cir.svg",
+      "size_bytes": 652,
+      "sha256": "70c8f78153eccca6c768efab780133d0620092e33a02d77e8fd53f1bd1d12bae",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cnc.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cnc.svg",
+      "size_bytes": 872,
+      "sha256": "fbb70439aa0d597da857f4c6470d879c617afe258885653bc24c8c9d8a612e96",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Col.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Col.svg",
+      "size_bytes": 955,
+      "sha256": "6019a6acf1a2be12f545ac29562767554e5619c3cc6c35067efca5ef0ea4f410",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Com.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Com.svg",
+      "size_bytes": 658,
+      "sha256": "ea8743a416e697f1929c4d4650d98f6825bd1c5b0772c9d79cbe90f50ee10350",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/CrA.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/CrA.svg",
+      "size_bytes": 1193,
+      "sha256": "f937ae0245067ad95c832a9bfcee349c0bc857ba27b4af25b46ff3391a5b3cb8",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/CrB.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/CrB.svg",
+      "size_bytes": 966,
+      "sha256": "dd8fd5704fdb99c3221ac9f5d0e2c70b78e4937f1b05c867acde68f55e9e75e7",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Crt.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Crt.svg",
+      "size_bytes": 1093,
+      "sha256": "caf3d66e34acde6276533b1e8ab0ef609a15805a22c2f8b3e37577df83c8bbeb",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cru.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cru.svg",
+      "size_bytes": 688,
+      "sha256": "351cf043ea8dd67cda96025e0708838653297805f5e0a7165e8eddff951b433b",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Crv.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Crv.svg",
+      "size_bytes": 914,
+      "sha256": "23bab937a6fcf84e17d3e46f2a66cb3d988114496f25bb2de6c75bca7112e194",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Cyg.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Cyg.svg",
+      "size_bytes": 1179,
+      "sha256": "07e2c3fa856b99a2f04830d6d1127536af96d543a300063f53a157d5aa080b76",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Del.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Del.svg",
+      "size_bytes": 841,
+      "sha256": "6418bf63c8d8b7d243a7ff66fd0b41520553e6260ce33d0fe3f6d9e363911292",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Dor.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Dor.svg",
+      "size_bytes": 836,
+      "sha256": "a874b137888084669e0bdcdc67b92aa982a792e2ef172a5b6bd8dfe061ec2af5",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Dra.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Dra.svg",
+      "size_bytes": 1589,
+      "sha256": "83297b24b48effa400361055c43d7aef849b45c211a1b387ec9665eb8f62f86f",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Equ.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Equ.svg",
+      "size_bytes": 764,
+      "sha256": "59dc29ecb1a2d1c0831d645695bc2512b268484fbe2304f74b6907199e77c567",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Eri.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Eri.svg",
+      "size_bytes": 2558,
+      "sha256": "eae21235ac466f6a8a429e87ce80b1c6f2512ec29f26dc526e50a0ede788adc8",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/For.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/For.svg",
+      "size_bytes": 569,
+      "sha256": "1af3b90a026441a041f5db8d373bff26626f95e91ba768de0ff71d33773e98fc",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Gem.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Gem.svg",
+      "size_bytes": 1712,
+      "sha256": "44d257d987e891d130597bc401c15ea3427c79066084566e6e0beb8bfdbec4ea",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Gru.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Gru.svg",
+      "size_bytes": 1138,
+      "sha256": "8853a531132c9ffda99cdaa71f6274fac1f0bb3f50738fd56cae4913fbb712fb",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Her.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Her.svg",
+      "size_bytes": 1829,
+      "sha256": "ca74b3df254068bee9aaae6185610deb4363af3c10f289c8bd2c9983d8e36698",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Hor.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Hor.svg",
+      "size_bytes": 649,
+      "sha256": "e82186f3ecc544bd6f9c6c1365cb7185d72c9089e9acbbba7c155727dc097651",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Hya.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Hya.svg",
+      "size_bytes": 1825,
+      "sha256": "6d16df07b41741ae429d7c02b2561bb20036051d826270db7521a9e1eb11a130",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Hyi.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Hyi.svg",
+      "size_bytes": 797,
+      "sha256": "13e24438402f8e2ab0da8155ecd90ea7357423e668392582977501de82627e1d",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Ind.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Ind.svg",
+      "size_bytes": 682,
+      "sha256": "01d7dfa51f5a7ce46456b4121c3feed9d29be16bffc41eacd2b3bfc473fc73ac",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/LMi.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/LMi.svg",
+      "size_bytes": 766,
+      "sha256": "81a80a2fb6ec31995539039bd6d0b38d5942a12998c8903197c82343be3cb00f",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Lac.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Lac.svg",
+      "size_bytes": 915,
+      "sha256": "cf91f72212654a68897c1216af85b32efa863eb335b7f80ef2f3ce203a9d7913",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Leo.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Leo.svg",
+      "size_bytes": 1172,
+      "sha256": "c52a8126c5ea47294bd9eea1c4bf3dbb77a754c61b63d524231291faae4122df",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Lep.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Lep.svg",
+      "size_bytes": 1478,
+      "sha256": "cd540bcbce7912fd0d3125bf083e1d22ba1a89e0153358a5e2956fa45dca53ed",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Lib.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Lib.svg",
+      "size_bytes": 834,
+      "sha256": "250ca28c13dee905bf4466ce5b0fa66c1ce1b13eb63b0dc180dbccc010a8ec69",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Lup.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Lup.svg",
+      "size_bytes": 1400,
+      "sha256": "3aa9a16721cff5b21fd0153540cef93c8e5e5dabdeb083075c43923ef2eb4a34",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Lyn.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Lyn.svg",
+      "size_bytes": 1026,
+      "sha256": "316af83b696af282bc4203d4349fcc91859c26246002b9bc22c0a23d93452712",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Lyr.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Lyr.svg",
+      "size_bytes": 836,
+      "sha256": "a6ebbb17f1bc55b0b2ae922d48cacffd046815f77252c9addbbe2bb9602ac92b",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Men.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Men.svg",
+      "size_bytes": 568,
+      "sha256": "896969d32ac06c76c48626e54e2dd04c28b945284fac6bbbb20d7b9ebeca9445",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Mic.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Mic.svg",
+      "size_bytes": 656,
+      "sha256": "9fe27c41a8988e88b9533b1afedad0031e710b70253f30f13e59cb575450fc5a",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Mon.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Mon.svg",
+      "size_bytes": 957,
+      "sha256": "90897730961187f4aabb372ccf9dbb38ad18699b26567bfb709a7da6ec8d80a3",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Mus.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Mus.svg",
+      "size_bytes": 755,
+      "sha256": "ddd6e6cb117e4c36f8b4530872f76c277cc89bc223eba01e76369b99587104b2",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Nor.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Nor.svg",
+      "size_bytes": 797,
+      "sha256": "988a1880dd517d683e68dfe5dd2c3e05f63afa78285ec46a652f4c395a1cf789",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Oct.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Oct.svg",
+      "size_bytes": 683,
+      "sha256": "c828ecc76a6435ec77554b8904ff6371d5b764284094877e2c3777a4b5ee5f0f",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Oph.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Oph.svg",
+      "size_bytes": 990,
+      "sha256": "8a5e4a9317855dedb37a5b5fed7327fc7098bdbbbf32e0df5272e6d08e73675c",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Ori.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Ori.svg",
+      "size_bytes": 2085,
+      "sha256": "5df29a3e4547783e2f42348d4c88be8497ca888c214aadfc25c6838bd733ad2c",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Pav.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Pav.svg",
+      "size_bytes": 1361,
+      "sha256": "daa0b60c1a896a6159001be9d832f5641f4f56b89eb0b84736a5c929721028f1",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Peg.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Peg.svg",
+      "size_bytes": 1526,
+      "sha256": "298c6582b544173f4f49e1e7095837f98fa54613bef55a637cf87fd42adf4c20",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Per.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Per.svg",
+      "size_bytes": 1263,
+      "sha256": "7c700771b3b8ec01adf45811b918729a492da06e1078f399652323b072a7d6d7",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Phe.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Phe.svg",
+      "size_bytes": 1169,
+      "sha256": "df48cc96e5111546395a83198a1470a50787146b759c3b6b85169738f91484f4",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Pic.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Pic.svg",
+      "size_bytes": 645,
+      "sha256": "7fdcc3f7d385e5c053a9cf236570549863c151ef4628ad060c5b43d861826bc0",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/PsA.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/PsA.svg",
+      "size_bytes": 967,
+      "sha256": "abccce4498c43a8fdd609f79add15862971b734a617e939919a0d6a9cfd7d08f",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Psc.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Psc.svg",
+      "size_bytes": 1856,
+      "sha256": "d49e135d929dc2b66ed68abb1c12a1492cd297b96699b23d98a9867df4c322bc",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Pup.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Pup.svg",
+      "size_bytes": 981,
+      "sha256": "d58fafd9d8e42ce9b411fd2adba61918325b1a22cb1fd7db1b3896e8d3c9fc04",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Pyx.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Pyx.svg",
+      "size_bytes": 647,
+      "sha256": "6775c7ddb52ea8f541657c8db0cb7fffb3672a196e93dacec4b3d57dda2fc282",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Ret.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Ret.svg",
+      "size_bytes": 759,
+      "sha256": "ede124e538180d487cb86f188576e461fa10502089e59dd5c5be1d4b27cdf569",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Scl.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Scl.svg",
+      "size_bytes": 688,
+      "sha256": "0510e033c02dbdbfffa96aa05cae7fb752dbad31532507bb586b21c26250e746",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Sco.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Sco.svg",
+      "size_bytes": 1407,
+      "sha256": "d586572333cfcb1d9069e9b734ff1e2951f3f8b88df0040b6c30757d3f24d9b6",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Sct.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Sct.svg",
+      "size_bytes": 835,
+      "sha256": "2e6e2f618d74366afe192d314cd8386dac36f6c66070f391816fb0b3c1bb6ee7",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Ser.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Ser.svg",
+      "size_bytes": 1329,
+      "sha256": "a4ed465081644d9a676e45531dfa8945fac40248be42533b0a5615fa59381222",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Sex.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Sex.svg",
+      "size_bytes": 573,
+      "sha256": "16e1029c4f9dab014cddeaad793ac9bb6fca060484a94c65ff15572c20c41702",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Sge.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Sge.svg",
+      "size_bytes": 800,
+      "sha256": "964b597c59a92ad6a45b29dc5206f9451327a6a29cbe97b890c695e44f5e492e",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Sgr.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Sgr.svg",
+      "size_bytes": 2162,
+      "sha256": "47d363fea968acdbc06a64c791a25ad1b617f6d837297bfe9d43699b1024da79",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Tau.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Tau.svg",
+      "size_bytes": 1367,
+      "sha256": "f978420c1af06769795f19d100883a8b5fa7672f755202b7f593e289ac76f812",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Tel.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Tel.svg",
+      "size_bytes": 577,
+      "sha256": "ffe982e2d46f5507571043ac83528c43e82aeada86e86b6b13048e0d183e7360",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/TrA.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/TrA.svg",
+      "size_bytes": 705,
+      "sha256": "5da3a6707ce9cf38a041b89fe8b7c99be276d20aa31f3b69961a30068f7e2a39",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Tri.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Tri.svg",
+      "size_bytes": 690,
+      "sha256": "be9d0a91bbf7b102fd5afdce964f5287d063951ba6ade25bee57faddbcb051dc",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Tuc.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Tuc.svg",
+      "size_bytes": 727,
+      "sha256": "62c4a473c21efcd29a06129dace97bc0a045216277939b60db837586bd337b32",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/UMa.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/UMa.svg",
+      "size_bytes": 1863,
+      "sha256": "0076eabde76411a821afe93f9819a5979c3161fe6dd5df2462bd2bd6aed328eb",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/UMi.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/UMi.svg",
+      "size_bytes": 994,
+      "sha256": "00e03dccc95a93165feff2d196c59f244d3e84e98460891b4b8994e70fb19938",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Vel.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Vel.svg",
+      "size_bytes": 1207,
+      "sha256": "136ef6f9b75897eb22cb8427c67393aadf62c0117fb06170f17b3ff4eb2dc62c",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Vir.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Vir.svg",
+      "size_bytes": 1364,
+      "sha256": "5f13b8d94f452fbf8852fa9774b01369a50efae7d869fc1fa76d90901a52cf68",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Vol.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Vol.svg",
+      "size_bytes": 947,
+      "sha256": "c976d53b86f6b010afd735fd21ac9aa6750e387b91be7f38b6b09c4778c70720",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    },
+    {
+      "path": "assets/constellations/Vul.svg",
+      "source_path": "data/processed/astronomy/assets/constellations/Vul.svg",
+      "size_bytes": 572,
+      "sha256": "580a9fa319fc96c7c738e1a3c9fd72beee405c6f3c3899fa03e92019b091db48",
+      "rights_status": "review_required",
+      "rights_note": "Adapted Stellarium line data; retain credit and comply with CC BY-SA 4.0 / Free Art License."
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "abbreviation": "And",
+      "name_ko": "안드로메다자리",
+      "latin_name": "Andromeda",
+      "asset": "constellations/And.svg",
+      "line_segments": 5,
+      "star_points": 6
+    },
+    {
+      "abbreviation": "Ant",
+      "name_ko": "공기펌프자리",
+      "latin_name": "Antlia",
+      "asset": "constellations/Ant.svg",
+      "line_segments": 1,
+      "star_points": 2
+    },
+    {
+      "abbreviation": "Aps",
+      "name_ko": "극락조자리",
+      "latin_name": "Apus",
+      "asset": "constellations/Aps.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Aql",
+      "name_ko": "독수리자리",
+      "latin_name": "Aquila",
+      "asset": "constellations/Aql.svg",
+      "line_segments": 8,
+      "star_points": 9
+    },
+    {
+      "abbreviation": "Aqr",
+      "name_ko": "물병자리",
+      "latin_name": "Aquarius",
+      "asset": "constellations/Aqr.svg",
+      "line_segments": 14,
+      "star_points": 15
+    },
+    {
+      "abbreviation": "Ara",
+      "name_ko": "제단자리",
+      "latin_name": "Ara",
+      "asset": "constellations/Ara.svg",
+      "line_segments": 7,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Ari",
+      "name_ko": "양자리",
+      "latin_name": "Aries",
+      "asset": "constellations/Ari.svg",
+      "line_segments": 3,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "Aur",
+      "name_ko": "마차부자리",
+      "latin_name": "Auriga",
+      "asset": "constellations/Aur.svg",
+      "line_segments": 6,
+      "star_points": 6
+    },
+    {
+      "abbreviation": "Boo",
+      "name_ko": "목동자리",
+      "latin_name": "Bootes",
+      "asset": "constellations/Boo.svg",
+      "line_segments": 9,
+      "star_points": 9
+    },
+    {
+      "abbreviation": "CMa",
+      "name_ko": "큰개자리",
+      "latin_name": "Canis Major",
+      "asset": "constellations/CMa.svg",
+      "line_segments": 17,
+      "star_points": 16
+    },
+    {
+      "abbreviation": "CMi",
+      "name_ko": "작은개자리",
+      "latin_name": "Canis Minor",
+      "asset": "constellations/CMi.svg",
+      "line_segments": 1,
+      "star_points": 2
+    },
+    {
+      "abbreviation": "CVn",
+      "name_ko": "사냥개자리",
+      "latin_name": "Canes Venatici",
+      "asset": "constellations/CVn.svg",
+      "line_segments": 1,
+      "star_points": 2
+    },
+    {
+      "abbreviation": "Cae",
+      "name_ko": "조각칼자리",
+      "latin_name": "Caelum",
+      "asset": "constellations/Cae.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Cam",
+      "name_ko": "기린자리",
+      "latin_name": "Camelopardalis",
+      "asset": "constellations/Cam.svg",
+      "line_segments": 5,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Cap",
+      "name_ko": "바다염소자리",
+      "latin_name": "Capricornus",
+      "asset": "constellations/Cap.svg",
+      "line_segments": 9,
+      "star_points": 9
+    },
+    {
+      "abbreviation": "Car",
+      "name_ko": "용골자리",
+      "latin_name": "Carina",
+      "asset": "constellations/Car.svg",
+      "line_segments": 14,
+      "star_points": 15
+    },
+    {
+      "abbreviation": "Cas",
+      "name_ko": "카시오페이아자리",
+      "latin_name": "Cassiopeia",
+      "asset": "constellations/Cas.svg",
+      "line_segments": 4,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Cen",
+      "name_ko": "센타우르스자리",
+      "latin_name": "Centaurus",
+      "asset": "constellations/Cen.svg",
+      "line_segments": 16,
+      "star_points": 17
+    },
+    {
+      "abbreviation": "Cep",
+      "name_ko": "세페우스자리",
+      "latin_name": "Cepheus",
+      "asset": "constellations/Cep.svg",
+      "line_segments": 6,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Cet",
+      "name_ko": "고래자리",
+      "latin_name": "Cetus",
+      "asset": "constellations/Cet.svg",
+      "line_segments": 20,
+      "star_points": 19
+    },
+    {
+      "abbreviation": "Cha",
+      "name_ko": "카멜레온자리",
+      "latin_name": "Chamaeleon",
+      "asset": "constellations/Cha.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Cir",
+      "name_ko": "컴퍼스자리",
+      "latin_name": "Circinus",
+      "asset": "constellations/Cir.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Cnc",
+      "name_ko": "게자리",
+      "latin_name": "Cancer",
+      "asset": "constellations/Cnc.svg",
+      "line_segments": 5,
+      "star_points": 6
+    },
+    {
+      "abbreviation": "Col",
+      "name_ko": "비둘기자리",
+      "latin_name": "Columba",
+      "asset": "constellations/Col.svg",
+      "line_segments": 6,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Com",
+      "name_ko": "머리털자리",
+      "latin_name": "Coma Berenices",
+      "asset": "constellations/Com.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "CrA",
+      "name_ko": "남쪽왕관자리",
+      "latin_name": "Corona Australis",
+      "asset": "constellations/CrA.svg",
+      "line_segments": 9,
+      "star_points": 10
+    },
+    {
+      "abbreviation": "CrB",
+      "name_ko": "북쪽왕관자리",
+      "latin_name": "Corona Borealis",
+      "asset": "constellations/CrB.svg",
+      "line_segments": 6,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Crt",
+      "name_ko": "컵자리",
+      "latin_name": "Crater",
+      "asset": "constellations/Crt.svg",
+      "line_segments": 9,
+      "star_points": 8
+    },
+    {
+      "abbreviation": "Cru",
+      "name_ko": "남십자자리",
+      "latin_name": "Crux",
+      "asset": "constellations/Cru.svg",
+      "line_segments": 2,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "Crv",
+      "name_ko": "까마귀자리",
+      "latin_name": "Corvus",
+      "asset": "constellations/Crv.svg",
+      "line_segments": 6,
+      "star_points": 6
+    },
+    {
+      "abbreviation": "Cyg",
+      "name_ko": "백조자리",
+      "latin_name": "Cygnus",
+      "asset": "constellations/Cyg.svg",
+      "line_segments": 9,
+      "star_points": 10
+    },
+    {
+      "abbreviation": "Del",
+      "name_ko": "돌고래자리",
+      "latin_name": "Delphinus",
+      "asset": "constellations/Del.svg",
+      "line_segments": 5,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Dor",
+      "name_ko": "황새치자리",
+      "latin_name": "Dorado",
+      "asset": "constellations/Dor.svg",
+      "line_segments": 5,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Dra",
+      "name_ko": "용자리",
+      "latin_name": "Draco",
+      "asset": "constellations/Dra.svg",
+      "line_segments": 15,
+      "star_points": 15
+    },
+    {
+      "abbreviation": "Equ",
+      "name_ko": "조랑말자리",
+      "latin_name": "Equuleus",
+      "asset": "constellations/Equ.svg",
+      "line_segments": 4,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "Eri",
+      "name_ko": "에리다누스자리",
+      "latin_name": "Eridanus",
+      "asset": "constellations/Eri.svg",
+      "line_segments": 27,
+      "star_points": 28
+    },
+    {
+      "abbreviation": "For",
+      "name_ko": "화로자리",
+      "latin_name": "Fornax",
+      "asset": "constellations/For.svg",
+      "line_segments": 1,
+      "star_points": 2
+    },
+    {
+      "abbreviation": "Gem",
+      "name_ko": "쌍둥이자리",
+      "latin_name": "Gemini",
+      "asset": "constellations/Gem.svg",
+      "line_segments": 16,
+      "star_points": 17
+    },
+    {
+      "abbreviation": "Gru",
+      "name_ko": "두루미자리",
+      "latin_name": "Grus",
+      "asset": "constellations/Gru.svg",
+      "line_segments": 9,
+      "star_points": 9
+    },
+    {
+      "abbreviation": "Her",
+      "name_ko": "허큘리스자리",
+      "latin_name": "Hercules",
+      "asset": "constellations/Her.svg",
+      "line_segments": 18,
+      "star_points": 18
+    },
+    {
+      "abbreviation": "Hor",
+      "name_ko": "시계자리",
+      "latin_name": "Horologium",
+      "asset": "constellations/Hor.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Hya",
+      "name_ko": "큰물뱀자리",
+      "latin_name": "Hydra",
+      "asset": "constellations/Hya.svg",
+      "line_segments": 18,
+      "star_points": 18
+    },
+    {
+      "abbreviation": "Hyi",
+      "name_ko": "물뱀자리",
+      "latin_name": "Hydrus",
+      "asset": "constellations/Hyi.svg",
+      "line_segments": 4,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Ind",
+      "name_ko": "인디언자리",
+      "latin_name": "Indus",
+      "asset": "constellations/Ind.svg",
+      "line_segments": 3,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "LMi",
+      "name_ko": "작은사자자리",
+      "latin_name": "Leo Minor",
+      "asset": "constellations/LMi.svg",
+      "line_segments": 4,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "Lac",
+      "name_ko": "도마뱀자리",
+      "latin_name": "Lacerta",
+      "asset": "constellations/Lac.svg",
+      "line_segments": 6,
+      "star_points": 6
+    },
+    {
+      "abbreviation": "Leo",
+      "name_ko": "사자자리",
+      "latin_name": "Leo",
+      "asset": "constellations/Leo.svg",
+      "line_segments": 10,
+      "star_points": 9
+    },
+    {
+      "abbreviation": "Lep",
+      "name_ko": "토끼자리",
+      "latin_name": "Lepus",
+      "asset": "constellations/Lep.svg",
+      "line_segments": 14,
+      "star_points": 13
+    },
+    {
+      "abbreviation": "Lib",
+      "name_ko": "천칭자리",
+      "latin_name": "Libra",
+      "asset": "constellations/Lib.svg",
+      "line_segments": 5,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Lup",
+      "name_ko": "이리자리",
+      "latin_name": "Lupus",
+      "asset": "constellations/Lup.svg",
+      "line_segments": 13,
+      "star_points": 12
+    },
+    {
+      "abbreviation": "Lyn",
+      "name_ko": "살쾡이자리",
+      "latin_name": "Lynx",
+      "asset": "constellations/Lyn.svg",
+      "line_segments": 7,
+      "star_points": 8
+    },
+    {
+      "abbreviation": "Lyr",
+      "name_ko": "거문고자리",
+      "latin_name": "Lyra",
+      "asset": "constellations/Lyr.svg",
+      "line_segments": 5,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Men",
+      "name_ko": "멘사자리",
+      "latin_name": "Mensa",
+      "asset": "constellations/Men.svg",
+      "line_segments": 1,
+      "star_points": 2
+    },
+    {
+      "abbreviation": "Mic",
+      "name_ko": "현미경자리",
+      "latin_name": "Microscopium",
+      "asset": "constellations/Mic.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Mon",
+      "name_ko": "외뿔소자리",
+      "latin_name": "Monoceros",
+      "asset": "constellations/Mon.svg",
+      "line_segments": 6,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Mus",
+      "name_ko": "파리자리",
+      "latin_name": "Musca",
+      "asset": "constellations/Mus.svg",
+      "line_segments": 4,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "Nor",
+      "name_ko": "직각자자리",
+      "latin_name": "Norma",
+      "asset": "constellations/Nor.svg",
+      "line_segments": 5,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "Oct",
+      "name_ko": "팔분의자리",
+      "latin_name": "Octans",
+      "asset": "constellations/Oct.svg",
+      "line_segments": 3,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Oph",
+      "name_ko": "땅꾼자리",
+      "latin_name": "Ophiuchus",
+      "asset": "constellations/Oph.svg",
+      "line_segments": 7,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Ori",
+      "name_ko": "오리온자리",
+      "latin_name": "Orion",
+      "asset": "constellations/Ori.svg",
+      "line_segments": 23,
+      "star_points": 20
+    },
+    {
+      "abbreviation": "Pav",
+      "name_ko": "공작자리",
+      "latin_name": "Pavo",
+      "asset": "constellations/Pav.svg",
+      "line_segments": 13,
+      "star_points": 11
+    },
+    {
+      "abbreviation": "Peg",
+      "name_ko": "페가수스자리",
+      "latin_name": "Pegasus",
+      "asset": "constellations/Peg.svg",
+      "line_segments": 14,
+      "star_points": 14
+    },
+    {
+      "abbreviation": "Per",
+      "name_ko": "페르세우스자리",
+      "latin_name": "Perseus",
+      "asset": "constellations/Per.svg",
+      "line_segments": 10,
+      "star_points": 11
+    },
+    {
+      "abbreviation": "Phe",
+      "name_ko": "봉황자리",
+      "latin_name": "Phoenix",
+      "asset": "constellations/Phe.svg",
+      "line_segments": 11,
+      "star_points": 8
+    },
+    {
+      "abbreviation": "Pic",
+      "name_ko": "화가자리",
+      "latin_name": "Pictor",
+      "asset": "constellations/Pic.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "PsA",
+      "name_ko": "남쪽물고기자리",
+      "latin_name": "Piscis Austrinus",
+      "asset": "constellations/PsA.svg",
+      "line_segments": 6,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Psc",
+      "name_ko": "물고기자리",
+      "latin_name": "Pisces",
+      "asset": "constellations/Psc.svg",
+      "line_segments": 19,
+      "star_points": 18
+    },
+    {
+      "abbreviation": "Pup",
+      "name_ko": "고물자리",
+      "latin_name": "Puppis",
+      "asset": "constellations/Pup.svg",
+      "line_segments": 7,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Pyx",
+      "name_ko": "나침반자리",
+      "latin_name": "Pyxis",
+      "asset": "constellations/Pyx.svg",
+      "line_segments": 2,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Ret",
+      "name_ko": "그물자리",
+      "latin_name": "Reticulum",
+      "asset": "constellations/Ret.svg",
+      "line_segments": 4,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "Scl",
+      "name_ko": "조각가자리",
+      "latin_name": "Sculptor",
+      "asset": "constellations/Scl.svg",
+      "line_segments": 3,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Sco",
+      "name_ko": "전갈자리",
+      "latin_name": "Scorpius",
+      "asset": "constellations/Sco.svg",
+      "line_segments": 12,
+      "star_points": 13
+    },
+    {
+      "abbreviation": "Sct",
+      "name_ko": "방패자리",
+      "latin_name": "Scutum",
+      "asset": "constellations/Sct.svg",
+      "line_segments": 5,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Ser",
+      "name_ko": "뱀자리",
+      "latin_name": "Serpens",
+      "asset": "constellations/Ser.svg",
+      "line_segments": 11,
+      "star_points": 12
+    },
+    {
+      "abbreviation": "Sex",
+      "name_ko": "육분의자리",
+      "latin_name": "Sextans",
+      "asset": "constellations/Sex.svg",
+      "line_segments": 1,
+      "star_points": 2
+    },
+    {
+      "abbreviation": "Sge",
+      "name_ko": "화살자리",
+      "latin_name": "Sagitta",
+      "asset": "constellations/Sge.svg",
+      "line_segments": 4,
+      "star_points": 5
+    },
+    {
+      "abbreviation": "Sgr",
+      "name_ko": "궁수자리",
+      "latin_name": "Sagittarius",
+      "asset": "constellations/Sgr.svg",
+      "line_segments": 24,
+      "star_points": 21
+    },
+    {
+      "abbreviation": "Tau",
+      "name_ko": "황소자리",
+      "latin_name": "Taurus",
+      "asset": "constellations/Tau.svg",
+      "line_segments": 12,
+      "star_points": 12
+    },
+    {
+      "abbreviation": "Tel",
+      "name_ko": "망원경자리",
+      "latin_name": "Telescopium",
+      "asset": "constellations/Tel.svg",
+      "line_segments": 1,
+      "star_points": 2
+    },
+    {
+      "abbreviation": "TrA",
+      "name_ko": "남쪽삼각형자리",
+      "latin_name": "Triangulum Australe",
+      "asset": "constellations/TrA.svg",
+      "line_segments": 3,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Tri",
+      "name_ko": "삼각형자리",
+      "latin_name": "Triangulum",
+      "asset": "constellations/Tri.svg",
+      "line_segments": 3,
+      "star_points": 3
+    },
+    {
+      "abbreviation": "Tuc",
+      "name_ko": "큰부리새자리",
+      "latin_name": "Tucana",
+      "asset": "constellations/Tuc.svg",
+      "line_segments": 3,
+      "star_points": 4
+    },
+    {
+      "abbreviation": "UMa",
+      "name_ko": "큰곰자리",
+      "latin_name": "Ursa Major",
+      "asset": "constellations/UMa.svg",
+      "line_segments": 19,
+      "star_points": 18
+    },
+    {
+      "abbreviation": "UMi",
+      "name_ko": "작은곰자리",
+      "latin_name": "Ursa Minor",
+      "asset": "constellations/UMi.svg",
+      "line_segments": 7,
+      "star_points": 7
+    },
+    {
+      "abbreviation": "Vel",
+      "name_ko": "돛자리",
+      "latin_name": "Vela",
+      "asset": "constellations/Vel.svg",
+      "line_segments": 10,
+      "star_points": 10
+    },
+    {
+      "abbreviation": "Vir",
+      "name_ko": "처녀자리",
+      "latin_name": "Virgo",
+      "asset": "constellations/Vir.svg",
+      "line_segments": 12,
+      "star_points": 12
+    },
+    {
+      "abbreviation": "Vol",
+      "name_ko": "날치자리",
+      "latin_name": "Volans",
+      "asset": "constellations/Vol.svg",
+      "line_segments": 7,
+      "star_points": 6
+    },
+    {
+      "abbreviation": "Vul",
+      "name_ko": "여우자리",
+      "latin_name": "Vulpecula",
+      "asset": "constellations/Vul.svg",
+      "line_segments": 1,
+      "star_points": 2
+    }
+  ]
+}
