@@ -1,4 +1,9 @@
-export const asset = (name: string) => `${import.meta.env.BASE_URL}astramap/${name}.webp`
+import { Body, DefineStar, Equator, Horizon, Observer } from 'astronomy-engine'
+
+export const asset = (name: string) => {
+  const inlineAssets = (window as Window & { __ASTRAMAP_INLINE_ASSETS__?: Record<string, string> }).__ASTRAMAP_INLINE_ASSETS__
+  return inlineAssets?.[name] ?? `${import.meta.env.BASE_URL}astramap/${name}.webp`
+}
 export const categories = ['전체', '태양계', '별', '별자리', '심원천체', '즐겨찾기'] as const
 export type Category = typeof categories[number]
 
@@ -19,11 +24,13 @@ export const objects: Celestial[] = [
 ]
 
 export const locations = [
-  { name: '청주시', short: '청주', alt: 0, az: 0 },
-  { name: '서울특별시', short: '서울', alt: -2, az: 3 },
-  { name: '부산광역시', short: '부산', alt: 4, az: -4 },
-  { name: '제주특별자치도', short: '제주', alt: 6, az: -6 },
+  { name: '청주시', short: '청주', lat: 36.6424, lon: 127.4890 },
+  { name: '서울특별시', short: '서울', lat: 37.5665, lon: 126.9780 },
+  { name: '부산광역시', short: '부산', lat: 35.1796, lon: 129.0756 },
+  { name: '제주특별자치도', short: '제주', lat: 33.4996, lon: 126.5312 },
 ]
+let currentObserverLocation: { latitude: number; longitude: number } | null = null
+export const setNativeObserverLocation = (location: { latitude: number; longitude: number } | null) => { currentObserverLocation = location }
 export const directions = ['북', '북동', '동', '남동', '남', '남서', '서', '북서']
 export const directionFor = (az: number) => directions[Math.round(wrap(az) / 45) % 8]
 export const minTime = -150
@@ -39,18 +46,35 @@ export type Layers = { density: Density; lines: boolean; labels: boolean; arLine
 export const defaultLayers: Layers = { density: 'city', lines: true, labels: true, arLines: false }
 
 export function position(object: Celestial, offset: number, location: number) {
-  const hours = offset / 60
-  const az = wrap(Math.round(object.az + hours * object.speed + locations[location].az))
-  const alt = Math.round(clamp(object.alt + hours * object.rise - hours ** 2 * object.curve + locations[location].alt, -90, 90))
+  const place = locations[location]
+  const observer = new Observer(currentObserverLocation?.latitude ?? place.lat, currentObserverLocation?.longitude ?? place.lon, 0)
+  const date = new Date(Date.now() + offset * 60_000)
+  let body = object.id === 'moon' ? Body.Moon : object.id === 'jupiter' ? Body.Jupiter : Body.Star1
+  if (body === Body.Star1) {
+    const fixed: Record<string, [number, number, number]> = {
+      sirius: [6.752477, -16.716116, 8.6],
+      betelgeuse: [5.919529, 7.407063, 548],
+      orion: [5.591, -1.2, 1000],
+      pleiades: [3.791, 24.116, 444],
+    }
+    const [ra, dec, distance] = fixed[object.id] ?? [object.az / 15, object.alt, 100]
+    DefineStar(body, ra, dec, distance)
+  }
+  const equatorial = Equator(body, date, observer, true, true)
+  const horizontal = Horizon(date, observer, equatorial.ra, equatorial.dec, 'normal')
+  const az = wrap(Math.round(horizontal.azimuth))
+  const alt = Math.round(clamp(horizontal.altitude, -90, 90))
   return { az, alt, direction: directionFor(az) }
 }
 
 export function demoTime(offset = 0) {
-  const date = new Date(Date.UTC(2025, 2, 8, 0, baseMinute + offset))
-  const day = date.getUTCDate()
-  const weekday = ['일', '월', '화', '수', '목', '금', '토'][date.getUTCDay()]
-  const time = `${String(date.getUTCHours()).padStart(2, '0')}:${String(date.getUTCMinutes()).padStart(2, '0')}`
-  return { date: `3월 ${day}일 ${weekday}요일`, time, day, status: offset === 0 ? '지금' : day > 8 ? '내일 · 미리 보기' : `${Math.abs(offset)}분 ${offset < 0 ? '전' : '후'}` }
+  const date = new Date(Date.now() + offset * 60_000)
+  const parts = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', month: 'numeric', day: 'numeric', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(date)
+  const read = (type: string) => parts.find(part => part.type === type)?.value ?? ''
+  const day = Number(read('day'))
+  const weekday = read('weekday')
+  const time = `${read('hour')}:${read('minute')}`
+  return { date: `${read('month')}월 ${day}일 ${weekday}요일`, time, day, status: offset === 0 ? '지금' : `${Math.abs(offset)}분 ${offset < 0 ? '전' : '후'}` }
 }
 
 export function timeAboveHorizon(object: Celestial, location: number) {
@@ -79,3 +103,4 @@ export function moonPhase(day: number) {
   ][clamp(day - 6, 0, 6)]
   return { ...data, name: day >= 12 ? '보름달에 가까워요' : '차오르는 달' }
 }
+

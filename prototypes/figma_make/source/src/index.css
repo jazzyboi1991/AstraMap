@@ -241,6 +241,11 @@ button:disabled { opacity: .52; }
 .dome-surface { position: absolute; inset: 8%; border-radius: 50%; }
 .dome-tip { position: absolute; inset: auto 0 6px; text-align: center; color: var(--quiet); font-size: 12px; pointer-events: none; }
 .camera-scene { touch-action: none; background: #172341; }
+.camera-scene.native-camera-scene { background: transparent; }
+.native-ar, .native-ar #root { background: transparent !important; }
+.native-ar .app-shell.section-sky, .native-ar .app-header { background: transparent !important; }
+.native-ar .camera-scene { background: transparent !important; }
+.native-ar .camera-photo { display: none; }
 .camera-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--photo-x,50%) 58%; pointer-events: none; }
 .camera-readout { position: absolute; z-index: 3; top: 10px; inset-inline: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px; pointer-events: none; }
 .camera-readout > span, .camera-caption { background: #0e1626e8; padding: 4px 7px; border-radius: 5px; color: var(--text); font-size: 11px; }

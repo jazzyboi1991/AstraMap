@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "AstraMap",
+    "slug": "astramap",
+    "scheme": "astramap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.astramap.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AstraMap uses the camera to show a live sky-finding overlay.",
+        "NSLocationWhenInUseUsageDescription": "AstraMap uses your location to calculate the sky above you."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.astramap.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AstraMap to use your camera for sky finding."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow AstraMap to calculate the sky above your location."
+        }
+      ],
+      "expo-router"
+    ]
+  }
+}
