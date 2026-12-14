@@ -1,6 +1,7 @@
-import { asset, demoTime, locations, maxTime, midnight, minTime, objects, outlook, position, timeAboveHorizon } from './astronomy'
-import type { Celestial, Layers, Weather } from './astronomy'
-import { ObjectArt, TimeDock } from './components'
+import { useMemo, useState } from 'react'
+import { asset, demoTime, locations, matchesObject, maxTime, midnight, minTime, objects, outlook, position, timeAboveHorizon } from './astronomy'
+import type { Category, Celestial, Layers, Weather } from './astronomy'
+import { Modal, ObjectArt, SearchBox, TimeDock } from './components'
 import Icon from './icons'
 import { StarChart, homeView } from './SkyGraphic'
 
@@ -36,10 +37,38 @@ export function WeatherDetails({ location, weather, onRetry }: { location: numbe
   </>
 }
 
-export default function Home({ location, offset, weather, layers, selected, onPick, onTime, onSky, onAr, onDetails, onCatalog, onWeather, onRetry }: {
+type PickerCategory = '전체' | Exclude<Category, '전체' | '즐겨찾기'>
+const pickerCategories: PickerCategory[] = ['전체', '태양계', '별', '별자리', '심원천체']
+const homeQuickTargets = objects.filter(object => object.primary).slice(0, 5)
+
+function HomeObjectPicker({ selected, onPick, onClose }: { selected: Celestial; onPick: (object: Celestial) => void; onClose: () => void }) {
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState<PickerCategory>('전체')
+  const matching = useMemo(() => objects.filter(object => matchesObject(object, query) && (category === '전체' || object.category === category)), [query, category])
+  const primarySuggestions = query.trim() ? matching : matching.filter(object => object.primary)
+  const suggestions = primarySuggestions.length ? primarySuggestions : matching
+  const results = suggestions.slice(0, 40)
+  return <Modal title="천체 선택" onClose={onClose}>
+    <p className="modal-copy">선택하면 오늘의 하늘과 추천 천체가 바뀝니다. 이름이나 목록 번호로 검색해 보세요.</p>
+    <SearchBox value={query} onChange={setQuery} label="천체 이름 또는 번호 검색" autoFocus />
+    <div className="home-picker-categories" role="group" aria-label="천체 분류">
+      {pickerCategories.map(item => <button key={item} aria-pressed={category === item} onClick={() => setCategory(item)}>{item}</button>)}
+    </div>
+    <p className="home-picker-status" role="status">{query.trim() ? `검색 결과 ${matching.length}개${matching.length > 40 ? ' · 처음 40개 표시' : ''}` : '주요 천체를 먼저 보여드려요. 검색하면 전체 도감에서 찾습니다.'}</p>
+    <div className="home-picker-results">
+      {results.map(object => <button className="choice" key={object.id} aria-pressed={selected.id === object.id} onClick={() => { onPick(object); onClose() }}>
+        <ObjectArt object={object} /><span>{object.name}<small>{object.english} · {object.code}</small></span>{selected.id === object.id ? <Icon name="check" size={18} /> : <Icon name="chevron" size={18} />}
+      </button>)}
+      {!results.length && <p className="modal-copy">검색 결과가 없어요. 이름이나 번호를 다시 확인해 주세요.</p>}
+    </div>
+  </Modal>
+}
+
+export default function Home({ location, offset, weather, layers, selected, onPick, onTime, onSky, onAr, onDetails, onWeather, onRetry }: {
   location: number; offset: number; weather: Weather; layers: Layers; selected: Celestial; onPick: (object: Celestial) => void;
-  onTime: (offset: number) => void; onSky: (object: Celestial) => void; onAr: (object: Celestial) => void; onDetails: (object: Celestial) => void; onCatalog: () => void; onWeather: () => void; onRetry: () => void;
+  onTime: (offset: number) => void; onSky: (object: Celestial) => void; onAr: (object: Celestial) => void; onDetails: (object: Celestial) => void; onWeather: () => void; onRetry: () => void;
 }) {
+  const [pickerOpen, setPickerOpen] = useState(false)
   const curr = position(selected, offset, location), time = demoTime(offset), view = outlook(selected, weather, curr.alt)
   return <>
     <section className="home-scene" aria-labelledby="home-heading">
@@ -52,10 +81,10 @@ export default function Home({ location, offset, weather, layers, selected, onPi
       </div>
     </section>
     <div className="shell-width home-content">
-      <section className="home-feature" aria-label="오늘의 추천">
+      <section className="home-feature" aria-label="현재 선택한 천체">
         <div className="feature-object">
           <ObjectArt object={selected} />
-          <div className="feature-copy"><span className="feature-kicker">오늘의 추천</span><h2><button onClick={() => onDetails(selected)}>{selected.name}<Icon name="chevron" size={18} /></button> <span lang="en">{selected.english}</span></h2><div className="feature-coordinates"><span><Icon name="compass" size={15} />{curr.direction}쪽 <b>{curr.az}°</b></span><span><Icon name="altitude" size={15} />고도 <b>{curr.alt}°</b></span></div><p>{view.reason}</p></div>
+          <div className="feature-copy"><div className="home-feature-topline"><span className="feature-kicker">{selected.id === objects[0].id ? '오늘의 추천' : '선택한 천체'}</span><div className="home-feature-controls">{selected.id !== objects[0].id && <button className="text-button home-reset-target" onClick={() => onPick(objects[0])}>추천으로</button>}<button className="text-button home-pick-trigger" onClick={() => setPickerOpen(true)}><Icon name="search" size={16} />다른 천체 선택</button></div></div><h2><button onClick={() => onDetails(selected)}>{selected.name}<Icon name="chevron" size={18} /></button> <span lang="en">{selected.english}</span></h2><div className="feature-coordinates"><span><Icon name="compass" size={15} />{curr.direction}쪽 <b>{Math.round(curr.az)}°</b></span><span><Icon name="altitude" size={15} />고도 <b>{Math.round(curr.alt)}°</b></span></div><p>{view.reason}</p></div>
         </div>
         <div className="feature-actions"><div className="home-buttons"><button className="button button-primary" onClick={() => onSky(selected)}><Icon name="target" size={19} />하늘에서 찾기</button><button className="button button-secondary" onClick={() => onAr(selected)}><Icon name="camera" size={18} />카메라 AR</button></div>
           <div className="home-weather">
@@ -67,11 +96,12 @@ export default function Home({ location, offset, weather, layers, selected, onPi
       </section>
       <div className="home-lower">
         <section className="home-tonight" id="home-tonight" aria-labelledby="tonight-heading"><div className="section-heading"><h2 id="tonight-heading">오늘 밤</h2><span className="quiet">관측 시간표</span></div><Tonight offset={offset} location={location} weather={weather} selected={selected} onPick={onPick} onFind={onSky} onTime={onTime} /></section>
-        <section aria-labelledby="recommended-heading"><div className="section-heading"><h2 id="recommended-heading">다른 천체</h2><button className="text-button" onClick={onCatalog}>도감 보기<Icon name="arrow" size={16} /></button></div>
-          <div className="object-list">{objects.slice(0, 3).filter(object => object.id !== selected.id).map(object => <button className="home-object-row" key={object.id} onClick={() => onDetails(object)}><ObjectArt object={object} /><span><strong>{object.name}</strong><small lang="en">{object.english}</small></span><span className="quiet">{position(object, offset, location).direction}쪽</span><Icon name="chevron" size={16} /></button>)}</div>
+        <section aria-labelledby="recommended-heading"><div className="section-heading"><h2 id="recommended-heading">빠른 천체 선택</h2><button className="text-button" onClick={() => setPickerOpen(true)}>전체에서 찾기<Icon name="search" size={16} /></button></div>
+          <div className="object-list">{homeQuickTargets.map(object => <button className="home-object-row" key={object.id} onClick={() => onPick(object)} aria-label={`${object.name} 선택`} aria-pressed={selected.id === object.id}><ObjectArt object={object} /><span><strong>{object.name}</strong><small lang="en">{object.english}</small></span><span className="quiet">{position(object, offset, location).direction}쪽</span><Icon name="chevron" size={16} /></button>)}</div>
         </section>
       </div>
       <p className="demo-note">천체 위치와 날씨는 관측 계획을 위한 참고 정보이며, 실시간 관측값이 아니에요.</p>
     </div>
+    {pickerOpen && <HomeObjectPicker selected={selected} onPick={onPick} onClose={() => setPickerOpen(false)} />}
   </>
 }

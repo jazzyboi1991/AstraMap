@@ -84,6 +84,7 @@
 .text-button { color: var(--accent); font-size: 13px; white-space: nowrap; }
 .text-button:hover:not(:disabled) { text-decoration: underline; text-underline-offset: 5px; }
 .icon-button { width: 48px; flex: none; color: var(--muted); }
+.device-follow.is-active { color: var(--accent); background: var(--raised); }
 button:disabled { opacity: .52; }
 .quiet { color: var(--quiet); font-size: 12px; }
 .demo-note { color: var(--quiet); font-size: 12px; margin-top: 21px; word-break: keep-all; }
@@ -114,6 +115,10 @@ button:disabled { opacity: .52; }
 .home-feature { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(310px, 1fr); gap: 23px; align-items: center; padding-block: 20px 23px; border-bottom: 1px solid var(--line); }
 .feature-object { display: flex; align-items: center; gap: clamp(12px, 2vw, 24px); }
 .feature-object > .object-art { width: clamp(67px, 9vw, 108px); flex: none; }
+.home-feature-topline { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.home-feature-controls { display: flex; align-items: center; gap: 2px; }
+.home-pick-trigger, .home-reset-target { min-height: 36px; padding-inline: 6px; color: var(--accent); font-size: 12px; white-space: nowrap; }
+.home-pick-trigger svg { flex: none; }
 .feature-copy h2 { display: flex; flex-wrap: wrap; gap: 0 9px; align-items: baseline; line-height: 1.19; }
 .feature-copy h2 button { min-height: 48px; display: inline-flex; align-items: center; gap: 2px; font-size: clamp(27px, 4vw, 39px); font-weight: 700; letter-spacing: -.057em; text-align: left; }
 .feature-copy h2 button svg { color: var(--quiet); align-self: center; }
@@ -134,10 +139,19 @@ button:disabled { opacity: .52; }
 .home-object-row { width: 100%; display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 10px; min-height: 61px; padding: 6px 2px; border-block-end: 1px solid var(--line); text-align: left; }
 .home-object-row:first-child { border-block-start: 1px solid var(--line); }
 .home-object-row:hover, .catalog-row:hover { background: #17223875; }
+.home-object-row[aria-pressed='true'] { background: #172238; }
+.home-object-row[aria-pressed='true'] strong { color: var(--accent); }
 .home-object-row .object-art { width: 48px; }
 .home-object-row strong, .home-object-row small { display: block; }
 .home-object-row small { color: var(--muted); font: 500 13px var(--numbers); }
 .home-object-row > svg:last-child { color: var(--quiet); }
+.home-picker-categories { display: flex; gap: 5px; overflow-x: auto; padding-block: 10px 7px; scrollbar-width: none; }
+.home-picker-categories::-webkit-scrollbar { display: none; }
+.home-picker-categories button { min-height: 35px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: 18px; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.home-picker-categories button[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); background: #93c5fd12; }
+.home-picker-status { margin-bottom: 7px; color: var(--quiet); font-size: 11px; }
+.home-picker-results { max-height: min(43dvh, 390px); overflow-y: auto; overscroll-behavior: contain; }
+.home-picker-results .choice[aria-pressed='true'] { background: #93c5fd12; }
 
 /* The celestial field uses the same labels and markers in all viewing modes. */
 .stellar-field { position: relative; width: 100%; height: 100%; overflow: hidden; isolation: isolate; }
@@ -296,7 +310,13 @@ button:disabled { opacity: .52; }
 .catalog-page { max-width: 880px; }
 .filters { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--line); margin-top: 9px; }
 .filters button { font-size: 13px; padding-inline: 11px; min-width: 48px; }
-.catalog-heading { display: flex; justify-content: space-between; padding-block: 12px 8px; font-size: 12px; color: var(--quiet); gap: 6px; }
+.catalog-heading { display: flex; align-items: center; justify-content: space-between; padding-block: 12px 8px; font-size: 12px; color: var(--quiet); gap: 8px; }
+.catalog-heading > span { min-width: 0; }
+.catalog-heading small { color: var(--quiet); font-size: 11px; }
+.catalog-sort { display: inline-flex; flex: none; align-items: center; gap: 6px; color: var(--quiet); }
+.catalog-sort select { min-height: 35px; padding: 0 27px 0 9px; border: 1px solid var(--line-strong); border-radius: 7px; background: var(--surface); color: var(--text); font: 600 12px var(--numbers); }
+.catalog-sort:focus-within select { outline: 1px solid var(--accent); border-color: var(--accent); }
+.catalog-sort-note { margin: 0 0 8px; color: var(--muted); font-size: 11px; line-height: 1.5; }
 .catalog-list { border-top: 1px solid var(--line); }
 .catalog-row { display: flex; align-items: center; border-bottom: 1px solid var(--line); }
 .catalog-object { min-width: 0; flex: 1; display: grid; grid-template-columns: auto minmax(0,1fr) minmax(70px,auto); gap: 9px; align-items: center; text-align: left; padding-block: 8px; min-height: 72px; }

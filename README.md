@@ -1,26 +1,26 @@
 # AstraMap
 
-한국의 위치와 선택한 날짜·시각에 맞춰 하늘의 천체와 주변 구조물의 차폐 가능성을 보여 주는 모바일 앱 프로젝트입니다. 현재는 기획 검토와 데이터 타당성 조사 단계이며, 앱 구현은 기획 승인 후 시작합니다.
+한국에서 사용할 천문 관측 모바일 앱입니다. 관측 위치와 시각을 기준으로 하늘 지도·천구·카메라 AR에 천체 방향을 표시하고, 천체 도감에서 대상을 검색해 상세 정보를 확인할 수 있습니다.
 
-## 현재 상태
+## 현재 구현
 
-- 대상 파일럿: 충청북도 청주시
-- 건물 데이터: VWorld GIS건물통합정보에서 청주시 피처를 추출
-- 다음 관문: 건물 높이 필드의 결측·이상값과 좌표·수직 기준을 검증한 뒤, 통과한 구역만 차폐 판정에 사용
-- 앱 코드: 아직 시작 전
+- Expo/React Native 앱이 Figma Make 기반 화면을 WebView로 표시합니다. 화면 원본은 `prototypes/figma_make/source/`에 있습니다.
+- 태양계 관측 대상 9개, IAU 고유명 항성 675개, 별자리 88개와 별자리 연결선 676개를 도감·검색에 연결했습니다.
+- OpenNGC 기반 심원천체 12,580개를 도감·검색에 연결했습니다. 하늘 화면은 복잡도를 줄이기 위해 밝은 주요 천체 위주로 기본 마커를 표시하며, 선택한 대상은 하늘 지도·천구·카메라 AR에 추가 표시합니다.
+- 별 9,028개의 실제 좌표 자료로 하늘 배경점을 그리고, 도심·교외·어두운 환경 설정에 따라 밝기 한계와 표시 개수를 제한합니다.
+- 위치·날짜·시각에 따라 천체의 방위와 고도를 계산합니다. 별자리 선택 시 실제 별 좌표로 그 별자리 선을 표시합니다.
 
-## 저장소 구성
+## 실행
 
-- `docs/`: 프로젝트 기획안 및 데이터 타당성 조사
-- `data/`: 데이터 출처, 사용 안내, 청주시 건물 데이터 번들
-- `scripts/`: 원본 충청북도 자료에서 청주시 피처를 추출하는 스크립트
+자세한 설치·실행 방법과 기기 조건은 [`apps/mobile/README.md`](apps/mobile/README.md)를 참고하세요. 카메라와 방향 센서는 실제 휴대폰에서 확인해야 합니다.
 
-## 건물 자료
+카탈로그 데이터는 `scripts/build_figma_catalog_data.py`에서 생성합니다. WebView 앱 번들을 갱신하려면 `apps/mobile`에서 `npm run sync-figma`를 실행합니다.
 
-배포용 번들은 [`data/processed/cheongju/`](data/processed/cheongju/)에 있습니다. ZIP을 풀어 QGIS에서 SHP를 열 수 있습니다. 자료 출처와 라이선스, 필터 기준 및 품질 제한은 [`data/README.md`](data/README.md)를 확인하세요.
+## 데이터 출처와 조건
 
-원본 충청북도 아카이브는 용량 때문에 저장소에 포함하지 않았습니다. 추출 스크립트의 입력 이름은 `data/raw/AL_D010_43_20261109.zip`입니다. 원본을 VWorld에서 내려받아 그 경로에 둔 뒤 `python3 scripts/extract_cheongju_buildings.py`를 실행하면 추출할 수 있습니다.
+- 별자리 선: `data/raw/astronomy/constellation_lines/`
+- 항성·천체 도감 및 권리 검토: `data/processed/astronomy/catalog/`
+- 심원천체: [OpenNGC](https://github.com/mattiaverga/OpenNGC), CC BY-SA 4.0. 스냅샷 및 AstraMap 변환 내역은 [`data/raw/astronomy/openngc/ASTRAMAP_SOURCE.md`](data/raw/astronomy/openngc/ASTRAMAP_SOURCE.md)에 기록합니다.
+- 데이터 수집·통합·검증 현황: [`data/Required_Data.md`](data/Required_Data.md)
 
-## 라이선스
-
-건물 데이터는 VWorld가 표시한 CC BY 조건과 출처 표시를 따라야 합니다. 프로젝트 코드·문서에 대한 별도 라이선스는 아직 지정하지 않았습니다.
+천체 표식은 방향 안내용 참고 정보입니다. 카메라 AR은 건물 차폐나 구름을 판정하지 않으며, 센서 보정과 실제 기기의 관측 정확도는 별도 검증 대상입니다.

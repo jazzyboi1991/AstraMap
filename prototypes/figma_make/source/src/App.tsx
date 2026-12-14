@@ -15,7 +15,7 @@ import type { CameraView, Correction, View } from './SkyGraphic'
 
 type Tab = 'home' | 'sky' | 'catalog' | 'settings'
 type Screen = { key: string; tab: Tab; object?: Celestial }
-type NativeMessage = { type: 'sensors'; az: number; alt: number } | { type: 'cameraPermission'; granted: boolean } | { type: 'location'; latitude: number; longitude: number; accuracy: number | null }
+type NativeMessage = { type: 'sensors'; az: number; alt: number; roll: number } | { type: 'cameraPermission'; granted: boolean } | { type: 'location'; latitude: number; longitude: number; accuracy: number | null }
 type NativeWindow = Window & {
   ReactNativeWebView?: { postMessage: (message: string) => void }
   __ASTRAMAP_RECEIVE_NATIVE__?: (message: NativeMessage) => void
@@ -44,6 +44,7 @@ export default function App() {
   const [trail, setTrail] = useState(false)
   const [mode, setMode] = useState<SkyMode>('map')
   const [view, setView] = useState<View>(defaultView)
+  const [followDevice, setFollowDevice] = useState(true)
   const [selected, setSelected] = useState<Celestial | null>(objects[0])
   const [recommended, setRecommended] = useState(objects[0])
   const [offset, setOffset] = useState(0)
@@ -60,7 +61,10 @@ export default function App() {
   useEffect(() => {
     const onNativeMessage = (event: Event) => {
       const message = (event as CustomEvent<NativeMessage>).detail
-      if (message.type === 'sensors') setCamera({ az: message.az, alt: message.alt })
+      if (message.type === 'sensors') {
+        if (mode === 'ar') setCamera({ az: message.az, alt: message.alt, roll: message.roll })
+        else if (followDevice) setView(current => ({ ...current, az: message.az, alt: Math.max(0, Math.min(85, message.alt)) }))
+      }
       if (message.type === 'cameraPermission') setCameraPermission(message.granted ? 'granted' : 'denied')
       if (message.type === 'location') {
         setNativeObserverLocation({ latitude: message.latitude, longitude: message.longitude })
@@ -76,15 +80,17 @@ export default function App() {
       window.removeEventListener('astramap-native', onNativeMessage)
       delete nativeWindow().__ASTRAMAP_RECEIVE_NATIVE__
     }
-  }, [])
+  }, [followDevice, mode])
 
   useEffect(() => {
-    document.body.classList.toggle('native-ar', Boolean(nativeWindow().ReactNativeWebView) && mode === 'ar' && cameraPermission === 'granted')
-    postNative({ type: 'mode', mode })
-  }, [mode, cameraPermission])
+    const skyActive = route.tab === 'sky' && !route.object
+    const arActive = skyActive && mode === 'ar' && cameraPermission === 'granted'
+    document.body.classList.toggle('native-ar', Boolean(nativeWindow().ReactNativeWebView) && arActive)
+    postNative({ type: 'mode', mode, active: skyActive, followDevice })
+  }, [mode, cameraPermission, followDevice, route.tab, route.object])
 
   useEffect(() => {
-    if (mode !== 'ar' || cameraPermission !== 'granted' || !nativeWindow().ReactNativeWebView) return
+    if (mode !== 'ar' || cameraPermission !== 'granted' || route.tab !== 'sky' || route.object || !nativeWindow().ReactNativeWebView) return
     const report = () => {
       const element = document.querySelector('.camera-scene')
       if (!element) return
@@ -98,7 +104,7 @@ export default function App() {
     window.addEventListener('resize', report)
     window.addEventListener('scroll', report, true)
     return () => { window.clearTimeout(attachTimer); window.clearInterval(interval); window.removeEventListener('resize', report); window.removeEventListener('scroll', report, true); observer.disconnect() }
-  }, [mode, cameraPermission])
+  }, [mode, cameraPermission, route.tab, route.object])
 
   useLayoutEffect(() => { window.scrollTo(0, scroll.current[route.key] ?? 0) }, [route])
   useEffect(() => {
@@ -125,7 +131,9 @@ export default function App() {
   const center = (object: Celestial | null, city = location) => {
     const p = position(object ?? objects[0], offset, city)
     setView({ az: p.az, alt: Math.max(12, p.alt + 2), zoom: 1 })
+    setFollowDevice(false)
   }
+  const panView = (next: View) => { setView(next); setFollowDevice(false) }
   const pick = (object: Celestial | null, focus = false) => {
     setSelected(object)
     if (focus && object) { center(object); setCamera(null) }
@@ -145,8 +153,8 @@ export default function App() {
     <header className="app-header"><div className="shell-width header-row"><button className="brand" onClick={() => nav('home')} aria-label="AstraMap 홈"><BrandMark /><span>AstraMap</span></button><div className="header-end"><span className="header-time">{demoTime().time} <small>KST</small></span><button className="location-button" onClick={() => setPanel('location')} aria-label={`관측 위치: ${locationLabel}`}><Icon name="pin" size={16} />{locationLabel}<Icon name="down" size={14} /></button></div></div></header>
     <main id="main-content">
       {route.object ? <Detail key={route.key} object={route.object} offset={offset} location={location} weather={weather} favorite={favorites.includes(route.object.id)} onFavorite={() => favorite(route.object!)} onBack={back} onSky={() => sky('map', route.object!)} onAr={() => sky('ar', route.object!)} /> :
-        route.tab === 'home' ? <Home location={location} offset={offset} weather={weather} layers={layers} selected={recommended} onPick={setRecommended} onTime={setOffset} onSky={object => sky('map', object)} onAr={object => sky('ar',object)} onDetails={showDetails} onCatalog={() => nav('catalog')} onWeather={() => setPanel('weather')} onRetry={() => setWeather('loading')} /> :
-        route.tab === 'sky' ? <Sky mode={mode} onMode={setMode} selected={selected} onPick={pick} offset={offset} onTime={setOffset} location={location} layers={layers} view={view} onView={setView} onCenter={() => center(selected)} camera={camera} onCamera={setCamera} cameraPermission={cameraPermission} onPermission={grant => { if (grant && nativeWindow().ReactNativeWebView) postNative({ type: 'requestCameraPermission' }); else setCameraPermission(grant ? 'granted' : 'denied') }} correction={correction} trail={trail} onTrail={() => setTrail(value => !value)} onLayers={() => setPanel('layers')} onTonight={showTonight} onCalibrate={() => setPanel('calibration')} onExpected={() => setPanel('expected')} onSettings={() => push('settings')} onDetails={showDetails} onBack={stack.length > 1 ? back : undefined} /> :
+        route.tab === 'home' ? <Home location={location} offset={offset} weather={weather} layers={layers} selected={recommended} onPick={setRecommended} onTime={setOffset} onSky={object => sky('map', object)} onAr={object => sky('ar',object)} onDetails={showDetails} onWeather={() => setPanel('weather')} onRetry={() => setWeather('loading')} /> :
+        route.tab === 'sky' ? <Sky mode={mode} onMode={setMode} selected={selected} onPick={pick} offset={offset} onTime={setOffset} location={location} layers={layers} view={view} onView={panView} followDevice={followDevice} onToggleFollow={() => setFollowDevice(value => !value)} onCenter={() => center(selected)} camera={camera} onCamera={setCamera} cameraPermission={cameraPermission} onPermission={grant => { if (grant && nativeWindow().ReactNativeWebView) postNative({ type: 'requestCameraPermission' }); else setCameraPermission(grant ? 'granted' : 'denied') }} correction={correction} trail={trail} onTrail={() => setTrail(value => !value)} onLayers={() => setPanel('layers')} onTonight={showTonight} onCalibrate={() => setPanel('calibration')} onExpected={() => setPanel('expected')} onSettings={() => push('settings')} onDetails={showDetails} onBack={stack.length > 1 ? back : undefined} /> :
         route.tab === 'catalog' ? <Catalog query={query} onQuery={setQuery} category={category} onCategory={setCategory} favorites={favorites} onFavorite={favorite} offset={offset} location={location} weather={weather} onDetails={showDetails} /> :
         <Settings location={location} locationEnabled={locationEnabled} camera={cameraPermission} notifications={notifications} onLocationPermission={() => { setLocationEnabled(value => !value); if (locationEnabled) setPanel('location') }} onCameraPermission={() => setCameraPermission(value => value === 'granted' ? 'denied' : 'granted')} onNotifications={() => setNotifications(value => !value)} onPanel={setPanel} />}
     </main>
@@ -160,7 +168,7 @@ export default function App() {
         panel === 'weather-state' ? <><p className="modal-copy">관측 화면에 표시할 날씨를 선택하세요.</p><div className="choice-list">{([['ready','대체로 맑음'],['cloudy','구름 많음'],['loading','불러오는 중'],['unavailable','날씨 정보 없음']] as const).map(([value,label]) => <button className="choice" key={value} aria-pressed={weather === value} onClick={() => { setWeather(value); nav('home') }}><Icon name="cloud" size={18} />{label}{weather === value && <Icon name="check" size={18} />}</button>)}</div></> :
         panel === 'tonight' ? <><Tonight offset={offset} location={location} weather={weather} selected={tonightTarget} onPick={pick} onFind={object => sky('map', object)} onTime={setOffset} /><TimeDock offset={offset} onTime={setOffset} compact /></> :
         panel === 'expected' ? <><p className="modal-copy">선택한 지역과 시각을 기준으로 천체의 예상 위치를 표시해요. 건물이나 구름에 가려질 수 있어요.</p><p className="modal-copy">시각을 바꾸면 도시 배경은 그대로 있고 천체 표식만 움직여요. 건물이나 구름에 가려졌는지는 표시하지 않아요.</p></> :
-        <><p className="modal-copy">AstraMap은 도심에서도 관심 있는 천체의 방향과 관측하기 좋은 시간대를 찾아볼 수 있는 밤하늘 관측 앱이에요.</p><p className="modal-copy">천체 위치와 날씨는 관측 계획을 위한 참고 정보예요. 실시간 기상 정보와 기기 센서는 연동되지 않아요.</p></>}
+        <><p className="modal-copy">AstraMap은 도심에서도 관심 있는 천체의 방향과 관측하기 좋은 시간대를 찾아볼 수 있는 밤하늘 관측 앱이에요.</p><p className="modal-copy">천체 위치와 날씨는 관측 계획을 위한 참고 정보예요. 날씨는 실시간 기상 정보와 연동되지 않으며, 기기 방향 센서는 하늘 지도와 AR의 방향을 맞추는 데 사용돼요.</p><p className="modal-copy">심원천체 목록은 Mattia Verga의 <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noreferrer">OpenNGC</a>에서 필요한 항목을 추려 화면에 맞게 변환했어요. <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>에 따라 제공되며, 출처와 변경 내용은 프로젝트 자료 폴더에서 확인할 수 있어요.</p></>}
     </Modal>}
   </div>
 }

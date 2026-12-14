@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/mattiaverga/OpenNGC",
+  "commit": "d839b002484f4de9b3c3ead060df2bf12bc1e072",
+  "commit_date": "2026-12-13T13:43:08Z",
+  "downloaded_on": "2026-12-14",
+  "license": "CC BY-SA 4.0",
+  "files": [
+    "database_files/NGC.csv",
+    "database_files/addendum.csv",
+    "NGC_guide.txt",
+    "README.md",
+    "LICENSES/CC-BY-SA-4.0.txt"
+  ]
+}

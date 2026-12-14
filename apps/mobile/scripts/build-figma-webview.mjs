@@ -9,6 +9,7 @@ const web = path.join(root, 'prototypes/figma_make/source')
 const dist = path.join(web, 'dist')
 const output = path.join(here, '../figmaWebBundle.ts')
 
+execFileSync('python3', [path.join(root, 'scripts/build_figma_catalog_data.py')], { cwd: root, stdio: 'inherit' })
 execFileSync('pnpm', ['build'], { cwd: web, stdio: 'inherit', env: { ...process.env, FIGMA_PUBLIC_URL: '.' } })
 let html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
 const assetFiles = fs.readdirSync(path.join(dist, 'astramap')).filter(name => name.endsWith('.webp'))

@@ -2,17 +2,20 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { DeviceMotion } from 'expo-sensors';
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import * as Location from 'expo-location';
-import { StatusBar, StyleSheet, View } from 'react-native';
+import { Platform, StatusBar, StyleSheet, View } from 'react-native';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 import { figmaWebHtml } from './figmaWebBundle';
 
 // The exported bundle is inline in <head>. `defer` does not defer inline
 // classic scripts, so make it a module to run after the body/root is parsed.
 const appHtml = figmaWebHtml.replace('<script defer>', '<script type="module">');
+const wrapDegrees = (degrees: number) => (degrees % 360 + 360) % 360;
+const angleDelta = (target: number, current: number) => ((target - current + 540) % 360) - 180;
+const clamp = (value: number, min: number, max: number) => Math.max(min, Math.min(max, value));
 
 type NativeMessage =
   | { type: 'ready' }
-  | { type: 'mode'; mode: string }
+  | { type: 'mode'; mode: string; active: boolean; followDevice: boolean }
   | { type: 'requestCameraPermission' }
   | { type: 'useCityLocation' }
   | { type: 'cameraRect'; x: number; y: number; width: number; height: number; viewportWidth: number };
@@ -22,11 +25,16 @@ export default function FigmaMobile() {
   const web = useRef<WebView<{}>>(null);
   const [permission, requestPermission] = useCameraPermissions();
   const [mode, setMode] = useState('home');
+  const [skyActive, setSkyActive] = useState(false);
+  const [followDevice, setFollowDevice] = useState(true);
   const [frame, setFrame] = useState<CameraFrame | null>(null);
   const [containerWidth, setContainerWidth] = useState(0);
   const headingRef = useRef<number | null>(null);
   const smoothHeading = useRef<number | null>(null);
   const smoothPitch = useRef<number | null>(null);
+  const smoothRoll = useRef<number | null>(null);
+  const compassReading = useRef<{ az: number; quality: number } | null>(null);
+  const lastMotionTimestamp = useRef<number | null>(null);
   const lastSent = useRef(0);
   const currentLocation = useRef<{ latitude: number; longitude: number; accuracy: number | null } | null>(null);
   const locationSubscription = useRef<Location.LocationSubscription | null>(null);
@@ -51,7 +59,9 @@ export default function FigmaMobile() {
     }
     if (message.type === 'mode') {
       setMode(message.mode);
-      if (message.mode !== 'ar') setFrame(null);
+      setSkyActive(message.active);
+      setFollowDevice(message.followDevice);
+      if (!message.active || message.mode !== 'ar') setFrame(null);
       return;
     }
     if (message.type === 'requestCameraPermission') {
@@ -90,26 +100,29 @@ export default function FigmaMobile() {
   }, [inject]);
 
   useEffect(() => {
-    if (mode !== 'ar' || !permission?.granted) return;
+    const shouldTrack = skyActive && (mode === 'ar' ? Boolean(permission?.granted) : followDevice);
+    if (!shouldTrack) return;
     let active = true;
     let headingSubscription: Location.LocationSubscription | undefined;
-    const sendSensors = (pitch: number) => {
+    const sendSensors = (pitch: number, roll: number) => {
       if (!active || headingRef.current === null) return;
       const now = Date.now();
-      if (now - lastSent.current < 45) return;
+      const interval = mode === 'ar' ? 45 : 90;
+      if (now - lastSent.current < interval) return;
       lastSent.current = now;
-      inject({ type: 'sensors', az: headingRef.current, alt: pitch });
+      inject({ type: 'sensors', az: headingRef.current, alt: clamp(pitch, -5, 85), roll });
     };
     void (async () => {
       headingSubscription = await Location.watchHeadingAsync(result => {
-      const raw = result.trueHeading >= 0 ? result.trueHeading : result.magHeading;
-      if (!Number.isFinite(raw)) return;
-      if (smoothHeading.current === null) smoothHeading.current = raw;
-      else {
-        const delta = ((raw - smoothHeading.current + 540) % 360) - 180;
-        smoothHeading.current = (smoothHeading.current + delta * 0.24 + 360) % 360;
-      }
-      headingRef.current = smoothHeading.current;
+        const raw = result.trueHeading >= 0 ? result.trueHeading : result.magHeading;
+        if (!Number.isFinite(raw)) return;
+        const quality = clamp(result.accuracy / 3, 0, 1);
+        compassReading.current = { az: wrapDegrees(raw), quality };
+        // Seed from the compass while the phone is still aimed away from the zenith.
+        if (smoothHeading.current === null && (smoothPitch.current === null || smoothPitch.current < 55)) {
+          smoothHeading.current = wrapDegrees(raw);
+          headingRef.current = smoothHeading.current;
+        }
       });
       if (!active) headingSubscription.remove();
     })().catch(() => { headingRef.current = null; });
@@ -123,7 +136,46 @@ export default function FigmaMobile() {
       if (magnitude < 7 || magnitude > 13) return;
       const rawPitch = Math.asin(Math.max(-1, Math.min(1, gravity.z / magnitude))) * 180 / Math.PI;
       smoothPitch.current = smoothPitch.current === null ? rawPitch : smoothPitch.current + (rawPitch - smoothPitch.current) * 0.22;
-      sendSensors(smoothPitch.current);
+      // Gravity projected onto the screen plane gives camera roll relative to
+      // world-up. Near the zenith that projection vanishes, so retain the last
+      // stable roll measurement.
+      const screenUpMagnitude = Math.hypot(gravity.x, gravity.y);
+      if (screenUpMagnitude > magnitude * 0.12) {
+        const rawRoll = Math.atan2(-gravity.x, -gravity.y) * 180 / Math.PI;
+        smoothRoll.current = smoothRoll.current === null
+          ? wrapDegrees(rawRoll)
+          : wrapDegrees(smoothRoll.current + clamp(angleDelta(rawRoll, smoothRoll.current), -8, 8) * 0.22);
+      }
+
+      const timestamp = gravity.timestamp;
+      const previousTimestamp = lastMotionTimestamp.current;
+      const deltaSeconds = previousTimestamp === null ? 0 : clamp(timestamp - previousTimestamp, 0, 0.1);
+      lastMotionTimestamp.current = timestamp;
+
+      if (smoothHeading.current !== null && deltaSeconds > 0 && event.rotationRate) {
+        // Expo maps iOS rates as alpha=Z, beta=Y, gamma=X; Android maps X/Y/Z.
+        const omega = Platform.OS === 'ios'
+          ? { x: event.rotationRate.gamma, y: event.rotationRate.beta, z: event.rotationRate.alpha }
+          : { x: event.rotationRate.alpha, y: event.rotationRate.beta, z: event.rotationRate.gamma };
+        const up = { x: -gravity.x / magnitude, y: -gravity.y / magnitude, z: -gravity.z / magnitude };
+        // Compass azimuth increases clockwise, opposite the right-hand gyro convention.
+        const azimuthRate = -(omega.x * up.x + omega.y * up.y + omega.z * up.z);
+        smoothHeading.current = wrapDegrees(smoothHeading.current + azimuthRate * deltaSeconds);
+      }
+
+      const compass = compassReading.current;
+      if (smoothHeading.current !== null && compass && deltaSeconds > 0) {
+        // As the camera points high, azimuth becomes poorly observable. Let the gyro
+        // carry direction there and let the compass correct drift gradually below 70°.
+        const elevation = Math.max(0, smoothPitch.current);
+        const tiltConfidence = clamp((70 - elevation) / 30, 0, 1);
+        const maxCorrection = 12 * deltaSeconds * tiltConfidence * compass.quality;
+        const correction = clamp(angleDelta(compass.az, smoothHeading.current), -maxCorrection, maxCorrection);
+        smoothHeading.current = wrapDegrees(smoothHeading.current + correction);
+      }
+
+      if (smoothHeading.current !== null) headingRef.current = smoothHeading.current;
+      sendSensors(smoothPitch.current, smoothRoll.current ?? 0);
     });
     return () => {
       active = false;
@@ -132,12 +184,15 @@ export default function FigmaMobile() {
       headingRef.current = null;
       smoothHeading.current = null;
       smoothPitch.current = null;
+      smoothRoll.current = null;
+      compassReading.current = null;
+      lastMotionTimestamp.current = null;
     };
-  }, [inject, mode, permission?.granted]);
+  }, [followDevice, inject, mode, permission?.granted, skyActive]);
 
   return <View style={styles.root} onLayout={event => { const width = event.nativeEvent.layout.width; if (width !== containerWidth) setContainerWidth(width); }}>
     <StatusBar barStyle="light-content" />
-    {mode === 'ar' && permission?.granted && frame && <CameraView style={[styles.camera, frame]} facing="back" active />}
+    {skyActive && mode === 'ar' && permission?.granted && frame && <CameraView style={[styles.camera, frame]} facing="back" active />}
     <WebView
       ref={web}
       source={{ html: appHtml, baseUrl: 'https://astramap.local/' }}
