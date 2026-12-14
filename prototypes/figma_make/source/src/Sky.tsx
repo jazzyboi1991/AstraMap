@@ -1,0 +1,71 @@
+import { useState } from 'react'
+import { directionFor, locations, matchesObject, objects, position } from './astronomy'
+import type { Celestial, Layers } from './astronomy'
+import { EmptyState, Modal, ObjectArt, SearchBox, TimeDock } from './components'
+import Icon from './icons'
+import { CameraScene, Dome, StarChart } from './SkyGraphic'
+import type { CameraView, Correction, View } from './SkyGraphic'
+
+export type SkyMode = 'map' | 'dome' | 'ar'
+export type CameraPermission = 'prompt' | 'granted' | 'denied'
+
+export default function Sky({ mode, onMode, selected, onPick, offset, onTime, location, layers, view, onView, onCenter, camera, onCamera, cameraPermission, onPermission, correction, trail, onTrail, onLayers, onTonight, onCalibrate, onExpected, onSettings, onDetails, onBack }: {
+  mode: SkyMode; onMode: (mode: SkyMode) => void; selected: Celestial | null; onPick: (object: Celestial | null, center?: boolean) => void;
+  offset: number; onTime: (offset: number) => void; location: number; layers: Layers; view: View; onView: (view: View) => void; onCenter: () => void;
+  camera: CameraView | null; onCamera: (view: CameraView) => void; cameraPermission: CameraPermission; onPermission: (grant: boolean) => void;
+  correction: Correction; trail: boolean; onTrail: () => void; onLayers: () => void; onTonight: () => void;
+  onCalibrate: () => void; onExpected: () => void; onSettings: () => void; onDetails: (object: Celestial) => void; onBack?: () => void;
+}) {
+  const [search, setSearch] = useState(false)
+  const [query, setQuery] = useState('')
+  const accessible = mode !== 'ar' || cameraPermission === 'granted'
+  const p = selected ? position(selected, offset, location) : null
+  const targetView = position(selected ?? objects[0], offset, location)
+  const shifted = Math.abs(view.az - targetView.az) > 4 || Math.abs(view.alt - Math.max(12, targetView.alt + 2)) > 4 || view.zoom !== 1
+  return <div className={`shell-width sky-screen sky-${mode}`}>
+    <h1 className="sr-only">하늘</h1>
+    <div className="sky-toolbar">
+      {onBack && <button className="icon-button sky-back" onClick={onBack} aria-label="이전 화면"><Icon name="back" /></button>}
+      <div className="mode-switch" role="group" aria-label="하늘 모드">
+        <button onClick={() => onMode('map')} aria-pressed={mode !== 'ar'}>하늘 지도</button>
+        <button onClick={() => onMode('ar')} aria-pressed={mode === 'ar'}>카메라 AR</button>
+      </div>
+      <div className="sky-tools">
+        <button className="icon-button" onClick={() => setSearch(true)} aria-label="천체 검색" title="천체 검색"><Icon name="search" /></button>
+        <button className="icon-button" onClick={onLayers} aria-label="표시 항목" title="표시 항목"><Icon name="layers" /></button>
+      </div>
+    </div>
+    {!accessible ? <section className="permission-state" aria-label="카메라 권한">
+      <EmptyState icon="camera" title={cameraPermission === 'prompt' ? 'AR로 천체를 찾아볼까요?' : '카메라를 사용할 수 없어요'} description={cameraPermission === 'prompt' ? '기기 카메라를 켜지 않고 도시 배경에서 천체의 예상 위치를 확인할 수 있어요.' : '설정에서 카메라 권한을 바꾸거나, 하늘 지도를 계속 이용할 수 있어요.'}>
+        {cameraPermission === 'prompt' ? <><button className="button button-primary" onClick={() => onPermission(true)}>카메라 허용</button><button className="button button-secondary" onClick={() => onPermission(false)}>허용 안 함</button></> : <><button className="button button-primary" onClick={onSettings}>권한 설정</button><button className="button button-secondary" onClick={() => onMode('map')}>하늘 지도 계속 보기</button></>}
+      </EmptyState>
+    </section> : <div className="sky-layout">
+      <section className="sky-viewport" aria-label={mode === 'dome' ? '천구' : mode === 'ar' ? '도시 AR' : '하늘 지도'}>
+        {mode === 'ar' ? <CameraScene selected={selected} offset={offset} location={location} heading={camera} correction={correction} layers={layers} path={trail} onHeading={onCamera} onPick={onPick} /> :
+          <div className={`map-scene ${mode === 'dome' ? 'dome-scene' : ''}`}>
+            {mode === 'map' ? <StarChart variant="map" view={view} offset={offset} location={location} selected={selected} layers={layers} onView={onView} onPick={onPick} /> :
+              <Dome offset={offset} location={location} selected={selected} layers={layers} onFocus={(next, object) => { if (object) onPick(object); onView(next); onMode('map') }} />}
+            <div className="viewport-top"><span>{mode === 'dome' ? '천구 · 전체 방향' : `${locations[location].name} · ${directionFor(view.az)}쪽`}</span><button className="scene-button" onClick={() => onMode(mode === 'dome' ? 'map' : 'dome')}><Icon name={mode === 'dome' ? 'back' : 'globe'} size={18} />{mode === 'dome' ? '지도로' : '천구'}</button></div>
+            {mode === 'map' && shifted && <button className="scene-button recenter" onClick={onCenter} aria-label="관측 방향으로 돌아가기"><Icon name="target" size={19} />관측 방향</button>}
+            {mode === 'dome' && <div className="dome-tip">방향을 눌러 지도에서 확대</div>}
+          </div>}
+        {mode === 'ar' && <div className="ar-tools"><button className="text-button" onClick={onTrail} aria-pressed={trail}><Icon name="path" size={18} />이동 경로</button><button className="text-button" onClick={onExpected}><Icon name="info" size={16} />예상 위치</button><button className="text-button" onClick={onCalibrate}><Icon name="target" size={18} />방향 보정</button></div>}
+        <TimeDock offset={offset} onTime={onTime} coordinates={p ? `${p.direction} ${p.az}° · 고도 ${p.alt}°` : undefined} />
+      </section>
+      <aside className="sky-summary">
+        <div className="sky-summary-top"><span>{mode === 'ar' ? '카메라 AR' : mode === 'dome' ? '천구' : '하늘 지도'}</span><button className="text-button" onClick={onTonight}><Icon name="clock" size={17} />오늘 밤</button></div>
+        {selected && p ? <>
+          <div className="sky-picked"><ObjectArt object={selected} /><div><h2>{selected.name}</h2><p lang="en">{selected.english}</p></div><button className="icon-button" onClick={() => onPick(null)} aria-label="천체 선택 해제"><Icon name="close" size={18} /></button></div>
+          <dl className="metric-pair"><div><dt>방위</dt><dd>{p.direction} {p.az}°</dd></div><div><dt>고도</dt><dd>{p.alt}°</dd></div></dl>
+          {p.alt <= 0 && <p className="summary-note">지평선 아래에 있어요. 다른 시간대를 살펴보세요.</p>}
+          {mode === 'ar' && <p className="summary-note">센서에 따라 방향이 틀어질 수 있어요.</p>}
+          <div className="summary-actions"><button className="button button-secondary" onClick={() => onDetails(selected)}>천체 상세<Icon name="chevron" size={17} /></button>{mode !== 'ar' && <button className="button button-secondary" onClick={() => onMode('ar')}><Icon name="camera" size={18} />AR로 찾기</button>}</div>
+        </> : <><h2 className="unselected-title">{directionFor(view.az)}쪽 하늘</h2><p className="summary-note">천체를 누르거나 이름을 검색해 보세요.</p>{mode === 'ar' && <button className="text-button" onClick={onExpected}><Icon name="info" size={16} />예상 위치 안내</button>}</>}
+      </aside>
+    </div>}
+    {search && <Modal title="천체 찾기" onClose={() => setSearch(false)}><SearchBox value={query} onChange={setQuery} label="한글, 영문, 번호 검색" autoFocus /><div className="search-results">
+      {objects.filter(object => matchesObject(object, query)).map(object => <button className="choice" key={object.id} onClick={() => { onPick(object, true); setSearch(false); setQuery('') }}><ObjectArt object={object} /><span>{object.name}<small>{object.english} · {object.code}</small></span><Icon name="chevron" size={18} /></button>)}
+      {!objects.some(object => matchesObject(object, query)) && <p className="modal-copy">검색 결과가 없어요.</p>}
+    </div></Modal>}
+  </div>
+}
