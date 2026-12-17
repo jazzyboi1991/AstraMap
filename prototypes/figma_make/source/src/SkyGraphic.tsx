@@ -93,14 +93,17 @@ export function StarChart({ variant, view, offset, location, selected, layers, o
     }
     return result
   }, [density, frame])
-  const plotted = candidateStars.flatMap(star => {
-    const point = chartPoint(star.az, star.alt, view)
-    return onstage(point) ? [{ ...point, ...starStyle(star.magnitude) }] : []
-  }).slice(0, pointLimit[density])
   const constellationPositions = useMemo(() => constellationStars.map(star => starPoint(star, frame, true)), [frame])
   const constellationLines = (variant === 'home' || layers.lines)
     ? constellationLineData(constellationPositions, constellationCodesFor(selected, variant))
     : []
+  const lineStars = [...new Set(constellationLines.flatMap(line => [line.a, line.b]))].filter(star => star.alt > 0)
+  const plotted = candidateStars.flatMap(star => {
+    // The line endpoints come from Hipparcos; avoid drawing a second atlas point for the same star.
+    if (lineStars.some(endpoint => Math.abs(endpoint.alt - star.alt) < .03 && Math.abs(angleDelta(endpoint.az, star.az)) * Math.cos(star.alt * Math.PI / 180) < .03)) return []
+    const point = chartPoint(star.az, star.alt, view)
+    return onstage(point) ? [{ ...point, ...starStyle(star.magnitude) }] : []
+  }).slice(0, pointLimit[density])
   const trace = selected && variant === 'home' ? [-90, -60, -30, 0, 30, 60, 90, 120, 150].map(t => {
     const p = position(selected, t, location); return chartPoint(p.az, p.alt, view)
   }) : []
@@ -137,6 +140,7 @@ export function StarChart({ variant, view, offset, location, selected, layers, o
       {mapTrail[6] && <circle cx={mapTrail[6].point.x} cy={mapTrail[6].point.y} r="1.35" className="chart-trail-now" />}
     </svg>
     {plotted.map((p, i) => onstage(p) && <i key={i} className="field-star" style={{ left: `${p.x}%`, top: `${p.y}%`, opacity: p.alpha, width: p.size, height: p.size }} />)}
+    {lineStars.map((star, index) => { const point = chartPoint(star.az, star.alt, view); return onstage(point) && <i key={`line-star-${index}`} className="field-star constellation-star" style={{ left: `${point.x}%`, top: `${point.y}%` }} /> })}
     {constellationCodesFor(selected, variant).map(code => {
       const object = constellationCatalog.find(item => item.code === code)
       if (!object || (variant !== 'home' && !layers.labels && selected?.code !== code)) return null
@@ -145,7 +149,10 @@ export function StarChart({ variant, view, offset, location, selected, layers, o
       return onstage(label) && <span className="constellation-name" key={code} style={{ left: `${label.x}%`, top: `${label.y}%` }}>{object.name}</span>
     })}
     {skyObjectsFor(selected).map(object => {
-      const p = position(object, offset, location), point = chartPoint(p.az, p.alt, view)
+      const p = object.category === '별' && object.raHours !== undefined && object.decDegrees !== undefined
+        ? starPoint([object.raHours * 15, object.decDegrees, object.visualMagnitude ?? null, object.coordinateEpoch ?? 2000, object.properMotionRaCosDecMasPerYear ?? null, object.properMotionDecMasPerYear ?? null], frame)
+        : position(object, offset, location)
+      const point = chartPoint(p.az, p.alt, view)
       const named = object.id === selected?.id || (layers.labels && ['moon', 'jupiter', 'sirius', 'pleiades'].includes(object.id))
       return p.alt > 0 && onstage(point) && <Marker object={object} point={point} active={object.id === selected?.id} named={named} onClick={() => onPick(object)} key={object.id} />
     })}

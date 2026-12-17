@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { directionFor, locations, matchesObject, position } from './astronomy'
+import { directionFor, locations, matchesObject, objects, position } from './astronomy'
 import type { Celestial, Layers } from './astronomy'
 import { EmptyState, Modal, ObjectArt, SearchBox, TimeDock } from './components'
 import Icon from './icons'

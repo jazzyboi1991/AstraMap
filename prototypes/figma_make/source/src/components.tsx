@@ -21,7 +21,7 @@ export function ObjectArt({ object, className = '' }: { object: Celestial; class
       {Array.from({length: 9}, (_, i) => <circle key={i} cx={(seed * (i + 3) % 84) + 8} cy={(seed * (i + 11) % 84) + 8} r={i % 3 === 0 ? 1.4 : .8} fill="#e9efff" opacity=".65"/>)}
     </svg></span>
   }
-  return <span className={`object-art object-art-placeholder ${className}`} aria-hidden="true"><Icon name={object.category === '별' ? 'star' : 'orbit'} size={30} /></span>
+  return <span className={`object-art object-art-placeholder ${className}`} aria-hidden="true"><Icon name="orbit" size={30} /></span>
 }
 
 export function SearchBox({ value, onChange, label, autoFocus = false }: { value: string; onChange: (value: string) => void; label: string; autoFocus?: boolean }) {

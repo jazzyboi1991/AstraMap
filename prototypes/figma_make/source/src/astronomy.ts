@@ -1,4 +1,4 @@
-import { Body, DefineStar, Equator, Horizon, Illumination, MoonPhase, Observer, Rotation_EQJ_EQD, SearchRiseSet, SiderealTime } from 'astronomy-engine'
+import { Body, DefineStar, Equator, Horizon, Illumination, MoonPhase, Observer, Refraction, Rotation_EQJ_EQD, SearchRiseSet, SiderealTime } from 'astronomy-engine'
 import { catalogData } from './catalogData'
 
 export const asset = (name: string) => {
@@ -275,12 +275,14 @@ export function starPoint(star: AtlasStar | ConstellationStar, frame: ChartFrame
   const ra = raJ2000 * Math.PI / 180, dec = decJ2000 * Math.PI / 180
   const x0 = Math.cos(dec) * Math.cos(ra), y0 = Math.cos(dec) * Math.sin(ra), z0 = Math.sin(dec)
   const matrix = frame.precession
-  const x = matrix[0][0] * x0 + matrix[0][1] * y0 + matrix[0][2] * z0
-  const y = matrix[1][0] * x0 + matrix[1][1] * y0 + matrix[1][2] * z0
-  const z = matrix[2][0] * x0 + matrix[2][1] * y0 + matrix[2][2] * z0
+  // Astronomy Engine stores rotation matrices column-first, as in RotateVector.
+  const x = matrix[0][0] * x0 + matrix[1][0] * y0 + matrix[2][0] * z0
+  const y = matrix[0][1] * x0 + matrix[1][1] * y0 + matrix[2][1] * z0
+  const z = matrix[0][2] * x0 + matrix[1][2] * y0 + matrix[2][2] * z0
   const raOfDate = (Math.atan2(y, x) * 180 / Math.PI + 360) % 360
   const decOfDate = Math.asin(clamp(z, -1, 1)) * 180 / Math.PI
-  return horizontalDirection(raOfDate, decOfDate, frame)
+  const direction = horizontalDirection(raOfDate, decOfDate, frame)
+  return { ...direction, alt: direction.alt + Refraction('normal', direction.alt) }
 }
 
 export function demoTime(offset = 0) {
