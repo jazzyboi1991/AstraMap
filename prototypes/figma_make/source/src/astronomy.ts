@@ -187,9 +187,11 @@ export const setNativeObserverLocation = (location: { latitude: number; longitud
 export const observerLocationKey = () => currentObserverLocation ? `${currentObserverLocation.latitude.toFixed(5)},${currentObserverLocation.longitude.toFixed(5)}` : 'preset'
 export const directions = ['북', '북동', '동', '남동', '남', '남서', '서', '북서']
 export const directionFor = (az: number) => directions[Math.round(wrap(az) / 45) % 8]
-export const minTime = -150
-export const maxTime = 570
-export const midnight = 210
+export const minTime = -360
+export const maxTime = 360
+const kstClock = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date())
+const kstMinute = Number(kstClock.find(part => part.type === 'hour')?.value ?? 0) * 60 + Number(kstClock.find(part => part.type === 'minute')?.value ?? 0)
+export const midnight = kstMinute <= 720 ? -kstMinute : 1440 - kstMinute
 export const baseMinute = 20 * 60 + 30
 export const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n))
 export const wrap = (n: number) => ((n % 360) + 360) % 360

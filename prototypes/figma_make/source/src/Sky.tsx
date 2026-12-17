@@ -1,27 +1,26 @@
 import { useState } from 'react'
-import { directionFor, locations, matchesObject, objects, position } from './astronomy'
+import { directionFor, locations, matchesObject, position } from './astronomy'
 import type { Celestial, Layers } from './astronomy'
 import { EmptyState, Modal, ObjectArt, SearchBox, TimeDock } from './components'
 import Icon from './icons'
-import { CameraScene, Dome, StarChart } from './SkyGraphic'
+import { CameraScene, Dome, StarChart, defaultView } from './SkyGraphic'
 import type { CameraView, Correction, View } from './SkyGraphic'
 
 export type SkyMode = 'map' | 'dome' | 'ar'
 export type CameraPermission = 'prompt' | 'granted' | 'denied'
 
-export default function Sky({ mode, onMode, selected, onPick, offset, onTime, location, layers, view, onView, followDevice, onToggleFollow, onCenter, camera, onCamera, cameraPermission, onPermission, correction, trail, onTrail, onLayers, onTonight, onCalibrate, onExpected, onSettings, onDetails, onBack }: {
+export default function Sky({ mode, onMode, selected, onPick, offset, onTime, location, layers, view, onView, followDevice, onToggleFollow, camera, onCamera, cameraPermission, onPermission, correction, trail, onTrail, onLayers, onTonight, onCalibrate, onExpected, onSettings, onDetails, onBack }: {
   mode: SkyMode; onMode: (mode: SkyMode) => void; selected: Celestial | null; onPick: (object: Celestial | null, center?: boolean) => void;
-  offset: number; onTime: (offset: number) => void; location: number; layers: Layers; view: View; onView: (view: View) => void; followDevice: boolean; onToggleFollow: () => void; onCenter: () => void;
+  offset: number; onTime: (offset: number) => void; location: number; layers: Layers; view: View; onView: (view: View) => void; followDevice: boolean; onToggleFollow: () => void;
   camera: CameraView | null; onCamera: (view: CameraView) => void; cameraPermission: CameraPermission; onPermission: (grant: boolean) => void;
   correction: Correction; trail: boolean; onTrail: () => void; onLayers: () => void; onTonight: () => void;
   onCalibrate: () => void; onExpected: () => void; onSettings: () => void; onDetails: (object: Celestial) => void; onBack?: () => void;
 }) {
   const [search, setSearch] = useState(false)
   const [query, setQuery] = useState('')
+  const [showTarget, setShowTarget] = useState(true)
   const accessible = mode !== 'ar' || cameraPermission === 'granted'
   const p = selected ? position(selected, offset, location) : null
-  const targetView = position(selected ?? objects[0], offset, location)
-  const shifted = Math.abs(view.az - targetView.az) > 4 || Math.abs(view.alt - Math.max(12, targetView.alt + 2)) > 4 || view.zoom !== 1
   return <div className={`shell-width sky-screen sky-${mode}`}>
     <h1 className="sr-only">하늘</h1>
     <div className="sky-toolbar">
@@ -31,7 +30,7 @@ export default function Sky({ mode, onMode, selected, onPick, offset, onTime, lo
         <button onClick={() => onMode('ar')} aria-pressed={mode === 'ar'}>카메라 AR</button>
       </div>
       <div className="sky-tools">
-        {mode !== 'ar' && <button className={`icon-button device-follow ${followDevice ? 'is-active' : ''}`} onClick={onToggleFollow} aria-label={followDevice ? '기기 방향 따라가기 끄기' : '기기 방향 따라가기 켜기'} aria-pressed={followDevice} title={followDevice ? '기기 방향 따라가기 켜짐' : '기기 방향 따라가기 꺼짐'}><Icon name="target" /></button>}
+        {mode === 'dome' && <button className={`icon-button device-follow ${followDevice ? 'is-active' : ''}`} onClick={onToggleFollow} aria-label={followDevice ? '기기 방향 따라가기 끄기' : '기기 방향 따라가기 켜기'} aria-pressed={followDevice} title={followDevice ? '기기 방향 따라가기 켜짐' : '기기 방향 따라가기 꺼짐'}><Icon name="target" /></button>}
         <button className="icon-button" onClick={() => setSearch(true)} aria-label="천체 검색" title="천체 검색"><Icon name="search" /></button>
         <button className="icon-button" onClick={onLayers} aria-label="표시 항목" title="표시 항목"><Icon name="layers" /></button>
       </div>
@@ -42,15 +41,17 @@ export default function Sky({ mode, onMode, selected, onPick, offset, onTime, lo
       </EmptyState>
     </section> : <div className="sky-layout">
       <section className="sky-viewport" aria-label={mode === 'dome' ? '천구' : mode === 'ar' ? '도시 AR' : '하늘 지도'}>
-        {mode === 'ar' ? <CameraScene selected={selected} offset={offset} location={location} heading={camera} correction={correction} layers={layers} path={trail} onHeading={onCamera} onPick={onPick} /> :
+        {mode === 'ar' ? <CameraScene selected={selected} showTarget={showTarget} offset={offset} location={location} heading={camera} correction={correction} layers={layers} path={trail} onHeading={onCamera} onPick={onPick} /> :
           <div className={`map-scene ${mode === 'dome' ? 'dome-scene' : ''}`}>
             {mode === 'map' ? <StarChart variant="map" view={view} offset={offset} location={location} selected={selected} layers={layers} onView={onView} onPick={onPick} /> :
               <Dome offset={offset} location={location} selected={selected} layers={layers} orientationAz={view.az} onFocus={(next, object) => { if (object) onPick(object); onView(next); onMode('map') }} />}
             <div className="viewport-top"><span>{mode === 'dome' ? '천구 · 전체 방향' : `${locations[location].name} · ${directionFor(view.az)}쪽`}</span><button className="scene-button" onClick={() => onMode(mode === 'dome' ? 'map' : 'dome')}><Icon name={mode === 'dome' ? 'back' : 'globe'} size={18} />{mode === 'dome' ? '지도로' : '천구'}</button></div>
-            {mode === 'map' && shifted && <button className="scene-button recenter" onClick={onCenter} aria-label="관측 방향으로 돌아가기"><Icon name="target" size={19} />관측 방향</button>}
+            {mode === 'map' && <div className="map-chart-tools" role="group" aria-label="하늘 지도 확대와 위치 조절"><button className="icon-button" onClick={() => onView({ ...view, zoom: Math.min(3.5, view.zoom + .35) })} disabled={view.zoom >= 3.5} aria-label="하늘 지도 확대" title="하늘 지도 확대"><Icon name="zoomIn" size={18} /></button><button className="icon-button" onClick={() => onView({ ...view, zoom: Math.max(.7, view.zoom - .35) })} disabled={view.zoom <= .7} aria-label="하늘 지도 축소" title="하늘 지도 축소"><Icon name="zoomOut" size={18} /></button><button className="icon-button" onClick={() => onView(defaultView)} disabled={view.az === defaultView.az && view.alt === defaultView.alt && view.zoom === defaultView.zoom} aria-label="하늘 지도 원위치" title="하늘 지도 원위치"><Icon name="refresh" size={17} /></button></div>}
+            {mode === 'map' && selected && <div className="chart-trail-legend" aria-label="천체 이동 경로 범례"><span className="chart-trail-key-past">과거</span><span className="chart-trail-key-now">현재</span><span className="chart-trail-key-future">미래</span><small>30분 간격</small></div>}
+            {mode === 'map' && <button className={`scene-button recenter ${followDevice ? 'is-active' : ''}`} onClick={onToggleFollow} aria-label={followDevice ? '기기 방향 따라가기 끄기' : '기기 방향 따라가기 켜기'} aria-pressed={followDevice} title={followDevice ? '기기 방향 따라가는 중 · 눌러서 끄기' : '기기 방향 따라가기'}><Icon name="target" size={19} />{followDevice ? '방향 따라가는 중' : '방향 따라가기'}</button>}
             {mode === 'dome' && <div className="dome-tip">방향을 눌러 지도에서 확대</div>}
           </div>}
-        {mode === 'ar' && <div className="ar-tools"><button className="text-button" onClick={onTrail} aria-pressed={trail}><Icon name="path" size={18} />이동 경로</button><button className="text-button" onClick={onExpected}><Icon name="info" size={16} />예상 위치</button><button className="text-button" onClick={onCalibrate}><Icon name="target" size={18} />방향 보정</button></div>}
+        {mode === 'ar' && <div className="ar-tools"><button className="text-button" onClick={() => setShowTarget(value => !value)} aria-pressed={showTarget}><Icon name="target" size={18} />{showTarget ? '천체 안내 끄기' : '천체 안내 켜기'}</button><button className="text-button" onClick={onTrail} aria-pressed={trail}><Icon name="path" size={18} />이동 경로</button><button className="text-button" onClick={onCalibrate}><Icon name="target" size={18} />방향 보정</button></div>}
         <TimeDock offset={offset} onTime={onTime} coordinates={p ? `${p.direction} ${Math.round(p.az)}° · 고도 ${Math.round(p.alt)}°` : undefined} />
       </section>
       <aside className="sky-summary">
@@ -60,7 +61,7 @@ export default function Sky({ mode, onMode, selected, onPick, offset, onTime, lo
           <dl className="metric-pair"><div><dt>방위</dt><dd>{p.direction} {Math.round(p.az)}°</dd></div><div><dt>고도</dt><dd>{Math.round(p.alt)}°</dd></div></dl>
           {p.alt <= 0 && <p className="summary-note">지평선 아래에 있어요. 다른 시간대를 살펴보세요.</p>}
           {mode === 'ar' && <p className="summary-note">센서에 따라 방향이 틀어질 수 있어요.</p>}
-          <div className="summary-actions"><button className="button button-secondary" onClick={() => onDetails(selected)}>천체 상세<Icon name="chevron" size={17} /></button>{mode !== 'ar' && <button className="button button-secondary" onClick={() => onMode('ar')}><Icon name="camera" size={18} />AR로 찾기</button>}</div>
+          <div className="summary-actions"><button className="button button-secondary" onClick={() => onDetails(selected)}>천체 상세<Icon name="chevron" size={17} /></button>{mode === 'ar' ? <button className="button button-secondary" onClick={onExpected}><Icon name="info" size={17} />예상 위치</button> : <button className="button button-secondary" onClick={() => onMode('ar')}><Icon name="camera" size={18} />AR로 찾기</button>}</div>
         </> : <><h2 className="unselected-title">{directionFor(view.az)}쪽 하늘</h2><p className="summary-note">천체를 누르거나 이름을 검색해 보세요.</p>{mode === 'ar' && <button className="text-button" onClick={onExpected}><Icon name="info" size={16} />예상 위치 안내</button>}</>}
       </aside>
     </div>}

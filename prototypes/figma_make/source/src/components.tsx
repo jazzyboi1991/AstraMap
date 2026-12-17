@@ -4,9 +4,24 @@ import { asset, demoTime, maxTime, midnight, minTime } from './astronomy'
 import type { Celestial } from './astronomy'
 import Icon from './icons'
 import type { IconName } from './icons'
+import { ConstellationArt } from './SkyGraphic'
 
 export function ObjectArt({ object, className = '' }: { object: Celestial; className?: string }) {
-  return object.art ? <img className={`object-art ${className}`} src={asset(object.art)} alt="" draggable="false" /> : <span className={`object-art object-art-placeholder ${className}`} aria-hidden="true"><Icon name={object.category === '별자리' ? 'constellation' : object.category === '별' ? 'star' : 'orbit'} size={30} /></span>
+  if (object.art) return <img className={`object-art ${className}`} src={asset(object.art)} alt="" draggable="false" />
+  if (object.category === '별자리') return <span className={`object-art object-art-constellation ${className}`} aria-hidden="true"><ConstellationArt code={object.code} name={object.name} /></span>
+  if (object.category === '별' || object.category === '심원천체') {
+    const seed = [...object.id].reduce((value, char) => (value * 31 + char.charCodeAt(0)) >>> 0, 7)
+    const spectral = object.facts.find(([label]) => label === '분광형')?.[1]?.[0]?.toUpperCase()
+    const color = spectral === 'O' || spectral === 'B' ? '#9abaff' : spectral === 'A' ? '#dce7ff' : spectral === 'F' || spectral === 'G' ? '#ffe2a0' : spectral === 'K' ? '#ffb66e' : spectral === 'M' ? '#ff806e' : '#d9caff'
+    const nebula = object.kind.includes('성운') || object.kind.includes('잔해')
+    const galaxy = object.kind.includes('은하')
+    return <span className={`object-art object-art-generated ${className}`} aria-hidden="true"><svg viewBox="0 0 100 100">
+      <defs><radialGradient id={`glow-${seed}`}><stop stopColor={color} stopOpacity=".95"/><stop offset=".3" stopColor={color} stopOpacity=".38"/><stop offset="1" stopColor={color} stopOpacity="0"/></radialGradient></defs>
+      {nebula ? <><ellipse cx="50" cy="50" rx="38" ry="25" fill={`url(#glow-${seed})`} transform={`rotate(${seed % 70 - 35} 50 50)`}/><ellipse cx="50" cy="50" rx="21" ry="11" fill="none" stroke={color} opacity=".55"/></> : galaxy ? <g transform={`rotate(${seed % 80 - 40} 50 50)`}><ellipse cx="50" cy="50" rx="38" ry="14" fill={color} opacity=".18"/><ellipse cx="50" cy="50" rx="28" ry="9" fill="none" stroke={color} opacity=".7"/><ellipse cx="50" cy="50" rx="17" ry="5" fill="none" stroke="#fff0c6" opacity=".75"/><circle cx="50" cy="50" r="5" fill="#fff0c6"/></g> : <><circle cx="50" cy="50" r="34" fill={`url(#glow-${seed})`}/><path d="M50 20 54 45 80 50 54 55 50 80 46 55 20 50 46 45Z" fill={color}/><circle cx="50" cy="50" r="5" fill="#fff"/></>}
+      {Array.from({length: 9}, (_, i) => <circle key={i} cx={(seed * (i + 3) % 84) + 8} cy={(seed * (i + 11) % 84) + 8} r={i % 3 === 0 ? 1.4 : .8} fill="#e9efff" opacity=".65"/>)}
+    </svg></span>
+  }
+  return <span className={`object-art object-art-placeholder ${className}`} aria-hidden="true"><Icon name={object.category === '별' ? 'star' : 'orbit'} size={30} /></span>
 }
 
 export function SearchBox({ value, onChange, label, autoFocus = false }: { value: string; onChange: (value: string) => void; label: string; autoFocus?: boolean }) {
@@ -48,10 +63,11 @@ export function Ruler({ value, onChange, min, max, step, marks, now, special, la
   </div>
 }
 
-const timeMarks: [number, string][] = [[-150, '18시'], [30, '21시'], [midnight, '자정'], [390, '03시'], [570, '06시']]
+const timeMarkOffsets = [minTime, -180, 0, 180, maxTime]
 
 export function TimeDock({ offset, onTime, compact = false, coordinates }: { offset: number; onTime: (value: number) => void; compact?: boolean; coordinates?: string }) {
   const time = demoTime(offset)
+  const timeMarks: [number, string][] = timeMarkOffsets.map(mark => [mark, demoTime(mark).time.slice(0, 2) + '시'])
   return <section className={`time-dock ${compact ? 'time-dock-home' : ''}`} aria-label="관측 시간">
     <div className="time-top">
       <div className="time-meta"><span>{time.date}</span><strong>{time.time}</strong><span className="time-status">{time.status}</span></div>

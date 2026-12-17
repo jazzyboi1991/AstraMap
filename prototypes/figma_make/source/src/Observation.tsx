@@ -1,9 +1,11 @@
 import { useMemo, useState } from 'react'
-import { asset, demoTime, locations, matchesObject, maxTime, midnight, minTime, objects, outlook, position, timeAboveHorizon } from './astronomy'
+import { asset, demoTime, matchesObject, maxTime, midnight, minTime, objects, outlook, position, timeAboveHorizon } from './astronomy'
 import type { Category, Celestial, Layers, Weather } from './astronomy'
 import { Modal, ObjectArt, SearchBox, TimeDock } from './components'
 import Icon from './icons'
 import { StarChart, homeView } from './SkyGraphic'
+import { describeWeather, formatWeatherTime, windDirectionLabel } from './weather'
+import type { WeatherConditions, WeatherReport } from './weather'
 
 const percent = (time: number) => `${(time - minTime) / (maxTime - minTime) * 100}%`
 
@@ -14,7 +16,7 @@ export function Tonight({ offset, location, weather, selected, onPick, onFind, o
   return <div className="night-panel">
     <div className="schedule-meta"><span>지평선 위에 있는 시간</span><strong>{time.day > 8 ? '내일 ' : ''}{time.time} <span>선택</span></strong></div>
     <div className="night-table">
-      <div className="night-axis"><span /><div><span>18시</span><span>21시</span><span>자정</span><span>03시</span><span>06시</span><input type="range" min={minTime} max={maxTime} step={15} value={offset} onChange={event => onTime(Number(event.target.value))} aria-label="오늘 밤 관측 시각" aria-valuetext={`${time.date} ${time.time}`} /></div></div>
+      <div className="night-axis"><span /><div>{[minTime, -180, 0, 180, maxTime].map(mark => <span key={mark}>{demoTime(mark).time.slice(0, 2)}시</span>)}<input type="range" min={minTime} max={maxTime} step={15} value={offset} onChange={event => onTime(Number(event.target.value))} aria-label="오늘 밤 관측 시각" aria-valuetext={`${time.date} ${time.time}`} /></div></div>
       <div className="night-rows">
         {objects.slice(0, 3).map(object => {
           const interval = timeAboveHorizon(object, location)
@@ -28,18 +30,31 @@ export function Tonight({ offset, location, weather, selected, onPick, onFind, o
   </div>
 }
 
-export function WeatherDetails({ location, weather, onRetry }: { location: number; weather: Weather; onRetry: () => void }) {
+export function WeatherDetails({ locationLabel, weather, conditions, report, offset, onRetry }: {
+  locationLabel: string; weather: Weather; conditions: WeatherConditions | null; report: WeatherReport | null; offset: number; onRetry: () => void;
+}) {
+  const time = demoTime(offset)
+  const value = (number: number | null, suffix = '') => number === null ? '정보 없음' : `${Math.round(number)}${suffix}`
+  const rows: [string, string][] = conditions ? [
+    ['상태', describeWeather(conditions.weatherCode)],
+    ['기온 · 체감', `${value(conditions.temperatureC, '°')} · ${value(conditions.apparentTemperatureC, '°')}`],
+    ['구름량', value(conditions.cloudCoverPercent, '%')],
+    ['강수 확률', value(conditions.precipitationProbabilityPercent, '%')],
+    ['강수량', conditions.precipitationMm === null ? '정보 없음' : `${conditions.precipitationMm.toFixed(1)} mm`],
+    ['바람', `${windDirectionLabel(conditions.windDirectionDegrees)} ${conditions.windSpeedMs === null ? '' : `${conditions.windSpeedMs.toFixed(1)} m/s`}`.trim()],
+    ['습도', value(conditions.humidityPercent, '%')],
+  ] : []
   return <>
-    <p className="modal-copy">{locations[location].name} · {demoTime().date} {demoTime().time} KST</p>
+    <p className="modal-copy">{locationLabel} · {time.date} {time.time} KST</p>
     {weather === 'loading' ? <p className="weather-message" role="status">날씨를 불러오는 중이에요.</p> : weather === 'unavailable' ? <div className="weather-message"><p>날씨 정보를 불러오지 못했어요.</p><button className="button button-secondary" onClick={onRetry}>다시 시도</button></div> :
-      <dl className="data-rows">{[['구름량', weather === 'cloudy' ? '87%' : '18%'], ['강수 확률', weather === 'cloudy' ? '40%' : '10%'], ['바람', '북서풍 2.4 m/s'], ['습도', weather === 'cloudy' ? '81%' : '56%'], ['가시거리', weather === 'cloudy' ? '8 km' : '16 km']].map(([title,value]) => <div key={title}><dt>{title}</dt><dd>{value}</dd></div>)}</dl>}
-    <p className="modal-copy">출처: AstraMap 참고 자료. 실시간 기상 정보는 제공하지 않아요.</p>
+      <dl className="data-rows">{rows.map(([title,value]) => <div key={title}><dt>{title}</dt><dd>{value}</dd></div>)}</dl>}
+    {report && <p className="modal-copy">최근 모델 시각: {formatWeatherTime(report.current.time)} KST</p>}
+    <p className="modal-copy">날씨 출처: <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>. 예보 모델 기반 추정치이며 현장 실측과 다를 수 있어요. 날씨 조회에는 선택한 위치의 위·경도(소수점 둘째 자리까지)가 전송됩니다.</p>
   </>
 }
 
 type PickerCategory = '전체' | Exclude<Category, '전체' | '즐겨찾기'>
 const pickerCategories: PickerCategory[] = ['전체', '태양계', '별', '별자리', '심원천체']
-const homeQuickTargets = objects.filter(object => object.primary).slice(0, 5)
 
 function HomeObjectPicker({ selected, onPick, onClose }: { selected: Celestial; onPick: (object: Celestial) => void; onClose: () => void }) {
   const [query, setQuery] = useState('')
@@ -64,19 +79,20 @@ function HomeObjectPicker({ selected, onPick, onClose }: { selected: Celestial; 
   </Modal>
 }
 
-export default function Home({ location, offset, weather, layers, selected, onPick, onTime, onSky, onAr, onDetails, onWeather, onRetry }: {
-  location: number; offset: number; weather: Weather; layers: Layers; selected: Celestial; onPick: (object: Celestial) => void;
+export default function Home({ location, locationLabel, offset, weather, weatherConditions, layers, quickTargets, selected, isRecommended, onPick, onResetRecommendation, onTime, onSky, onAr, onDetails, onWeather, onRetry }: {
+  location: number; locationLabel: string; offset: number; weather: Weather; weatherConditions: WeatherConditions | null; layers: Layers; quickTargets: Celestial[]; selected: Celestial; isRecommended: boolean; onPick: (object: Celestial) => void; onResetRecommendation: () => void;
   onTime: (offset: number) => void; onSky: (object: Celestial) => void; onAr: (object: Celestial) => void; onDetails: (object: Celestial) => void; onWeather: () => void; onRetry: () => void;
 }) {
   const [pickerOpen, setPickerOpen] = useState(false)
+  const [homeChartView, setHomeChartView] = useState(homeView)
   const curr = position(selected, offset, location), time = demoTime(offset), view = outlook(selected, weather, curr.alt)
   return <>
     <section className="home-scene" aria-labelledby="home-heading">
       <img className="home-horizon" src={asset('cheongju-horizon')} alt="" />
       <div className="home-veil" />
       <div className="shell-width home-scene-content">
-        <div className="home-heading"><div className="eyebrow"><span />{locations[location].name} <i /> {time.date.split('일 ')[0]}일</div><h1 id="home-heading">오늘의 하늘</h1></div>
-        <div className="home-chart"><StarChart variant="home" view={homeView} location={location} offset={offset} selected={selected} layers={layers} onPick={onPick} /></div>
+        <div className="home-heading"><div className="eyebrow"><span />{locationLabel} <i /> {time.date.split('일 ')[0]}일</div><h1 id="home-heading">오늘의 하늘</h1></div>
+        <div className="home-chart"><StarChart variant="home" view={homeChartView} location={location} offset={offset} selected={selected} layers={layers} onPick={onPick} onView={setHomeChartView} /><div className="home-chart-tools" role="group" aria-label="천구 확대와 위치 조절"><button className="icon-button" onClick={() => setHomeChartView(current => ({ ...current, zoom: Math.min(3.5, current.zoom + .35) }))} disabled={homeChartView.zoom >= 3.5} aria-label="천구 확대" title="천구 확대"><Icon name="zoomIn" size={18} /></button><button className="icon-button" onClick={() => setHomeChartView(current => ({ ...current, zoom: Math.max(.7, current.zoom - .35) }))} disabled={homeChartView.zoom <= .7} aria-label="천구 축소" title="천구 축소"><Icon name="zoomOut" size={18} /></button><button className="icon-button" onClick={() => setHomeChartView(homeView)} disabled={homeChartView.az === homeView.az && homeChartView.alt === homeView.alt && homeChartView.zoom === homeView.zoom} aria-label="천구 원위치" title="천구 원위치"><Icon name="refresh" size={17} /></button></div></div>
         <div className="home-dial"><TimeDock offset={offset} onTime={onTime} compact /></div>
       </div>
     </section>
@@ -84,23 +100,23 @@ export default function Home({ location, offset, weather, layers, selected, onPi
       <section className="home-feature" aria-label="현재 선택한 천체">
         <div className="feature-object">
           <ObjectArt object={selected} />
-          <div className="feature-copy"><div className="home-feature-topline"><span className="feature-kicker">{selected.id === objects[0].id ? '오늘의 추천' : '선택한 천체'}</span><div className="home-feature-controls">{selected.id !== objects[0].id && <button className="text-button home-reset-target" onClick={() => onPick(objects[0])}>추천으로</button>}<button className="text-button home-pick-trigger" onClick={() => setPickerOpen(true)}><Icon name="search" size={16} />다른 천체 선택</button></div></div><h2><button onClick={() => onDetails(selected)}>{selected.name}<Icon name="chevron" size={18} /></button> <span lang="en">{selected.english}</span></h2><div className="feature-coordinates"><span><Icon name="compass" size={15} />{curr.direction}쪽 <b>{Math.round(curr.az)}°</b></span><span><Icon name="altitude" size={15} />고도 <b>{Math.round(curr.alt)}°</b></span></div><p>{view.reason}</p></div>
+          <div className="feature-copy"><div className="home-feature-topline"><span className="feature-kicker">{isRecommended ? '오늘의 추천' : '선택한 천체'}</span><div className="home-feature-controls">{!isRecommended && <button className="text-button home-reset-target" onClick={onResetRecommendation}>추천으로</button>}<button className="text-button home-pick-trigger" onClick={() => setPickerOpen(true)}><Icon name="search" size={16} />다른 천체 선택</button></div></div><h2><button onClick={() => onDetails(selected)}>{selected.name}<Icon name="chevron" size={18} /></button> <span lang="en">{selected.english}</span></h2><div className="feature-coordinates"><span><Icon name="compass" size={15} />{curr.direction}쪽 <b>{Math.round(curr.az)}°</b></span><span><Icon name="altitude" size={15} />고도 <b>{Math.round(curr.alt)}°</b></span></div><p>{view.reason}</p></div>
         </div>
         <div className="feature-actions"><div className="home-buttons"><button className="button button-primary" onClick={() => onSky(selected)}><Icon name="target" size={19} />하늘에서 찾기</button><button className="button button-secondary" onClick={() => onAr(selected)}><Icon name="camera" size={18} />카메라 AR</button></div>
           <div className="home-weather">
-            <button className="weather-link" onClick={onWeather}><Icon name="cloud" size={19} /><span>{weather === 'unavailable' ? '날씨 정보를 불러오지 못했어요' : weather === 'loading' ? '날씨 불러오는 중' : `구름 ${weather === 'cloudy' ? '87' : '18'}% · ${view.label}`}</span><Icon name="chevron" size={15} /></button>
+            <button className="weather-link" onClick={onWeather}><Icon name="cloud" size={19} /><span>{weather === 'unavailable' ? '날씨 정보를 불러오지 못했어요' : weather === 'loading' ? '날씨 불러오는 중' : `${describeWeather(weatherConditions?.weatherCode ?? null)} · 구름 ${weatherConditions?.cloudCoverPercent ?? '—'}%`}</span><Icon name="chevron" size={15} /></button>
             {weather === 'unavailable' && <button className="text-button retry" onClick={onRetry}>다시 시도</button>}
           </div>
-          {(weather === 'cloudy' || curr.alt <= 0) && <button className="text-button" onClick={() => document.getElementById('home-tonight')?.scrollIntoView({ block: 'start' })}>다른 시간대 보기<Icon name="down" size={15} /></button>}
+          {(weather === 'cloudy' || curr.alt <= 0) && <button className="text-button" onClick={() => document.getElementById('home-tonight')?.scrollIntoView({ block: 'start', behavior: 'smooth' })}>다른 시간대 보기<Icon name="down" size={15} /></button>}
         </div>
       </section>
       <div className="home-lower">
         <section className="home-tonight" id="home-tonight" aria-labelledby="tonight-heading"><div className="section-heading"><h2 id="tonight-heading">오늘 밤</h2><span className="quiet">관측 시간표</span></div><Tonight offset={offset} location={location} weather={weather} selected={selected} onPick={onPick} onFind={onSky} onTime={onTime} /></section>
-        <section aria-labelledby="recommended-heading"><div className="section-heading"><h2 id="recommended-heading">빠른 천체 선택</h2><button className="text-button" onClick={() => setPickerOpen(true)}>전체에서 찾기<Icon name="search" size={16} /></button></div>
-          <div className="object-list">{homeQuickTargets.map(object => <button className="home-object-row" key={object.id} onClick={() => onPick(object)} aria-label={`${object.name} 선택`} aria-pressed={selected.id === object.id}><ObjectArt object={object} /><span><strong>{object.name}</strong><small lang="en">{object.english}</small></span><span className="quiet">{position(object, offset, location).direction}쪽</span><Icon name="chevron" size={16} /></button>)}</div>
+        <section aria-labelledby="recommended-heading"><div className="section-heading home-recommendation-heading"><div className="home-recommendation-heading-copy"><h2 id="recommended-heading">지금 보기 좋은 천체</h2><span className="quiet">현재 고도·밝기·관측 조건순</span></div><button className="text-button" onClick={() => setPickerOpen(true)}>전체에서 찾기<Icon name="search" size={16} /></button></div>
+          <div className="object-list">{quickTargets.map(object => <button className="home-object-row" key={object.id} onClick={() => onPick(object)} aria-label={`${object.name} 선택`} aria-pressed={selected.id === object.id}><ObjectArt object={object} /><span><strong>{object.name}</strong><small lang="en">{object.english}</small></span><span className="quiet">{position(object, offset, location).direction}쪽</span><Icon name="chevron" size={16} /></button>)}{quickTargets.length === 0 && <p className="quiet">현재 지평선 위에 추천할 주요 천체가 없어요.</p>}</div>
         </section>
       </div>
-      <p className="demo-note">천체 위치와 날씨는 관측 계획을 위한 참고 정보이며, 실시간 관측값이 아니에요.</p>
+      <p className="demo-note">날씨 출처: Open-Meteo · 예보 모델 기반 참고 정보이며 실제 관측과 다를 수 있어요.</p>
     </div>
     {pickerOpen && <HomeObjectPicker selected={selected} onPick={onPick} onClose={() => setPickerOpen(false)} />}
   </>

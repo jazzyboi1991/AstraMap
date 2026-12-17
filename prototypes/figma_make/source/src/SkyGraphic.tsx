@@ -14,6 +14,20 @@ type CameraPoint = Point & { depth: number }
 const chartPoint = (az: number, alt: number, view: View): Point => ({ x: 50 + angleDelta(az, view.az) * view.zoom / 1.52, y: 50 + (view.alt - alt) * view.zoom / .93 })
 const onstage = ({ x, y }: Point) => x > 5 && x < 95 && y > 8 && y < 89
 const polygon = (pts: Point[]) => pts.map(p => `${p.x},${p.y}`).join(' ')
+const trailSegments = (points: Point[]) => {
+  const segments: Point[][] = []
+  let segment: Point[] = []
+  for (const point of points) {
+    const previous = segment[segment.length - 1]
+    if (previous && Math.abs(point.x - previous.x) > 60) {
+      if (segment.length > 1) segments.push(segment)
+      segment = []
+    }
+    segment.push(point)
+  }
+  if (segment.length > 1) segments.push(segment)
+  return segments.map(polygon)
+}
 const constellationCatalog = objects.filter(object => object.regionCenter)
 const magLimit = { city: 2.8, suburb: 4.3, dark: 5.6 }
 const pointLimit = { city: 130, suburb: 300, dark: 600 }
@@ -90,6 +104,15 @@ export function StarChart({ variant, view, offset, location, selected, layers, o
   const trace = selected && variant === 'home' ? [-90, -60, -30, 0, 30, 60, 90, 120, 150].map(t => {
     const p = position(selected, t, location); return chartPoint(p.az, p.alt, view)
   }) : []
+  const trailPositions = useMemo(() => selected && variant === 'map'
+    ? Array.from({ length: 13 }, (_, index) => {
+      const minutes = (index - 6) * 30
+      return { minutes, ...position(selected, offset + minutes, location) }
+    })
+    : [], [selected, variant, offset, location, minuteKey, observerKey])
+  const mapTrail = trailPositions.map(sample => ({ minutes: sample.minutes, point: chartPoint(sample.az, sample.alt, view) }))
+  const pastTrail = mapTrail.length ? trailSegments(mapTrail.slice(0, 7).map(sample => sample.point)) : []
+  const futureTrail = mapTrail.length ? trailSegments(mapTrail.slice(6).map(sample => sample.point)) : []
   const key = (event: KeyboardEvent<HTMLDivElement>) => {
     if (!onView || event.target !== event.currentTarget) return
     const next: Record<string, View> = {
@@ -99,7 +122,7 @@ export function StarChart({ variant, view, offset, location, selected, layers, o
     }
     if (next[event.key]) { event.preventDefault(); onView(next[event.key]) }
   }
-  return <div className={`stellar-field field-${variant}`} role="region" aria-label={variant === 'home' ? '오늘 밤의 천체' : '이동 가능한 하늘 지도'} tabIndex={onView ? 0 : undefined} {...gesture} onKeyDown={key}>
+  return <div className={`stellar-field field-${variant}`} role="region" aria-label={variant === 'home' ? '드래그하거나 방향키를 눌러 360도 둘러보는 오늘 밤의 천체' : '이동 가능한 하늘 지도'} tabIndex={onView ? 0 : undefined} {...gesture} onKeyDown={key}>
     <svg className="chart-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
       <path d="M-3 85 Q50 67 103 85 M-3 66 Q50 48 103 66 M-3 43 Q50 28 103 43" className="chart-grid" />
       <path d="M18 -4 Q27 41 21 89 M50 -4 V89 M82 -4 Q73 41 79 89" className="chart-grid chart-meridians" />
@@ -109,6 +132,9 @@ export function StarChart({ variant, view, offset, location, selected, layers, o
         return <line key={`${code}-${index}`} x1={pa.x} x2={pb.x} y1={pa.y} y2={pb.y} className="chart-constellation" />
       })}
       {trace.length > 0 && <polyline points={polygon(trace)} className="chart-trace" />}
+      {pastTrail.map((points, index) => <polyline key={`past-${index}`} points={points} className="chart-trail chart-trail-past" />)}
+      {futureTrail.map((points, index) => <polyline key={`future-${index}`} points={points} className="chart-trail chart-trail-future" />)}
+      {mapTrail[6] && <circle cx={mapTrail[6].point.x} cy={mapTrail[6].point.y} r="1.35" className="chart-trail-now" />}
     </svg>
     {plotted.map((p, i) => onstage(p) && <i key={i} className="field-star" style={{ left: `${p.x}%`, top: `${p.y}%`, opacity: p.alpha, width: p.size, height: p.size }} />)}
     {constellationCodesFor(selected, variant).map(code => {
@@ -178,8 +204,8 @@ export function Dome({ offset, location, selected, layers, orientationAz, onFocu
   </div>
 }
 
-export function CameraScene({ selected, offset, location, heading, correction, path, layers, onHeading, onPick }: {
-  selected: Celestial | null; offset: number; location: number; heading: CameraView | null; correction: Correction; path: boolean; layers: Layers;
+export function CameraScene({ selected, showTarget = true, offset, location, heading, correction, path, layers, onHeading, onPick }: {
+  selected: Celestial | null; showTarget?: boolean; offset: number; location: number; heading: CameraView | null; correction: Correction; path: boolean; layers: Layers;
   onHeading: (view: CameraView) => void; onPick: (object: Celestial) => void;
 }) {
   const sceneRef = useRef<HTMLDivElement>(null)
@@ -232,10 +258,13 @@ export function CameraScene({ selected, offset, location, heading, correction, p
     }
   }
   const projected = project(current.az, current.alt)
-  const outside = Boolean(selected && selected.id !== 'sun' && current.alt > 0 && (projected.depth <= 0 || !onstage(projected)))
+  const outside = Boolean(showTarget && selected && selected.id !== 'sun' && current.alt > 0 && (projected.depth <= 0 || !onstage(projected)))
   const horizontal = projected.x > 80 || projected.x < 20
   const cue = horizontal ? (projected.x > 80 ? '오른쪽' : '왼쪽') : (projected.y < 50 ? '위쪽' : '아래쪽')
-  const trace = path && selected && selected.id !== 'sun' ? Array.from({ length: 13 }, (_, i) => i * 15).map(t => { const p = position(selected, t, location); return { ...project(p.az, p.alt), t, alt: p.alt } }).filter(p => p.alt > 0 && p.depth > 0) : []
+  const trace = path && selected && selected.id !== 'sun' ? Array.from({ length: 25 }, (_, i) => i * 15 - 180).map(delta => {
+    const t = offset + delta, p = position(selected, t, location)
+    return { ...project(p.az, p.alt), t, delta, alt: p.alt }
+  }).filter(p => p.alt > 0 && p.depth > 0) : []
   const minuteKey = Math.floor(Date.now() / 60_000)
   const observerKey = observerLocationKey()
   const frame = useMemo(() => chartFrame(offset, location), [offset, location, minuteKey, observerKey])
@@ -250,15 +279,15 @@ export function CameraScene({ selected, offset, location, heading, correction, p
       const pa = project(a.az, a.alt), pb = project(b.az, b.alt)
       if (pa.depth <= 0 || pb.depth <= 0 || Math.abs(angleDelta(a.az, b.az)) > 40 || (pa.x < -10 && pb.x < -10) || (pa.x > 110 && pb.x > 110)) return null
       return <line key={`${code}-${index}`} x1={pa.x} x2={pb.x} y1={pa.y} y2={pb.y} className="chart-constellation" />
-    })}{selectedConstellation && projected.depth > 0 && onstage(projected) && <text x={projected.x} y={projected.y - 3}>{selectedConstellation.name}</text>}</svg>}
-    {trace.length > 1 && <><svg className="ar-path" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points={polygon(trace)} /></svg>{trace.filter(p => p.t % 60 === 0 && onstage(p) && p.t !== offset).map(pt => <span className={`ar-trace-point ${pt.t === 0 ? 'ar-origin' : ''}`} data-side={pt.x > 82 ? 'left' : 'right'} key={pt.t} style={{ left: `${pt.x}%`, top: `${pt.y}%` }}><i /><span>{demoTime(pt.t).time}{pt.t === 0 ? ' · 지금' : ''}</span></span>)}</>}
+    })}{showTarget && selectedConstellation && projected.depth > 0 && onstage(projected) && <text x={projected.x} y={projected.y - 3}>{selectedConstellation.name}</text>}</svg>}
+    {trace.length > 1 && <><svg className="ar-path" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points={polygon(trace)} /></svg>{trace.filter(p => p.delta % 60 === 0 && onstage(p)).map(pt => <span className={`ar-trace-point ${pt.delta === 0 ? 'ar-origin' : ''}`} data-side={pt.x > 82 ? 'left' : 'right'} key={pt.t} style={{ left: `${pt.x}%`, top: `${pt.y}%` }}><i /><span>{demoTime(pt.t).time}{pt.delta === 0 ? ' · 선택' : ''}</span></span>)}</>}
     {skyObjectsFor(selected, true).map(object => {
       const p = position(object, offset, location), point = project(p.az, p.alt)
-      return p.alt > 0 && point.depth > 0 && onstage(point) && <Marker object={object} point={point} key={object.id} active={object.id === selected?.id} camera onClick={() => onPick(object)} />
+      return p.alt > 0 && point.depth > 0 && onstage(point) && (showTarget || object.id !== selected?.id) && <Marker object={object} point={point} key={object.id} active={showTarget && object.id === selected?.id} camera onClick={() => onPick(object)} />
     })}
     {selected?.id === 'sun' && <div className="ar-below"><Icon name="info" size={18} />태양은 안전을 위해 AR 표식을 표시하지 않아요</div>}
     {outside && <button className="offscreen-cue" data-down={cue === '아래쪽' ? true : undefined} onClick={() => onHeading({ ...camera, az: wrap(current.az + 12), alt: clamp(current.alt + 4, 4, 83) })}><Icon name={cue === '오른쪽' ? 'arrow' : cue === '왼쪽' ? 'back' : 'up'} size={20} /><span><strong>{target.name}은 {cue}에 있어요</strong><small>눌러서 방향 맞추기</small></span></button>}
-    {selected && current.alt <= 0 && <div className="ar-below"><Icon name="info" size={18} />{target.name}은 지평선 아래에 있어요</div>}
+    {showTarget && selected && current.alt <= 0 && <div className="ar-below"><Icon name="info" size={18} />{target.name}은 지평선 아래에 있어요</div>}
     <span className="camera-caption">{offset === 0 ? '기준 시각의 위치' : `${demoTime(offset).time} · 이동 미리 보기`}</span>
   </div>
 }

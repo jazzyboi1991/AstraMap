@@ -8,7 +8,7 @@ import type { IconName } from './icons'
 import type { Correction } from './SkyGraphic'
 import type { CameraPermission } from './Sky'
 
-export type Panel = 'location' | 'calibration' | 'layers' | 'weather' | 'weather-state' | 'about' | 'tonight' | 'expected' | null
+export type Panel = 'location' | 'calibration' | 'layers' | 'weather' | 'about' | 'tonight' | 'expected' | null
 
 function SettingRow({ title, sub, icon, onClick, checked }: { title: string; sub: string; icon: IconName; onClick: () => void; checked?: boolean }) {
   return <button className="setting-row" role={checked === undefined ? undefined : 'switch'} aria-checked={checked} aria-label={checked === undefined ? undefined : title} onClick={onClick}><Icon name={icon} size={19} /><span><strong>{title}</strong><small>{sub}</small></span>{checked === undefined ? <Icon name="chevron" size={17} /> : <span className="switch-track"><i /></span>}</button>
@@ -55,7 +55,7 @@ export default function Settings({ location, locationEnabled, camera, notificati
       <section><h2>관측 위치</h2><div><SettingRow title="지역 직접 선택" sub={locations[location].name} icon="pin" onClick={() => onPanel('location')} /><SettingRow title="위치 권한" sub={locationEnabled ? '허용됨' : '꺼짐 · 직접 선택한 위치 사용'} icon="shield" checked={locationEnabled} onClick={onLocationPermission} /></div></section>
       <section><h2>카메라와 방향</h2><div><SettingRow title="카메라 권한" sub={camera === 'prompt' ? 'AR을 처음 열 때 요청해요' : camera === 'granted' ? '허용됨' : '거부됨 · 지도는 계속 이용 가능'} icon="camera" checked={camera === 'granted'} onClick={onCameraPermission} /><SettingRow title="방향 보정" sub="천체 표식의 위치 조정" icon="target" onClick={() => onPanel('calibration')} /><SettingRow title="표시 항목" sub="별 표시량과 별자리 선" icon="layers" onClick={() => onPanel('layers')} /></div></section>
       <section><h2>알림</h2><div><SettingRow title="관측 알림" sub={notifications ? '켜짐 · 기기 알림은 전송되지 않아요' : '꺼짐'} icon="bell" checked={notifications} onClick={onNotifications} /></div></section>
-      <section><h2>데이터와 앱</h2><div><SettingRow title="날씨 정보 및 출처" sub="기준 시각, 구름량, 강수 확률" icon="cloud" onClick={() => onPanel('weather')} /><SettingRow title="날씨 표시 설정" sub="관측 화면에 표시할 날씨 선택" icon="layers" onClick={() => onPanel('weather-state')} /><SettingRow title="AstraMap 정보" sub="앱 소개 및 관측 정보 안내" icon="info" onClick={() => onPanel('about')} /></div></section>
+      <section><h2>데이터와 앱</h2><div><SettingRow title="날씨 정보 및 출처" sub="기준 시각, 구름량, 강수 확률" icon="cloud" onClick={() => onPanel('weather')} /><SettingRow title="AstraMap 정보" sub="앱 소개 및 관측 정보 안내" icon="info" onClick={() => onPanel('about')} /></div></section>
     </div>
     <p className="demo-note">앱에서 바꾼 설정은 기기의 시스템 권한에 영향을 주지 않아요.</p>
   </div>

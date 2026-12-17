@@ -32,7 +32,7 @@ export default function Catalog({ query, onQuery, category, onCategory, favorite
   onFavorite: (object: Celestial) => void; offset: number; location: number; weather: Weather; onDetails: (object: Celestial) => void;
 }) {
   const [visibleCount, setVisibleCount] = useState(60)
-  const [sort, setSort] = useState<CatalogSort>('recommended')
+  const [sort, setSort] = useState<CatalogSort>('category')
   useEffect(() => setVisibleCount(60), [query, category, sort])
   const filtered = useMemo(() => objects.filter(o => matchesObject(o, query) && (category === '전체' || category === o.category || category === '즐겨찾기' && favorites.includes(o.id))), [query, category, favorites])
   const sorted = useMemo(() => sort === 'recommended' ? filtered : sortObjects(filtered, sort), [filtered, sort])
@@ -41,7 +41,7 @@ export default function Catalog({ query, onQuery, category, onCategory, favorite
     <PageHeading title="천체 도감" description="별과 행성, 그 너머의 천체를 찾아보세요." />
     <SearchBox value={query} onChange={onQuery} label="한글, 영문, 번호 검색" />
     <div className="filters" role="group" aria-label="천체 분류">{categories.map(item => <button key={item} aria-pressed={item === category} onClick={() => onCategory(item)}>{item}</button>)}</div>
-    <div className="catalog-heading"><span role="status">천체 {filtered.length}개 <small>· 관측 전망 {demoTime(offset).time}</small></span><label className="catalog-sort"><span>정렬</span><select value={sort} onChange={event => setSort(event.target.value as CatalogSort)} aria-label="천체 정렬 기준"><option value="recommended">추천순</option><option value="name">가나다순</option><option value="magnitude">겉보기 밝기순</option><option value="category">분류순</option></select></label></div>
+    <div className="catalog-heading"><span role="status">천체 {filtered.length}개 <small>· 관측 전망 {demoTime(offset).time}</small></span><label className="catalog-sort"><span>정렬</span><select value={sort} onChange={event => setSort(event.target.value as CatalogSort)} aria-label="천체 정렬 기준"><option value="category">분류순</option><option value="recommended">추천순</option><option value="name">가나다순</option><option value="magnitude">겉보기 밝기순</option></select></label></div>
     {sort === 'magnitude' && <p className="catalog-sort-note">작은 등급 숫자부터 표시해요. 심원천체는 총등급 기준이라 도심 육안 관측성과 다를 수 있어요.</p>}
     {filtered.length ? <><div className="catalog-list">{visible.map(object => {
       const p = position(object, offset, location), forecast = outlook(object, weather, p.alt)
@@ -95,6 +95,6 @@ export function Detail({ object, offset, location, weather, favorite, onFavorite
         {object.id === 'sun' ? <p className="detail-forecast" role="note">태양을 맨눈이나 일반 광학기기로 직접 보지 마세요. 이 도감은 태양 관측용으로 설계된 필터를 대신하지 않습니다.</p> : <div className="detail-actions"><button className="button button-primary" onClick={onSky}><Icon name="globe" size={18} />하늘 지도에서 보기</button><button className="button button-secondary" onClick={onAr}><Icon name="camera" size={18} />AR로 찾기</button></div>}
       </section>
     </div>
-    <section className="detail-more"><h2>{object.name} 알아보기</h2><p>{object.description}</p><details><summary>자세히<Icon name="down" size={17} /></summary><dl className="data-rows">{object.facts.map(([title, val]) => <div key={title}><dt>{title}</dt><dd>{val}</dd></div>)}</dl></details></section>
+    <section className="detail-more"><h2>{object.name} 알아보기</h2><p>{object.description}</p><details><summary>자세히<Icon name="down" size={17} /></summary><dl className="data-rows">{object.facts.map(([title, val]) => <div className={/(출처|자료)/.test(title) ? 'source-row' : undefined} key={title}><dt>{title}</dt><dd>{val}</dd></div>)}</dl></details></section>
   </div>
 }

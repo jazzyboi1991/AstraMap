@@ -31,11 +31,13 @@
   --header-gap: 0px;
   --nav-height: 65px;
   --numbers: 'Manrope', 'Noto Sans KR', sans-serif;
+  --motion-standard: cubic-bezier(.22, .61, .36, 1);
+  --motion-emphasized: cubic-bezier(.16, 1, .3, 1);
 }
 
 @layer base {
-  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
-  body { background: var(--bg); color: var(--text); font: 400 15px/1.6 'Noto Sans KR', sans-serif; }
+  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; -webkit-overflow-scrolling: touch; overscroll-behavior-y: auto; }
+  body { background: var(--bg); color: var(--text); font: 400 15px/1.6 'Noto Sans KR', sans-serif; word-break: keep-all; overflow-wrap: normal; }
   button, summary { cursor: pointer; }
   button:disabled { cursor: default; }
   :where(a, button, input, summary, [tabindex]):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -94,8 +96,18 @@ button:disabled { opacity: .52; }
 .page-heading p, .detail-heading p { margin-top: 7px; color: var(--muted); }
 .section-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 47px; }
 .section-heading h2, .detail-more h2 { font-size: 21px; font-weight: 700; letter-spacing: -.043em; line-height: 1.3; }
+.home-recommendation-heading { justify-content: flex-start; gap: 5px; }
+.home-recommendation-heading-copy { display: flex; align-items: baseline; gap: 6px; min-width: 0; white-space: nowrap; }
+.home-recommendation-heading-copy h2 { font-size: 15px; letter-spacing: -.035em; }
+.home-recommendation-heading-copy .quiet { font-size: 9px; white-space: nowrap; }
+.home-recommendation-heading > .text-button { gap: 4px; min-height: 40px; margin-left: auto; padding-inline: 2px; font-size: 11px; }
+.home-recommendation-heading > .text-button svg { width: 14px; height: 14px; }
 .object-art { display: block; aspect-ratio: 1; object-fit: contain; mix-blend-mode: screen; pointer-events: none; }
 .object-art-placeholder { display: grid; place-items: center; color: var(--muted); }
+.object-art-constellation { display: grid; place-items: center; overflow: hidden; }
+.object-art-constellation .detail-constellation { width: 100%; height: 100%; }
+.object-art-generated { display: grid; place-items: center; }
+.object-art-generated svg { width: 100%; height: 100%; }
 .feature-kicker { color: var(--accent); font-size: 12px; font-weight: 650; letter-spacing: .03em; }
 
 /* The horizon and time dial share one surface on the home screen. */
@@ -110,14 +122,21 @@ button:disabled { opacity: .52; }
 .eyebrow i { width: 12px; height: 1px; background: #7d8ca9; }
 .home-heading h1 { margin-top: 6px; font-size: clamp(35px, 4.6vw, 54px); font-weight: 700; letter-spacing: -.061em; line-height: 1.2; }
 .home-chart { position: absolute; inset: 0 0 100px; }
+.home-chart-tools { position: absolute; z-index: 4; top: 27%; right: 7px; display: grid; gap: 6px; }
+.map-chart-tools { position: absolute; z-index: 4; top: 50%; right: 10px; display: grid; gap: 6px; transform: translateY(-50%); }
+.home-chart-tools .icon-button, .map-chart-tools .icon-button { width: 40px; min-height: 40px; border: 1px solid #71809a; border-radius: 50%; background: #111b2bed; color: var(--text); box-shadow: 0 3px 12px #0005; }
+.home-chart-tools .icon-button:hover:not(:disabled), .map-chart-tools .icon-button:hover:not(:disabled) { background: #26334b; color: var(--accent); }
+.home-chart-tools .icon-button:disabled, .map-chart-tools .icon-button:disabled { opacity: .4; }
 .home-dial { position: absolute; inset: auto 0 0; margin-inline: auto; width: min(100%, 640px); }
 .home-content { position: relative; }
 .home-feature { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(310px, 1fr); gap: 23px; align-items: center; padding-block: 20px 23px; border-bottom: 1px solid var(--line); }
 .feature-object { display: flex; align-items: center; gap: clamp(12px, 2vw, 24px); }
 .feature-object > .object-art { width: clamp(67px, 9vw, 108px); flex: none; }
-.home-feature-topline { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.home-feature-controls { display: flex; align-items: center; gap: 2px; }
+.feature-copy { flex: 1; min-width: 0; }
+.home-feature-topline { display: flex; align-items: center; gap: 8px; width: 100%; }
+.home-feature-controls { display: flex; align-items: center; gap: 2px; margin-left: auto; flex: none; }
 .home-pick-trigger, .home-reset-target { min-height: 36px; padding-inline: 6px; color: var(--accent); font-size: 12px; white-space: nowrap; }
+.home-pick-trigger { margin-left: auto; }
 .home-pick-trigger svg { flex: none; }
 .feature-copy h2 { display: flex; flex-wrap: wrap; gap: 0 9px; align-items: baseline; line-height: 1.19; }
 .feature-copy h2 button { min-height: 48px; display: inline-flex; align-items: center; gap: 2px; font-size: clamp(27px, 4vw, 39px); font-weight: 700; letter-spacing: -.057em; text-align: left; }
@@ -155,6 +174,8 @@ button:disabled { opacity: .52; }
 
 /* The celestial field uses the same labels and markers in all viewing modes. */
 .stellar-field { position: relative; width: 100%; height: 100%; overflow: hidden; isolation: isolate; }
+.field-home { touch-action: none; cursor: grab; }
+.field-home:active { cursor: grabbing; }
 .field-map { touch-action: none; }
 .chart-lines, .ar-path, .ar-constellation { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; pointer-events: none; }
 .chart-lines :is(path,line,polyline), .ar-path polyline, .chart-constellation { fill: none; vector-effect: non-scaling-stroke; }
@@ -162,12 +183,23 @@ button:disabled { opacity: .52; }
 .chart-meridians { stroke-dasharray: 2 6; }
 .chart-constellation { stroke: #99b0d594; stroke-width: .85; }
 .chart-trace { stroke: #efd7a58a; stroke-width: 1; stroke-dasharray: 2 5; }
+.chart-trail { fill: none; vector-effect: non-scaling-stroke; stroke-width: 1.6; }
+.chart-trail-past { stroke: #9aafd3; opacity: .82; }
+.chart-trail-future { stroke: #efd7a5; stroke-dasharray: 3 3; opacity: .9; }
+.chart-trail-now { fill: #fff0c7; stroke: #0c1422; stroke-width: .6; vector-effect: non-scaling-stroke; }
+.chart-trail-legend { position: absolute; z-index: 3; left: 12px; bottom: 25px; display: flex; align-items: center; gap: 8px; padding: 4px 7px; border: 1px solid #7383a050; border-radius: 6px; background: #0c1422d9; color: #d9e3f4; font-size: 10px; }
+.chart-trail-legend span::before { content: ''; display: inline-block; width: 12px; margin-right: 4px; border-top: 2px solid; vertical-align: middle; }
+.chart-trail-legend .chart-trail-key-past::before { border-color: #9aafd3; }
+.chart-trail-legend .chart-trail-key-now::before { width: 7px; height: 7px; border: 0; border-radius: 50%; background: #fff0c7; }
+.chart-trail-legend .chart-trail-key-future::before { border-top: 2px dashed #efd7a5; }
+.chart-trail-legend small { color: var(--quiet); font-size: 9px; }
 .field-star { position: absolute; border-radius: 50%; background: #dce7ff; transform: translate(-50%, -50%); pointer-events: none; }
 .constellation-star { width: 2.7px; height: 2.7px; }
 .constellation-name { position: absolute; transform: translate(-50%, 0); color: #b1bed6; font-size: 11px; white-space: nowrap; pointer-events: none; }
 .chart-directions { display: flex; justify-content: space-between; position: absolute; inset: auto 12px 7px; color: #becee9; font-size: 11px; letter-spacing: .06em; pointer-events: none; }
 .chart-directions b { color: #dfe8f8; font: 600 11px var(--numbers); }
 .celestial-marker { position: absolute; z-index: 1; width: 48px; height: 48px; transform: translate(-50%, -50%); display: grid; place-items: center; color: #e6ecfa; border-radius: 50%; }
+.celestial-marker { transition: left 240ms var(--motion-standard), top 240ms var(--motion-standard), color 180ms var(--motion-standard); }
 .marker-ring { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid transparent; border-radius: 50%; pointer-events: none; }
 .marker-dot { width: 5px; height: 5px; background: currentColor; border-radius: 50%; }
 .marker-moon:not([aria-pressed='true']) .marker-dot { width: 13px; height: 13px; background: #d5dce9; border: 1px solid #d9e0f09e; box-shadow: inset 4px -1px #8894ad; }
@@ -242,6 +274,7 @@ button:disabled { opacity: .52; }
 .viewport-top > span { color: #c8d4eb; font-size: 12px; }
 .scene-button { pointer-events: auto; font-size: 13px; color: var(--text); min-width: 48px; padding-inline: 9px; background: #111b2bed; border: 1px solid #475572; }
 .scene-button:hover { background: #21304d; }
+.scene-button.is-active { color: var(--accent); border-color: #bda574; }
 .recenter { position: absolute; z-index: 3; bottom: 24px; right: 10px; }
 .dome-scene { display: grid; place-items: center; background: #0d1629; }
 .dome { width: min(430px, 92%, calc(100% - 30px)); aspect-ratio: 1; position: relative; }
@@ -285,6 +318,9 @@ button:disabled { opacity: .52; }
 .ar-tools { display: flex; justify-content: space-between; gap: 7px; border-bottom: 1px solid var(--line); padding-inline: 9px; }
 .ar-tools button[aria-pressed='false'] { color: var(--muted); }
 .ar-tools button[aria-pressed='true'] { text-decoration: underline; text-underline-offset: 4px; }
+.button, .text-button, .icon-button, .scene-button, .mode-switch button, .filters button, .setting-row, .choice, .catalog-object, .home-object-row { transition: color 180ms var(--motion-standard), background-color 180ms var(--motion-standard), border-color 180ms var(--motion-standard), opacity 180ms var(--motion-standard), transform 240ms var(--motion-emphasized); }
+.marker-ring, .marker-dot, .marker-label { transition: border-color 180ms var(--motion-standard), width 240ms var(--motion-emphasized), height 240ms var(--motion-emphasized), opacity 180ms var(--motion-standard); }
+.dome > svg { transition: transform 320ms var(--motion-emphasized); }
 .sky-summary { border-top: 1px solid var(--line); }
 .sky-summary-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--quiet); font-size: 12px; }
 .sky-picked { display: flex; align-items: center; gap: 10px; }
@@ -321,7 +357,7 @@ button:disabled { opacity: .52; }
 .catalog-row { display: flex; align-items: center; border-bottom: 1px solid var(--line); }
 .catalog-object { min-width: 0; flex: 1; display: grid; grid-template-columns: auto minmax(0,1fr) minmax(70px,auto); gap: 9px; align-items: center; text-align: left; padding-block: 8px; min-height: 72px; }
 .catalog-object .object-art { width: 55px; }
-.catalog-name, .catalog-outlook { display: grid; gap: 3px; word-break: keep-all; overflow-wrap: anywhere; }
+.catalog-name, .catalog-outlook { display: grid; gap: 3px; word-break: keep-all; }
 .catalog-name strong { font-size: 16px; font-weight: 700; letter-spacing: -.03em; line-height: 1.35; }
 .catalog-name small, .catalog-outlook small { font: 550 12px var(--numbers); color: var(--muted); }
 .catalog-outlook { width: min(100%, 124px); text-align: right; }
@@ -331,7 +367,7 @@ button:disabled { opacity: .52; }
 .empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 225px; padding: 20px 15px; text-align: center; }
 .empty-state > svg { color: var(--accent); }
 .empty-state h3 { font-size: 19px; font-weight: 700; letter-spacing: -.033em; }
-.empty-state p { max-width: 34ch; word-break: keep-all; overflow-wrap: anywhere; color: var(--muted); font-size: 14px; }
+.empty-state p { max-width: 34ch; word-break: keep-all; color: var(--muted); font-size: 14px; }
 .empty-state .button { min-width: min(218px, 100%); }
 
 .detail-page { padding-top: 12px; }
@@ -350,8 +386,11 @@ button:disabled { opacity: .52; }
 .detail-forecast p, .detail-more p { margin-top: 5px; color: var(--muted); word-break: keep-all; }
 .data-rows { margin-block: 12px; border-top: 1px solid var(--line); }
 .data-rows div { display: grid; grid-template-columns: 1fr minmax(0,1fr); gap: 7px; min-height: 41px; align-items: center; border-bottom: 1px solid var(--line); font-size: 14px; }
+.data-rows dt, .data-rows dd { min-width: 0; max-width: 100%; }
 .data-rows dt { color: var(--muted); }
 .data-rows dd { font: 650 14px var(--numbers); text-align: right; word-break: keep-all; }
+.data-rows .source-row { grid-template-columns: minmax(0,1fr); align-items: start; gap: 2px; padding-block: 9px; }
+.data-rows .source-row dd { text-align: left; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; word-break: normal; }
 .detail-actions { display: grid; gap: 7px; grid-template-columns: 1.25fr 1fr; margin-top: 12px; }
 .detail-more { margin-top: 25px; max-width: 690px; }
 .detail-more details { margin-top: 12px; border-block: 1px solid var(--line); }
@@ -460,6 +499,11 @@ button:disabled { opacity: .52; }
   .feature-actions { width: 100%; justify-self: start; }
   .home-weather { margin-top: 1px; }
   .home-lower { grid-template-columns: minmax(0,1fr); gap: 17px; margin-top: 12px; }
+  .home-recommendation-heading { gap: 3px; }
+  .home-recommendation-heading-copy { gap: 5px; }
+  .home-recommendation-heading-copy h2 { font-size: 14px; }
+  .home-recommendation-heading-copy .quiet { font-size: 8px; }
+  .home-recommendation-heading > .text-button { font-size: 10px; }
   .home-tonight { scroll-margin-top: 12px; }
   .sky-screen { padding-top: 4px; }
   .sky-toolbar { gap: 4px; margin-bottom: 8px; }
@@ -497,4 +541,8 @@ button:disabled { opacity: .52; }
   .catalog-object .object-art { width: 37px; }
   .time-meta { font-size: 11px; }
   .time-meta strong { font-size: 19px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
