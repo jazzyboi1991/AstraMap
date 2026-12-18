@@ -12,7 +12,7 @@
       "bundleIdentifier": "com.astramap.app",
       "infoPlist": {
         "NSCameraUsageDescription": "AstraMap uses the camera to show a live sky-finding overlay.",
-        "NSLocationWhenInUseUsageDescription": "AstraMap uses your location to calculate the sky above you."
+        "NSLocationWhenInUseUsageDescription": "AstraMap은 현재 위치 기준으로 천체의 위치와 관측 조건을 계산합니다."
       }
     },
     "android": {
@@ -43,7 +43,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Allow AstraMap to calculate the sky above your location."
+          "locationWhenInUsePermission": "AstraMap은 현재 위치 기준으로 천체의 위치와 관측 조건을 계산합니다."
         }
       ],
       "expo-router"

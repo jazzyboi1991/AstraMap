@@ -4,6 +4,7 @@ import type { Category, Celestial, Weather } from './astronomy'
 import { EmptyState, ObjectArt, PageHeading, Ruler, SearchBox } from './components'
 import Icon from './icons'
 import { ConstellationArt } from './SkyGraphic'
+import { sortByObservability } from './recommendation'
 
 type CatalogSort = 'recommended' | 'name' | 'magnitude' | 'category'
 const originalOrder = new Map(objects.map((object, index) => [object.id, index]))
@@ -35,13 +36,16 @@ export default function Catalog({ query, onQuery, category, onCategory, favorite
   const [sort, setSort] = useState<CatalogSort>('category')
   useEffect(() => setVisibleCount(60), [query, category, sort])
   const filtered = useMemo(() => objects.filter(o => matchesObject(o, query) && (category === '전체' || category === o.category || category === '즐겨찾기' && favorites.includes(o.id))), [query, category, favorites])
-  const sorted = useMemo(() => sort === 'recommended' ? filtered : sortObjects(filtered, sort), [filtered, sort])
+  const sorted = useMemo(() => sort === 'recommended'
+    ? sortByObservability(filtered, offset, location, weather)
+    : sortObjects(filtered, sort), [filtered, sort, offset, location, weather])
   const visible = sorted.slice(0, visibleCount)
   return <div className="shell-width page-content catalog-page">
     <PageHeading title="천체 도감" description="별과 행성, 그 너머의 천체를 찾아보세요." />
     <SearchBox value={query} onChange={onQuery} label="한글, 영문, 번호 검색" />
     <div className="filters" role="group" aria-label="천체 분류">{categories.map(item => <button key={item} aria-pressed={item === category} onClick={() => onCategory(item)}>{item}</button>)}</div>
     <div className="catalog-heading"><span role="status">천체 {filtered.length}개 <small>· 관측 전망 {demoTime(offset).time}</small></span><label className="catalog-sort"><span>정렬</span><select value={sort} onChange={event => setSort(event.target.value as CatalogSort)} aria-label="천체 정렬 기준"><option value="category">분류순</option><option value="recommended">추천순</option><option value="name">가나다순</option><option value="magnitude">겉보기 밝기순</option></select></label></div>
+    {sort === 'recommended' && <p className="catalog-sort-note">현재 고도·밝기·도심 관측 난이도로 정렬해요. 지금 관측하기 어려운 천체는 뒤에 표시해요.</p>}
     {sort === 'magnitude' && <p className="catalog-sort-note">작은 등급 숫자부터 표시해요. 심원천체는 총등급 기준이라 도심 육안 관측성과 다를 수 있어요.</p>}
     {filtered.length ? <><div className="catalog-list">{visible.map(object => {
       const p = position(object, offset, location), forecast = outlook(object, weather, p.alt)
@@ -61,7 +65,7 @@ function MoonArt({ phase, dayOffset, onDay }: { phase: NonNullable<ReturnType<ty
   return <div className="moon-art">
     <div className="moon-phase-disc"><img src={asset('moon')} alt={`${phase.name}, 달 표면의 밝은 부분 ${phase.light}%`} /><svg viewBox="0 0 100 100" aria-hidden="true"><g transform={waning ? 'translate(100 0) scale(-1 1)' : undefined}><path d={`M50 0 A50 50 0 0 0 50 100 A${terminator} 50 0 0 ${phase.light >= 50 ? 1 : 0} 50 0Z`} /></g></svg></div>
     <div className="moon-phase-title"><strong>{phase.name}</strong><span>조명 {phase.light}%</span></div>
-    <div className="moon-ruler"><div className="moon-date-row"><button className="icon-button" aria-label="이전 날짜" disabled={dayOffset <= -7} onClick={() => onDay(dayOffset - 1)}><Icon name="back" /></button><strong>{phase.dateLabel}</strong><button className="icon-button" aria-label="다음 날짜" disabled={dayOffset >= 7} onClick={() => onDay(dayOffset + 1)}><Icon name="arrow" /></button></div><Ruler value={dayOffset} onChange={onDay} min={-7} max={7} step={1} marks={phaseMarks} now={0} label="달 위상 날짜 이동" valueText={`${phase.dateLabel}, ${phase.name}, 조명 ${phase.light}%`} /></div>
+    <div className="moon-ruler"><div className="moon-date-row"><button className="icon-button" aria-label="이전 날짜" disabled={dayOffset <= -7} onClick={() => onDay(dayOffset - 1)}><Icon name="back" /></button><div className="moon-date-heading"><strong>{phase.dateLabel}</strong><button className="moon-today" aria-label="현재 날짜로 돌아가기" disabled={dayOffset === 0} onClick={() => onDay(0)}><Icon name="refresh" size={14} />오늘로</button></div><button className="icon-button" aria-label="다음 날짜" disabled={dayOffset >= 7} onClick={() => onDay(dayOffset + 1)}><Icon name="arrow" /></button></div><Ruler value={dayOffset} onChange={onDay} min={-7} max={7} step={1} marks={phaseMarks} now={0} label="달 위상 날짜 이동" valueText={`${phase.dateLabel}, ${phase.name}, 조명 ${phase.light}%`} /></div>
   </div>
 }
 

@@ -9,8 +9,8 @@ import type { WeatherConditions, WeatherReport } from './weather'
 
 const percent = (time: number) => `${(time - minTime) / (maxTime - minTime) * 100}%`
 
-export function Tonight({ offset, location, weather, selected, onPick, onFind, onTime }: {
-  offset: number; location: number; weather: Weather; selected: Celestial; onPick: (object: Celestial) => void; onFind: (object: Celestial) => void; onTime: (offset: number) => void;
+export function Tonight({ offset, location, weather, selected, quickTargets, onPick, onFind, onTime }: {
+  offset: number; location: number; weather: Weather; selected: Celestial; quickTargets: Celestial[]; onPick: (object: Celestial) => void; onFind: (object: Celestial) => void; onTime: (offset: number) => void;
 }) {
   const time = demoTime(offset), view = outlook(selected, weather, position(selected, offset, location).alt)
   return <div className="night-panel">
@@ -18,12 +18,13 @@ export function Tonight({ offset, location, weather, selected, onPick, onFind, o
     <div className="night-table">
       <div className="night-axis"><span /><div>{[minTime, -180, 0, 180, maxTime].map(mark => <span key={mark}>{demoTime(mark).time.slice(0, 2)}시</span>)}<input type="range" min={minTime} max={maxTime} step={15} value={offset} onChange={event => onTime(Number(event.target.value))} aria-label="오늘 밤 관측 시각" aria-valuetext={`${time.date} ${time.time}`} /></div></div>
       <div className="night-rows">
-        {objects.slice(0, 3).map(object => {
+        {quickTargets.slice(0, 3).map(object => {
           const interval = timeAboveHorizon(object, location)
           return <button className="night-row" key={object.id} aria-pressed={selected.id === object.id} onClick={() => onPick(object)} aria-label={`${object.name}${interval ? `, ${demoTime(interval[0]).time}부터 ${demoTime(interval[1]).time}까지 지평선 위` : ', 지평선 아래'}`}>
             <span>{object.name}</span><span className="night-track"><i className="night-midnight" style={{ left: percent(midnight) }} />{interval && <i className="night-interval" style={{ left: percent(interval[0]), right: `calc(100% - ${percent(interval[1])})` }} />}<i className="night-selected" style={{ left: percent(offset) }} /></span>
           </button>
         })}
+        {quickTargets.length === 0 && <p className="quiet night-empty">현재 조건에서 관측하기 좋은 천체가 없어요.</p>}
       </div>
     </div>
     <div className="night-footer"><div><strong>{selected.name} · {view.label}</strong><p>{view.reason}</p></div><button className="text-button" onClick={() => onFind(selected)}>찾기<Icon name="arrow" size={17} /></button></div>
@@ -80,19 +81,32 @@ function HomeObjectPicker({ selected, onPick, onClose }: { selected: Celestial; 
 }
 
 export default function Home({ location, locationLabel, offset, weather, weatherConditions, layers, quickTargets, selected, isRecommended, onPick, onResetRecommendation, onTime, onSky, onAr, onDetails, onWeather, onRetry }: {
-  location: number; locationLabel: string; offset: number; weather: Weather; weatherConditions: WeatherConditions | null; layers: Layers; quickTargets: Celestial[]; selected: Celestial; isRecommended: boolean; onPick: (object: Celestial) => void; onResetRecommendation: () => void;
+  location: number; locationLabel: string; offset: number; weather: Weather; weatherConditions: WeatherConditions | null; layers: Layers; quickTargets: Celestial[]; selected: Celestial; isRecommended: boolean; onPick: (object: Celestial | null) => void; onResetRecommendation: () => void;
   onTime: (offset: number) => void; onSky: (object: Celestial) => void; onAr: (object: Celestial) => void; onDetails: (object: Celestial) => void; onWeather: () => void; onRetry: () => void;
 }) {
   const [pickerOpen, setPickerOpen] = useState(false)
   const [homeChartView, setHomeChartView] = useState(homeView)
+  const [chartSelection, setChartSelection] = useState<Celestial | null>(null)
   const curr = position(selected, offset, location), time = demoTime(offset), view = outlook(selected, weather, curr.alt)
+  const selectObject = (object: Celestial | null) => {
+    setChartSelection(object)
+    if (!object) return
+    onPick(object)
+    const target = position(object, offset, location)
+    setHomeChartView(current => ({ ...current, az: target.az, alt: target.alt }))
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
   return <>
     <section className="home-scene" aria-labelledby="home-heading">
       <img className="home-horizon" src={asset('cheongju-horizon')} alt="" />
       <div className="home-veil" />
       <div className="shell-width home-scene-content">
         <div className="home-heading"><div className="eyebrow"><span />{locationLabel} <i /> {time.date.split('일 ')[0]}일</div><h1 id="home-heading">오늘의 하늘</h1></div>
-        <div className="home-chart"><StarChart variant="home" view={homeChartView} location={location} offset={offset} selected={selected} layers={layers} onPick={onPick} onView={setHomeChartView} /><div className="home-chart-tools" role="group" aria-label="천구 확대와 위치 조절"><button className="icon-button" onClick={() => setHomeChartView(current => ({ ...current, zoom: Math.min(3.5, current.zoom + .35) }))} disabled={homeChartView.zoom >= 3.5} aria-label="천구 확대" title="천구 확대"><Icon name="zoomIn" size={18} /></button><button className="icon-button" onClick={() => setHomeChartView(current => ({ ...current, zoom: Math.max(.7, current.zoom - .35) }))} disabled={homeChartView.zoom <= .7} aria-label="천구 축소" title="천구 축소"><Icon name="zoomOut" size={18} /></button><button className="icon-button" onClick={() => setHomeChartView(homeView)} disabled={homeChartView.az === homeView.az && homeChartView.alt === homeView.alt && homeChartView.zoom === homeView.zoom} aria-label="천구 원위치" title="천구 원위치"><Icon name="refresh" size={17} /></button></div></div>
+        <div className="home-chart">
+          <StarChart variant="home" view={homeChartView} location={location} offset={offset} selected={chartSelection} layers={layers} onPick={selectObject} onView={setHomeChartView} />
+          {chartSelection && <div className="chart-trail-legend" aria-label="천체 이동 경로 범례"><span className="chart-trail-key-past">과거</span><span className="chart-trail-key-now">현재</span><span className="chart-trail-key-future">미래</span><small>1시간 간격</small></div>}
+          <div className="home-chart-tools" role="group" aria-label="천구 확대와 위치 조절"><button className="icon-button" onClick={() => setHomeChartView(current => ({ ...current, zoom: Math.min(3.5, current.zoom + .35) }))} disabled={homeChartView.zoom >= 3.5} aria-label="천구 확대" title="천구 확대"><Icon name="zoomIn" size={18} /></button><button className="icon-button" onClick={() => setHomeChartView(current => ({ ...current, zoom: Math.max(.7, current.zoom - .35) }))} disabled={homeChartView.zoom <= .7} aria-label="천구 축소" title="천구 축소"><Icon name="zoomOut" size={18} /></button><button className="icon-button" onClick={() => setHomeChartView(homeView)} disabled={homeChartView.az === homeView.az && homeChartView.alt === homeView.alt && homeChartView.zoom === homeView.zoom} aria-label="천구 원위치" title="천구 원위치"><Icon name="refresh" size={17} /></button></div>
+        </div>
         <div className="home-dial"><TimeDock offset={offset} onTime={onTime} compact /></div>
       </div>
     </section>
@@ -100,7 +114,7 @@ export default function Home({ location, locationLabel, offset, weather, weather
       <section className="home-feature" aria-label="현재 선택한 천체">
         <div className="feature-object">
           <ObjectArt object={selected} />
-          <div className="feature-copy"><div className="home-feature-topline"><span className="feature-kicker">{isRecommended ? '오늘의 추천' : '선택한 천체'}</span><div className="home-feature-controls">{!isRecommended && <button className="text-button home-reset-target" onClick={onResetRecommendation}>추천으로</button>}<button className="text-button home-pick-trigger" onClick={() => setPickerOpen(true)}><Icon name="search" size={16} />다른 천체 선택</button></div></div><h2><button onClick={() => onDetails(selected)}>{selected.name}<Icon name="chevron" size={18} /></button> <span lang="en">{selected.english}</span></h2><div className="feature-coordinates"><span><Icon name="compass" size={15} />{curr.direction}쪽 <b>{Math.round(curr.az)}°</b></span><span><Icon name="altitude" size={15} />고도 <b>{Math.round(curr.alt)}°</b></span></div><p>{view.reason}</p></div>
+          <div className="feature-copy"><div className="home-feature-topline"><span className="feature-kicker">{isRecommended ? '오늘의 추천' : '선택한 천체'}</span><div className="home-feature-controls">{!isRecommended && <button className="text-button home-reset-target" onClick={() => { onResetRecommendation(); setChartSelection(null) }}>추천으로</button>}<button className="text-button home-pick-trigger" onClick={() => setPickerOpen(true)}><Icon name="search" size={16} />다른 천체 선택</button></div></div><h2><button onClick={() => onDetails(selected)}>{selected.name}<Icon name="chevron" size={18} /></button> <span lang="en">{selected.english}</span></h2><div className="feature-coordinates"><span><Icon name="compass" size={15} />{curr.direction}쪽 <b>{Math.round(curr.az)}°</b></span><span><Icon name="altitude" size={15} />고도 <b>{Math.round(curr.alt)}°</b></span></div><p>{view.reason}</p></div>
         </div>
         <div className="feature-actions"><div className="home-buttons"><button className="button button-primary" onClick={() => onSky(selected)}><Icon name="target" size={19} />하늘에서 찾기</button><button className="button button-secondary" onClick={() => onAr(selected)}><Icon name="camera" size={18} />카메라 AR</button></div>
           <div className="home-weather">
@@ -111,13 +125,13 @@ export default function Home({ location, locationLabel, offset, weather, weather
         </div>
       </section>
       <div className="home-lower">
-        <section className="home-tonight" id="home-tonight" aria-labelledby="tonight-heading"><div className="section-heading"><h2 id="tonight-heading">오늘 밤</h2><span className="quiet">관측 시간표</span></div><Tonight offset={offset} location={location} weather={weather} selected={selected} onPick={onPick} onFind={onSky} onTime={onTime} /></section>
+        <section className="home-tonight" id="home-tonight" aria-labelledby="tonight-heading"><div className="section-heading"><h2 id="tonight-heading">오늘 밤</h2><span className="quiet">관측 시간표</span></div><Tonight offset={offset} location={location} weather={weather} selected={selected} quickTargets={quickTargets} onPick={selectObject} onFind={onSky} onTime={onTime} /></section>
         <section aria-labelledby="recommended-heading"><div className="section-heading home-recommendation-heading"><div className="home-recommendation-heading-copy"><h2 id="recommended-heading">지금 보기 좋은 천체</h2><span className="quiet">현재 고도·밝기·관측 조건순</span></div><button className="text-button" onClick={() => setPickerOpen(true)}>전체에서 찾기<Icon name="search" size={16} /></button></div>
-          <div className="object-list">{quickTargets.map(object => <button className="home-object-row" key={object.id} onClick={() => onPick(object)} aria-label={`${object.name} 선택`} aria-pressed={selected.id === object.id}><ObjectArt object={object} /><span><strong>{object.name}</strong><small lang="en">{object.english}</small></span><span className="quiet">{position(object, offset, location).direction}쪽</span><Icon name="chevron" size={16} /></button>)}{quickTargets.length === 0 && <p className="quiet">현재 지평선 위에 추천할 주요 천체가 없어요.</p>}</div>
+          <div className="object-list">{quickTargets.map(object => <button className="home-object-row" key={object.id} onClick={() => selectObject(object)} aria-label={`${object.name} 선택`} aria-pressed={selected.id === object.id}><ObjectArt object={object} /><span><strong>{object.name}</strong><small lang="en">{object.english}</small></span><span className="quiet">{position(object, offset, location).direction}쪽</span><Icon name="chevron" size={16} /></button>)}{quickTargets.length === 0 && <p className="quiet">현재 하늘이 밝거나 관측 가능한 주요 천체가 없어요. 시각을 바꿔 확인해 보세요.</p>}</div>
         </section>
       </div>
       <p className="demo-note">날씨 출처: Open-Meteo · 예보 모델 기반 참고 정보이며 실제 관측과 다를 수 있어요.</p>
     </div>
-    {pickerOpen && <HomeObjectPicker selected={selected} onPick={onPick} onClose={() => setPickerOpen(false)} />}
+    {pickerOpen && <HomeObjectPicker selected={selected} onPick={selectObject} onClose={() => setPickerOpen(false)} />}
   </>
 }

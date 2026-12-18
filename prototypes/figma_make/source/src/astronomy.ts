@@ -334,10 +334,9 @@ export function skyObjectsFor(selected: Celestial | null, camera = false) {
 }
 
 export const locations = [
-  { name: '청주시', short: '청주', lat: 36.6424, lon: 127.4890 },
-  { name: '서울특별시', short: '서울', lat: 37.5665, lon: 126.9780 },
-  { name: '부산광역시', short: '부산', lat: 35.1796, lon: 129.0756 },
-  { name: '제주특별자치도', short: '제주', lat: 33.4996, lon: 126.5312 },
+  // Coordinates are only a safe initialization sentinel; the app gates
+  // observation screens until a live device location has arrived.
+  { name: '현재 위치', short: '현재 위치', lat: 0, lon: 0 },
 ]
 let currentObserverLocation: { latitude: number; longitude: number } | null = null
 export const setNativeObserverLocation = (location: { latitude: number; longitude: number } | null) => { currentObserverLocation = location }
@@ -498,4 +497,6 @@ export function moonPhase(date: Date, location: number) {
   const dateShort = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', month: 'long', day: 'numeric' }).format(date)
   return { phaseAngle, light, name, rise: eventTime(1), set: eventTime(-1), dateLabel, dateShort }
 }
+
+export const lunarIllumination = (offset: number) => Illumination(Body.Moon, new Date(Date.now() + offset * 60_000)).phase_fraction
 

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { DeviceMotion } from 'expo-sensors';
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import * as Location from 'expo-location';
-import { Platform, StatusBar, StyleSheet, View } from 'react-native';
+import { AppState, Linking, Platform, StatusBar, StyleSheet, View } from 'react-native';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
 import { figmaWebHtml } from './figmaWebBundle';
 
@@ -17,8 +17,10 @@ type NativeMessage =
   | { type: 'ready' }
   | { type: 'mode'; mode: string; active: boolean; followDevice: boolean }
   | { type: 'requestCameraPermission' }
-  | { type: 'useCityLocation' }
+  | { type: 'requestLocation' }
+  | { type: 'openLocationSettings' }
   | { type: 'cameraRect'; x: number; y: number; width: number; height: number; viewportWidth: number };
+type NativeLocationStatus = 'loading' | 'ready' | 'denied' | 'error';
 type CameraFrame = { left: number; top: number; width: number; height: number };
 
 export default function FigmaMobile() {
@@ -38,23 +40,65 @@ export default function FigmaMobile() {
   const lastSent = useRef(0);
   const currentLocation = useRef<{ latitude: number; longitude: number; accuracy: number | null } | null>(null);
   const locationSubscription = useRef<Location.LocationSubscription | null>(null);
+  const locationStatus = useRef<NativeLocationStatus>('loading');
+  const locationRequestId = useRef(0);
 
   const inject = useCallback((message: Record<string, unknown>) => {
     const payload = JSON.stringify(message);
     web.current?.injectJavaScript(`window.__ASTRAMAP_RECEIVE_NATIVE__?.(${payload}); true;`);
   }, []);
 
+  const reportLocationStatus = useCallback((status: NativeLocationStatus) => {
+    locationStatus.current = status;
+    inject({ type: 'locationStatus', status });
+  }, [inject]);
+
+  const locate = useCallback(async () => {
+    const requestId = ++locationRequestId.current;
+    locationSubscription.current?.remove();
+    locationSubscription.current = null;
+    if (!currentLocation.current) reportLocationStatus('loading');
+    try {
+      let permission = await Location.getForegroundPermissionsAsync();
+      if (!permission.granted && permission.canAskAgain) permission = await Location.requestForegroundPermissionsAsync();
+      if (requestId !== locationRequestId.current) return;
+      if (!permission.granted) {
+        reportLocationStatus('denied');
+        return;
+      }
+      const initial = await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High });
+      if (requestId !== locationRequestId.current) return;
+      const onPosition = (coords: Location.LocationObjectCoords) => {
+        if (requestId !== locationRequestId.current) return;
+        const fix = { latitude: coords.latitude, longitude: coords.longitude, accuracy: coords.accuracy };
+        currentLocation.current = fix;
+        reportLocationStatus('ready');
+        inject({ type: 'location', ...fix });
+      };
+      onPosition(initial.coords);
+      try {
+        locationSubscription.current = await Location.watchPositionAsync({ accuracy: Location.Accuracy.Balanced, timeInterval: 15000, distanceInterval: 20 }, update => onPosition(update.coords));
+        if (requestId !== locationRequestId.current) { locationSubscription.current.remove(); locationSubscription.current = null; }
+      } catch { /* A fresh current fix is sufficient when live updates are unavailable. */ }
+    } catch {
+      if (requestId === locationRequestId.current) reportLocationStatus('error');
+    }
+  }, [inject, reportLocationStatus]);
+
   const onMessage = useCallback(async (event: WebViewMessageEvent) => {
     let message: NativeMessage;
     try { message = JSON.parse(event.nativeEvent.data) as NativeMessage; } catch { return; }
     if (message.type === 'ready') {
+      inject({ type: 'locationStatus', status: locationStatus.current });
       if (currentLocation.current) inject({ type: 'location', ...currentLocation.current });
       return;
     }
-    if (message.type === 'useCityLocation') {
-      locationSubscription.current?.remove();
-      locationSubscription.current = null;
-      currentLocation.current = null;
+    if (message.type === 'requestLocation') {
+      void locate();
+      return;
+    }
+    if (message.type === 'openLocationSettings') {
+      void Linking.openSettings();
       return;
     }
     if (message.type === 'mode') {
@@ -74,30 +118,15 @@ export default function FigmaMobile() {
       const scale = containerWidth / message.viewportWidth;
       setFrame({ left: message.x * scale, top: message.y * scale, width: message.width * scale, height: message.height * scale });
     }
-  }, [containerWidth, inject, permission, requestPermission]);
+  }, [containerWidth, inject, locate, permission, requestPermission]);
 
   useEffect(() => {
-    let active = true;
-    const onPosition = (coords: Location.LocationObjectCoords) => {
-      const fix = { latitude: coords.latitude, longitude: coords.longitude, accuracy: coords.accuracy };
-      currentLocation.current = fix;
-      inject({ type: 'location', ...fix });
-    };
-    void (async () => {
-      try {
-        const permission = await Location.getForegroundPermissionsAsync();
-        if (!permission.granted) return;
-        const initial = await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced });
-        if (!active) return;
-        onPosition(initial.coords);
-        locationSubscription.current = await Location.watchPositionAsync({ accuracy: Location.Accuracy.Balanced, timeInterval: 15000, distanceInterval: 25 }, update => {
-          if (active) onPosition(update.coords);
-        });
-        if (!active) { locationSubscription.current.remove(); locationSubscription.current = null; }
-      } catch { /* The city selector remains available if the device location is unavailable. */ }
-    })();
-    return () => { active = false; locationSubscription.current?.remove(); locationSubscription.current = null; };
-  }, [inject]);
+    void locate();
+    const subscription = AppState.addEventListener('change', state => {
+      if (state === 'active') void locate();
+    });
+    return () => { subscription.remove(); locationRequestId.current += 1; locationSubscription.current?.remove(); locationSubscription.current = null; };
+  }, [locate]);
 
   useEffect(() => {
     const shouldTrack = skyActive && (mode === 'ar' ? Boolean(permission?.granted) : followDevice);
