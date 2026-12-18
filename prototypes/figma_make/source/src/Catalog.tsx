@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { asset, categories, demoTime, matchesObject, moonPhase, objects, outlook, position } from './astronomy'
+import { asset, categories, demoTime, descriptionFor, matchesObject, moonPhase, objects, outlook, position, profileFor } from './astronomy'
 import type { Category, Celestial, Weather } from './astronomy'
 import { EmptyState, ObjectArt, PageHeading, Ruler, SearchBox } from './components'
 import Icon from './icons'
@@ -79,13 +79,14 @@ export function Detail({ object, offset, location, weather, favorite, onFavorite
   const instant = demoTime(offset), p = position(object, offset, location), view = outlook(object, weather, p.alt)
   const moonDate = new Date(now + offset * 60_000 + dayOffset * 24 * 60 * 60_000)
   const phase = object.id === 'moon' ? moonPhase(moonDate, location) : null
+  const profile = profileFor(object, new Date(now + offset * 60_000))
   return <div className="shell-width page-content detail-page">
     <button className="text-button back-button" onClick={onBack}><Icon name="back" size={19} />이전 화면</button>
     <div className="detail-heading"><div><span className="feature-kicker">{object.kind}</span><h1>{object.name}</h1><p lang="en">{object.english} · {object.code}</p></div><Favorite object={object} active={favorite} onClick={onFavorite} /></div>
     <div className="detail-layout">
       <div className="detail-visual">
         {object.id === 'moon' && phase ? <MoonArt phase={phase} dayOffset={dayOffset} onDay={setDayOffset} /> : object.category === '별자리' ? <ConstellationArt code={object.code} name={object.name} /> : <ObjectArt object={object} />}
-        <p className="image-note">{object.category === '별자리' ? '별자리 선 데이터로 그린 대표 연결도' : object.artGenerated ? 'AI 생성 실사풍 참고 이미지 · 실제 관측 사진이 아닙니다' : '도감 이미지 · 실제 맨눈 크기와 달라요'}</p>
+        <p className="image-note">{object.category === '별자리' ? '별자리 선 데이터로 그린 대표 연결도' : object.artGenerated ? '참고용 시각 자료 · 실제 천체 관측 사진이 아닙니다' : '도감 이미지 · 실제 맨눈 크기와 달라요'}</p>
       </div>
       <section className="detail-observing" aria-label="오늘 관측 정보">
         <div className="section-heading"><h2>{object.regionCenter ? '별자리 중심 참고 방향' : '오늘의 관측'}</h2><span className="quiet">{instant.time} KST 기준</span></div>
@@ -95,6 +96,6 @@ export function Detail({ object, offset, location, weather, favorite, onFavorite
         {object.id === 'sun' ? <p className="detail-forecast" role="note">태양을 맨눈이나 일반 광학기기로 직접 보지 마세요. 이 도감은 태양 관측용으로 설계된 필터를 대신하지 않습니다.</p> : <div className="detail-actions"><button className="button button-primary" onClick={onSky}><Icon name="globe" size={18} />하늘 지도에서 보기</button><button className="button button-secondary" onClick={onAr}><Icon name="camera" size={18} />AR로 찾기</button></div>}
       </section>
     </div>
-    <section className="detail-more"><h2>{object.name} 알아보기</h2><p>{object.description}</p><details><summary>자세히<Icon name="down" size={17} /></summary><dl className="data-rows">{object.facts.map(([title, val]) => <div className={/(출처|자료)/.test(title) ? 'source-row' : undefined} key={title}><dt>{title}</dt><dd>{val}</dd></div>)}</dl></details></section>
+    <section className="detail-more"><h2>{object.name} 알아보기</h2><p>{descriptionFor(object)}</p><h3 className="profile-heading">기본 프로필</h3><dl className="profile-grid">{profile.map(([title, value]) => <div className="profile-item" key={title}><dt>{title}</dt><dd>{value}</dd></div>)}</dl>{object.category === '태양계' && <p className="profile-note">지구와 천체 사이의 거리와 겉보기 등급은 선택한 시각 기준으로 계산합니다. 행성·달은 태양빛을 반사하므로 별의 절대등급과 같은 방식으로 비교할 수 없습니다.</p>}{object.category === '별' && <p className="profile-note">겉보기 등급은 지구에서 관측한 밝기입니다. 절대등급은 별을 10파섹 거리에 놓았다고 가정한 밝기이며 성간 먼지의 영향은 보정하지 않았습니다.</p>}{object.category === '별자리' && <p className="profile-note">별자리는 하늘의 위치를 구분하는 영역입니다. 별자리 그림의 별은 실제로 한곳에 모여 있거나 서로 같은 거리에 있는 천체가 아닙니다.</p>}{object.category === '심원천체' && <p className="profile-note">심원천체의 총등급은 빛을 한 점으로 모았을 때의 값입니다. 빛이 넓은 면적에 퍼지는 천체는 같은 등급이어도 맨눈으로 더 어둡게 보일 수 있습니다.</p>}<details><summary>측정값과 자료 출처<Icon name="down" size={17} /></summary><dl className="data-rows">{object.facts.map(([title, val]) => <div className={/(출처|자료)/.test(title) ? 'source-row' : undefined} key={title}><dt>{title}</dt><dd>{/^https?:\/\//.test(val) ? <a href={val} target="_blank" rel="noreferrer">{val.includes('science.nasa.gov') ? 'NASA Science 원문 보기' : '자료 원문 보기'}</a> : val}</dd></div>)}</dl></details></section>
   </div>
 }

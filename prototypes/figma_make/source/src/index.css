@@ -391,8 +391,15 @@ button:disabled { opacity: .52; }
 .data-rows dd { font: 650 14px var(--numbers); text-align: right; word-break: keep-all; }
 .data-rows .source-row { grid-template-columns: minmax(0,1fr); align-items: start; gap: 2px; padding-block: 9px; }
 .data-rows .source-row dd { text-align: left; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; word-break: normal; }
+.data-rows .source-row a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .detail-actions { display: grid; gap: 7px; grid-template-columns: 1.25fr 1fr; margin-top: 12px; }
 .detail-more { margin-top: 25px; max-width: 690px; }
+.detail-more .profile-heading { margin-top: 19px; font-size: 15px; font-weight: 680; letter-spacing: -.02em; }
+.profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 9px; }
+.profile-item { min-width: 0; padding: 12px 13px; border: 1px solid var(--line); border-radius: 15px; background: color-mix(in srgb, var(--surface) 88%, transparent); }
+.profile-item dt { color: var(--muted); font-size: 11px; }
+.profile-item dd { margin-top: 5px; color: var(--ink); font: 650 13px/1.45 var(--numbers); overflow-wrap: anywhere; }
+.detail-more .profile-note { margin-top: 9px; font-size: 12px; line-height: 1.55; }
 .detail-more details { margin-top: 12px; border-block: 1px solid var(--line); }
 .detail-more summary { display: flex; justify-content: space-between; align-items: center; min-height: 48px; color: var(--accent); font-weight: 600; font-size: 14px; }
 .detail-more summary::-webkit-details-marker { display: none; }
